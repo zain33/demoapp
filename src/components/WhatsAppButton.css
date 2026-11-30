@@ -52,8 +52,8 @@
   box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
   transition: all 0.3s ease;
   animation: pulse-ring 1.0s infinite;
-  /* ✅ REMOVED margin-left: 50% — this was the bug */
-  pointer-events: auto; /* ✅ re-enable on actual elements */
+
+  pointer-events: auto; 
 }
 
 .whatsapp-button:hover .whatsapp-icon {
