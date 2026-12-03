@@ -26,6 +26,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { useInView } from "react-intersection-observer";
+import { motion, useReducedMotion } from "framer-motion";
 import "./WebsiteDevelopmentServices.css";
 import "animate.css";
 import TestimonialSection from "../components/TestimonialSection";
@@ -33,6 +34,7 @@ import FounderNote from "../components/FounderNote";
 import RelatedSolutions from "../components/RelatedSolutions";
 import CoreServiceLinks from "../components/CoreServiceLinks";
 import processsectionimg from "../assets/website-services.webp";
+import serviceHeroBg from "../assets/servicepages.jpg";
 import fintech from "../assets/qllm-soft-finance-management-system-11.webp";
 import qllmdocs from "../assets/QllmDocs.webp";
 import { schemaOrganization } from "../data/schema";
@@ -231,6 +233,7 @@ const FAQItem = ({ faq, index }) => {
    MAIN PAGE COMPONENT
 ═══════════════════════════════════════════════════════════ */
 const WebsiteDevelopmentServices = () => {
+  const reduceMotion = useReducedMotion();
   const { ref: expertiseRef, inView: expertiseInView } = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -299,7 +302,7 @@ const WebsiteDevelopmentServices = () => {
   const TrustBand = () => (
     <section
       aria-label="QllmSoft track record"
-      style={{ background: "#021a4a", padding: "28px 0" }}
+      className="wds-trust-band"
     >
       <div
         className="container"
@@ -558,64 +561,39 @@ const WebsiteDevelopmentServices = () => {
       </Helmet>
 
       <main id="main-content" className="wds-page" role="main">
-        <header className="wds-hero services-hero">
-          <div className="services-hero-shape-1" aria-hidden="true"></div>
-          <div className="services-hero-shape-2" aria-hidden="true"></div>
-
-          <div className="container">
-            <p className="csd-hero__eyebrow">
-              Web Development Services
-            </p>
-
-            <h1 className="wds-hero__title" id="svc-hero-h1">
-              Website Development for Business & eCommerce
-            </h1>
-
-            <p className="wds-hero__sub">
-              QllmSoft provides web development services for businesses that need a
-              custom-coded website: marketing sites, eCommerce storefronts and
-              content-driven builds engineered for Core Web Vitals and built to
-              convert visitors into leads or customers. Looking for a custom internal
-              tool or SaaS platform instead of a public-facing website? See{" "}
-              <Link to="/web-application-development-services">
-                Web Application Development Services
-              </Link>
-              .
-            </p>
-
-            <div className="csd-hero__buttons">
-              <Link
-                to="/contact"
-                className="btn btn-primary"
-                aria-label="Get a free web development consultation from QllmSoft"
-              >
-                Get Free Consultation
-              </Link>
-              <Link
-                to="/projects"
-                className="btn btn-outline-light"
-                aria-label="Explore QllmSoft web development case studies and portfolio"
-              >
-                View Case Studies
-              </Link>
+        <header
+          className="wds-hero services-hero"
+          style={{ "--wds-hero-bg": `url(${serviceHeroBg})` }}
+        >
+          <motion.div
+            className="container wds-hero__layout"
+            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+          >
+            <div className="wds-hero__copy">
+              <p className="csd-hero__eyebrow">Web Development Services</p>
+              <h1 className="wds-hero__title" id="svc-hero-h1">
+                Website Development for <span>Business &amp; eCommerce</span>
+              </h1>
+              <p className="wds-hero__sub">
+                QllmSoft provides custom-coded websites engineered for strong
+                performance, clear navigation and measurable conversions.
+                Looking for a custom internal tool or SaaS platform instead? See{" "}
+                <Link to="/web-application-development-services">
+                  Web Application Development Services
+                </Link>.
+              </p>
+              <div className="csd-hero__buttons">
+                <Link to="/contact" className="btn btn-primary">
+                  Get Free Consultation
+                </Link>
+                <Link to="/projects" className="btn btn-outline-light">
+                  View Case Studies
+                </Link>
+              </div>
             </div>
-            <div
-              className="wds-hero__pills"
-              aria-label="Core engineering capabilities"
-            >
-              {ENGINEERING_CAPABILITIES.map((pill) => (
-                <div key={pill.title} className="wds-hero__pill">
-                  <span className="wds-pill-icon" aria-hidden="true">
-                    <i className={pill.icon}></i>
-                  </span>
-                  <div>
-                    <strong>{pill.title}</strong>
-                    <p>{pill.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+          </motion.div>
         </header>
 
         {/* ── TRUST BAND ── */}
@@ -822,7 +800,14 @@ const WebsiteDevelopmentServices = () => {
             {/* 1. Visual Highlight Project Grid */}
             <div className="projects-grid row g-4 mb-5">
               {PORTFOLIO_PROJECTS.map((project, i) => (
-                <div key={i} className="col-lg-6">
+                <motion.div
+                  key={i}
+                  className="col-lg-6"
+                  initial={reduceMotion ? false : { opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ delay: reduceMotion ? 0 : i * 0.12, duration: 0.55 }}
+                >
                   <article className="project-item card h-100 shadow border-0 overflow-hidden bg-light">
                     <div className="project-image position-relative">
                       <img
@@ -879,7 +864,7 @@ const WebsiteDevelopmentServices = () => {
                       </div>
                     </div>
                   </article>
-                </div>
+                </motion.div>
               ))}
             </div>
             <div className="wds-portfolio__pdf-banner card bg-dark text-white p-5 text-center border-0 shadow">
@@ -1062,7 +1047,7 @@ const WebsiteDevelopmentServices = () => {
               </p>
             </div>
 
-            <div className="why-grid">
+            <div className="why-grid wds-why__chain">
               {[
                 {
                   num: "01",
@@ -1090,17 +1075,20 @@ const WebsiteDevelopmentServices = () => {
                   desc: "Plan handover, monitoring, backups, and future updates alongside the build. Confirm the support period and ongoing responsibilities in the proposal.",
                 },
               ].map((w, i) => (
-                <article
+                <motion.article
                   key={w.num}
                   className={`why-card ${whyInView ? "animate__animated animate__fadeInUp" : ""}`}
-                  style={{ animationDelay: `${i * 0.1}s` }}
+                  initial={reduceMotion ? false : { opacity: 0, y: 28, scale: 0.96 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: true, amount: 0.25 }}
+                  transition={{ delay: reduceMotion ? 0 : i * 0.09, duration: 0.55, ease: "easeOut" }}
                 >
                   <span className="wds-why__num" aria-hidden="true">
                     {w.num}
                   </span>
                   <h3>{w.title}</h3>
                   <p>{w.desc}</p>
-                </article>
+                </motion.article>
               ))}
             </div>
 
