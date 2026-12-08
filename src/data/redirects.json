@@ -1,0 +1,18 @@
+{
+  "_comment": "Page merges from the SEO plan (Priority 2). The real 301 lives in public/web.config; this list makes the React app, the blog index and the sitemap agree with it. An entry with enabled:false is prepared but switched off until Search Console click data confirms the merge direction. To switch one on: set enabled to true here AND remove enabled=\"false\" from the matching rule in public/web.config.",
+  "merges": [
+    { "from": "/outsource-api-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": true },
+    { "from": "/blog/buy-custom-software-development-services", "to": "/custom-software-development-services", "enabled": true },
+    { "from": "/blog/how-to-buy-mobile-app-development-services", "to": "/mobile-app-development", "enabled": true },
+    { "from": "/blog/hire-api-development-integration-services", "to": "/api-development-services", "enabled": true },
+    { "from": "/blog/enquire-about-custom-ai-projects", "to": "/ai-powered-software-solutions", "enabled": true },
+    { "from": "/blog/buy-education-software-lms-development", "to": "/education-software-development-pakistan", "enabled": true },
+    { "from": "/blog/asp-net-core-development", "to": "/asp-net-core-development-services", "enabled": true },
+    { "from": "/blog/how-to-vet-dotnet-developers-pakistan", "to": "/blog/hiring-dotnet-developers-guide", "enabled": true },
+    { "from": "/outsource-web-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": false },
+    { "from": "/blog/outsource-mobile-app-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": false },
+    { "from": "/custom-school-management-software-development", "to": "/education-software-development-pakistan", "enabled": false },
+    { "from": "/clinic-management-software-pakistan", "to": "/healthcare-software-development-pakistan", "enabled": false }
+  ],
+  "noindex": ["/write-for-us", "/blog/qllmsoft-at-banoqabil-graduation"]
+}

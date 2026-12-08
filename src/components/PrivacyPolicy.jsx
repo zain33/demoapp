@@ -1,6 +1,7 @@
 import React ,{useEffect} from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
+import SEO from "./SEO";
 import './PrivacyPolicy.css';
 import privacyImage from "../assets/privacy-policy.webp";
 
@@ -27,7 +28,11 @@ const PrivacyPolicy = () => {
           }, []);
   return (
     <main className="privacy-policy-page">
-      <title>Privacy Policy | QllmSoft</title>
+      <SEO
+        title="Privacy Policy | QllmSoft"
+        description="How QllmSoft collects, uses and protects the information you share through our website, quote form and project work."
+        url="https://qllmsoft.com/privacy-policy"
+      />
 
       {/* Hero Section */}
       <section className="privacy-hero reveal"

@@ -43,6 +43,31 @@ const FAQ_DATA = [
   {q:'How does QllmSoft ensure API quality when working as an outsourcing partner?',a:'Quality is maintained through mandatory Swagger/OpenAPI documentation on every API, comprehensive automated test suites (unit, integration, and contract tests), peer code review by a senior engineer on every pull request, performance benchmarking against agreed SLAs, and security audit before delivery — including OWASP API Security Top 10 validation.'},
   {q:'What is the difference between outsourcing API development and hiring a dedicated API developer?',a:'Outsourcing API development typically means engaging QllmSoft to deliver a defined API project or service — with us managing the team, quality, and timeline. Hiring a dedicated API developer means a specific QllmSoft engineer is embedded full-time in your team, using your tools, attending your standups, and working exclusively on your project. Both models are available — we recommend the right fit after understanding your project scope and long-term requirements.'},
 ];
+/* FAQ accordion row. Was referenced below but never defined, which crashed
+   the page and stopped react-snap from prerendering every later route. */
+const FAQItem = ({ faq, index }) => {
+  const [open, setOpen] = useState(false);
+  const answerId = `faq-answer-${index}`;
+  return (
+    <div className={`faq-item ${open ? 'faq-item--open' : ''}`}>
+      <button
+        type="button"
+        className="faq-question"
+        onClick={() => setOpen((o) => !o)}
+        aria-expanded={open}
+        aria-controls={answerId}
+      >
+        <span>{faq.q}</span>
+        <span className="faq-icon" aria-hidden="true">{open ? '−' : '+'}</span>
+      </button>
+      {open && (
+        <div id={answerId} className="faq-answer">
+          <p>{faq.a}</p>
+        </div>
+      )}
+    </div>
+  );
+};
 const schemaFAQ = { '@context':'https://schema.org','@type':'FAQPage',mainEntity:FAQ_DATA.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}})) };
 const schemaWebPage = {
   '@context': 'https://schema.org',

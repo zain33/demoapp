@@ -55,7 +55,7 @@ const BlogPost = ({ post }) => {
           <div className="blog-cta-card">
             <h3>Need Help With Your Project?</h3>
             <p>Let's discuss how QllmSoft can help transform your business.</p>
-            <Link to="/contact" className="btn btn-primary">Get Free Quote</Link>
+            <Link to="/contact" className="btn btn-primary">Get a free estimate</Link>
           </div>
         </aside>
       </div>

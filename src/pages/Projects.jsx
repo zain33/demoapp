@@ -218,24 +218,10 @@ const Projects = () => {
                     <span className="case-pin-chip">Pinned case study</span>
                     <span className="case-badge">{c.category}</span>
                     <h3 itemProp="name">{c.title}</h3>
-                    <p className="case-summary">{c.shortDescription}</p>
                     <ul className="chip-row case-stack">
                       {c.stack.slice(0, 3).map((tech) => <li key={tech}>{tech}</li>)}
                       {c.stack.length > 3 && <li>+{c.stack.length - 3}</li>}
                     </ul>
-                    <details className="case-extra">
-                      <summary>Challenge &amp; approach</summary>
-                      <div className="case-extra-content">
-                        <div className="case-detail">
-                          <span className="case-detail-label">The challenge</span>
-                          <p>{c.problem}</p>
-                        </div>
-                        <div className="case-detail">
-                          <span className="case-detail-label">What we delivered</span>
-                          <p>{c.approach}</p>
-                        </div>
-                      </div>
-                    </details>
                     <div className="case-detail case-detail-result">
                       <span className="case-detail-label">The outcome</span>
                       <p>{c.result}</p>
@@ -350,7 +336,7 @@ const Projects = () => {
         discussion, so your project stays confidential.
       </p>
       <div className="cta-actions">
-        <Link to="/contact" className="cta-btn cta-primary">Request a free consultation</Link>
+        <Link to="/contact" className="cta-btn cta-primary">Get a free estimate</Link>
         <Link to="/software-development-cost-calculator" className="cta-btn cta-secondary">
           Use the software cost calculator
         </Link>

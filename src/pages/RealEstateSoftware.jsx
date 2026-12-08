@@ -124,7 +124,7 @@ const schemaWebPage = {
   '@type': 'WebPage',
   '@id': `${PAGE_URL}/#webpage`,
   url: PAGE_URL,
-  name: 'Real Estate Software Development Company in Pakistan | QllmSoft',
+  name: 'Real Estate Software Development in Pakistan | QllmSoft',
   description: 'Custom real estate software development in Pakistan. Build property management systems, real estate CRM, MLS portals, PropTech apps. Trusted by agencies in USA, UAE, UK.',
   inLanguage: 'en',
   publisher: { '@id': 'https://qllmsoft.com/#organization' },
@@ -364,8 +364,8 @@ const RealEstateSoftware = () => {
       {/* ══════ <head> ══════ */}
       <Helmet>
         <html lang="en-PK" />
-        <title>Real Estate Software Development Company in Pakistan | QllmSoft 2026</title>
-        <meta name="description" content="Custom real estate software development in Pakistan. We build property management systems, real estate CRM, MLS portals, PropTech mobile apps & listing platforms. Trusted by agencies in USA, UAE & UK. Get a free quote." />
+        <title>Real Estate Software Development in Pakistan | QllmSoft</title>
+        <meta name="description" content="Real estate software development in Pakistan: property management systems, real estate CRM, listing portals and PropTech apps for agencies and developers." />
         <meta name="keywords" content="real estate software development Pakistan, property management software Pakistan, real estate CRM development, MLS software development, PropTech development Pakistan, property listing portal development, real estate mobile app development, real estate ERP Pakistan, custom property software, real estate web portal Pakistan, QllmSoft" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
         <meta name="author" content="QllmSoft Engineering Team" />
@@ -380,7 +380,7 @@ const RealEstateSoftware = () => {
         <link rel="alternate" hrefLang="en-US" href={PAGE_URL} />
         {/* Open Graph */}
         <meta property="og:type"        content="website" />
-        <meta property="og:title"       content="Real Estate Software Development Company in Pakistan | QllmSoft" />
+        <meta property="og:title"       content="Real Estate Software Development in Pakistan | QllmSoft" />
         <meta property="og:description" content="Custom PropTech & real estate software development in Pakistan. Property management systems, CRM, MLS portals, mobile apps. Trusted by agencies in USA, UAE & UK." />
         <meta property="og:image"       content={OG_IMAGE} />
         <meta property="og:image:width"  content="1200" />
@@ -393,7 +393,7 @@ const RealEstateSoftware = () => {
         <meta name="twitter:card"        content="summary_large_image" />
         <meta name="twitter:site"        content="@qllmsoft" />
         <meta name="twitter:creator"     content="@qllmsoft" />
-        <meta name="twitter:title"       content="Real Estate Software Development Company in Pakistan | QllmSoft" />
+        <meta name="twitter:title"       content="Real Estate Software Development in Pakistan | QllmSoft" />
         <meta name="twitter:description" content="Custom PropTech solutions — property management systems, real estate CRM, MLS portals & mobile apps developed in Pakistan. 50–70% cost saving vs US rates." />
         <meta name="twitter:image"       content={OG_IMAGE} />
         <meta name="twitter:image:alt"   content="Real estate software development Pakistan — QllmSoft" />
@@ -457,7 +457,7 @@ const RealEstateSoftware = () => {
                   className="res-btn res-btn--gold"
                   aria-label="Get free real estate software consultation on WhatsApp"
                 >
-                  Get Free Consultation
+                  Get a free estimate
                 </a>
                 <a href="#res-services" className="res-btn res-btn--ghost"
                   aria-label="View all real estate software development services">
@@ -934,7 +934,7 @@ const RealEstateSoftware = () => {
                 { to: '/outsource-software-development-to-pakistan', label: 'Outsource to Pakistan' },
                 { to: '/web-application-development-services',       label: 'Web Application Development' },
                 { to: '/legacy-system-modernization-services',       label: 'Legacy System Modernisation' },
-                { to: '/best-software-house-in-pakistan',            label: 'Best Software House in Pakistan' },
+                { to: '/blog/best-software-house-in-pakistan',            label: 'Best Software House in Pakistan' },
               ].map((l, i) => (
                 <Link key={i} to={l.to} className="res-related__link">
                   <span>{l.label}</span>

@@ -3,6 +3,7 @@ import SEO from "../components/SEO";
 import { Link } from 'react-router-dom';
 import { Calendar, ArrowRight } from 'lucide-react';
 import blogPostsData from '../data/blogPostsData';
+import redirects from '../data/redirects.json';
 import './Blog.css';
 import { schemaOrganization } from "../data/schema";
 import heroVideo from "../assets/herovdTrim .mp4";
@@ -50,6 +51,10 @@ const REDIRECTED_POSTS = new Set([
   "ai-powered-software-solutions",
   "education-software-development-pakistan",
   "hire-angular-developers-pakistan",
+  // Posts merged into service pages (src/data/redirects.json, SEO plan P2)
+  ...redirects.merges
+    .filter((m) => m.enabled && m.from.startsWith("/blog/"))
+    .map((m) => m.from.slice(6)),
 ]);
 
 const Blog = () => {
@@ -61,8 +66,8 @@ const Blog = () => {
     <>
     
    <SEO
-    title="QllmSoft Insights | Software Development, Automation & API Insights"
-    description="Practical software development guides from QllmSoft: custom systems, ASP.NET Core, APIs, automation, security, mobile apps, and digital operations for growing businesses."
+    title="Software Development Blog: .NET, AI, APIs & Costs | QllmSoft"
+    description="Software development guides on .NET, APIs, AI document search, mobile apps and project costs, written by the QllmSoft engineers who build them."
     url="https://qllmsoft.com/blog"
     image="https://qllmsoft.com/og-blog.jpg"
     schema={{

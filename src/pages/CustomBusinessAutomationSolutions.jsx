@@ -237,7 +237,7 @@ export default function CustomBusinessAutomationSolutions() {
           <div className="ba-hero__copy">
            
             <p className="ba-kicker">Business Automation</p>
-            <h1 className="ba-hero__title">Replace the spreadsheet relay race with one system</h1>
+            <h1 className="ba-hero__title">Business automation solutions that replace the spreadsheet relay race</h1>
             <p className="ba-hero__lede">
               If a task moves between three people, two spreadsheets, and an email thread before it's done, that's not a
               training problem, it's a tooling problem. We build software that runs the process itself, so approvals,

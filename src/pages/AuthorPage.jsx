@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Linkedin, Github, ArrowRight } from "lucide-react";
 import SEO from "../components/SEO";
 import blogPostsData from "../data/blogPostsData";
+import redirects from "../data/redirects.json";
 import {
   authorsData,
   DEFAULT_AUTHOR,
@@ -15,6 +16,18 @@ import ParticleField from "../components/ParticleField";
 import "./AuthorPage.css";
 
 const SITE = "https://qllmsoft.com";
+
+// Posts that the server 301-redirects (legacy moves in web.config plus the
+// merges in redirects.json) must not be linked from author profiles.
+const MERGED_SLUGS = new Set([
+  "outsource-software-development-to-pakistan",
+  "ai-powered-software-solutions",
+  "education-software-development-pakistan",
+  "hire-angular-developers-pakistan",
+  ...redirects.merges
+    .filter((m) => m.enabled && m.from.startsWith("/blog/"))
+    .map((m) => m.from.slice(6)),
+]);
 
 
 const absImage = (src) => {
@@ -30,6 +43,7 @@ const AuthorPage = () => {
   if (!author) return <Navigate to="/blog" replace />;
 
   const posts = Object.entries(blogPostsData)
+    .filter(([slug]) => !MERGED_SLUGS.has(slug))
     .filter(([, p]) => (p.author || DEFAULT_AUTHOR) === authorSlug)
     .sort(([, a], [, b]) => new Date(b.date) - new Date(a.date));
 

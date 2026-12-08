@@ -16,7 +16,7 @@ import "./IndustryPage.css";
 import "animate.css";
 import TestimonialSection from "../components/TestimonialSection";
 import FounderNote from "../components/FounderNote";
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 const PAGE_URL = "https://qllmsoft.com/education-software-development-pakistan";
 const OG_IMAGE =
@@ -249,58 +249,52 @@ const schemaBreadcrumb = {
 };
 const FAQ_DATA = [
   {
-    q:
-      "What custom education software development services does QllmSoft engineer?",
-    a:
-      "QllmSoft delivers end-to-end EdTech engineering services. We architect multi tenant Campus Management Hubs, Enterprise Learning Management Systems (LMS), cross-platform mobile eLearning applications (iOS & Android), automated assessment engines, real-time student telemetry dashboards, and programmatic billing ledger infrastructures for global academic institutions, corporate L&D setups, and high growth startups.",
+    q: "What education software does QllmSoft build?",
+    a: "School and campus management systems, custom learning management systems, virtual classroom tools, learning apps for students and parents, progress dashboards and fee management with online payments. Most clients start with one of these and connect the others later.",
   },
   {
-    q:
-      "How does bespoke education software differ from off-the-shelf SaaS solutions?",
-    a:
-      "Off-the-shelf software forces your institution to distort its native administrative workflows to fit rigid software constraints. Our custom systems are engineered around your exact pedagogical models, enrollment funnels, custom grading rules, and complex fee structures. Furthermore, you receive 100% intellectual property (IP) ownership, completely eliminating recurring user license fees you pay once, own the code, and control the data layer.",
+    q: "How is custom education software different from an off-the-shelf product?",
+    a: "A packaged product asks your institution to follow its workflow. A custom system follows yours: your grading scheme, your fee rules and discounts, your approval steps. You also own the code and the data, so there is no per-student licence that grows every year. The trade-off is a larger first investment, which is why we only recommend custom when a packaged tool genuinely does not fit.",
   },
   {
-    q:
-      "Can you engineer a high-concurrency custom LMS for enterprise training or universities?",
-    a:
-      "Yes. We specialize in custom LMS development built on decoupled, high-concurrency content architectures. We integrate modular course builders, SCORM/xAPI compliance, advanced quiz engines, programmatic certification protocols, and seamless native API connections to major real-time communication networks (Zoom, MS Teams, Google Meet) for high availability digital lecture delivery.",
+    q: "Can you build an LMS for a university or a large corporate training team?",
+    a: "Yes. We design the LMS for the number of learners you expect at your busiest moment, not your average day, and load-test it before launch. Course builders, quizzes, gradebooks, certificates and SCORM, xAPI or LTI content are all standard parts of the build.",
   },
   {
-    q:
-      "How do your educational mobile apps handle variable network environments?",
-    a:
-      "Our mobile apps utilize advanced offline-first architectures, local SQLite data syncing, and aggressive edge-media caching arrays. This advanced engineering ensures that multimedia courses, interactive quizzes, and messaging channels run seamlessly regardless of bandwidth constraints or hardware limitations, providing a flawless mobile experience globally.",
+    q: "Do your learning apps work on a poor internet connection?",
+    a: "They are built offline-first. Lessons, assignments and attendance are stored on the phone and sync when the connection returns, and large videos can be downloaded on Wi-Fi in advance. Students on patchy mobile data can keep working instead of watching a loading spinner.",
   },
   {
-    q:
-      "What are your typical development timelines for custom EdTech platforms?",
-    a:
-      "Timelines depend entirely on the complexity of your custom features. Core administrative platforms with enrollment, grade book, and ledger features typically take 10–16 weeks. A comprehensive, multi-role LMS with mobile app parity ranges from 14-20 weeks. Scaling multi tenant EdTech SaaS infrastructures built for global distribution generally span 20 - 28 weeks of engineering.",
+    q: "How long does an education software project take?",
+    a: "A focused first release, such as admissions with attendance or an LMS for one programme, usually takes around three to four months. A multi-campus system with fees, exams and apps is delivered in phases over a longer period. We plan releases around your academic calendar so nothing major changes during exams.",
   },
   {
-    q:
-      "Can your platforms integrate with our existing ERP tools and payment infrastructure?",
-    a:
-      "Yes. We build secure RESTful API integrations with legacy Student Information Systems (SIS), enterprise ERP databases, and major global payment processors (Stripe, PayPal, Adyen) alongside customizable local financial gateways (including bank APIs, JazzCash, and Easypaisa). Every endpoint is secured via OAuth 2.0 with strict validation and fallback error handling.",
+    q: "Can the system connect to our existing ERP, accounting or payment tools?",
+    a: "Yes. We connect to existing student systems, accounting software and payment providers such as JazzCash, Easypaisa, Stripe and PayPal through their APIs. Where an older system has no API, a scheduled, validated file import is often the safer route.",
   },
   {
-    q:
-      "How does QllmSoft handle international data compliance and student privacy laws?",
-    a:
-      "Data protection is deeply embedded into our development lifecycle. We design platforms to comply with international regulations including FERPA for North American academic registries, GDPR for European platforms, and highly localized compliance frameworks across the Middle East and Asia incorporating advanced role-based access control (RBAC) and encrypted database schemas.",
+    q: "How do you protect student data?",
+    a: "Every user sees only what their role needs, data is encrypted in transit and at rest, and sensitive actions are written to an audit log. We design for the privacy rules your institution works under, such as GDPR in Europe or FERPA in the US, and document how the system supports them. Your institution remains responsible for its own legal compliance.",
   },
   {
-    q:
-      "What is your approach to migrating legacy institutional data into a new custom system?",
-    a:
-      "We design custom ETL (Extract, Transform, Load) data pipelines to securely migrate historic student profiles, transcript archives, and financial ledgers from your legacy systems or disorganized spreadsheets. We run comprehensive schema validation and data sanitization routines to ensure zero data loss and absolute integrity upon launch.",
+    q: "How do you move our old records into the new system?",
+    a: "We map each field from the old database or spreadsheets to the new system, clean duplicates and gaps with your staff, and run test imports until the counts and totals match. Only then do we schedule a cutover date, usually between terms, with the old system kept read-only as a fallback.",
   },
   {
-    q:
-      "What post-launch support, DevOps, and SLA maintenance structures do you provide?",
-    a:
-      "Every custom deployment includes a comprehensive 30-day hyper-care support window covering code updates, server performance tuning, and structural optimization. Beyond launch, we offer tailored DevOps SLAs providing continuous cloud monitoring, automated security patch application, load balancer adjustments, and iterative feature scaling.",
+    q: "What support do you provide after launch?",
+    a: "Every launch includes a settling-in period where we fix issues quickly and tune performance as real users arrive. After that you can choose a monthly support plan, an hourly arrangement or a dedicated developer, depending on how much new work you expect each term.",
+  },
+  {
+    q: "What is the difference between an LMS and a student information system?",
+    a: "An LMS runs teaching: courses, assignments, quizzes and progress. A student information system holds the official record: admissions, attendance, results and fees. Most institutions need both, and the real value comes from connecting them so a student enrolled in one appears in the right courses in the other automatically.",
+  },
+  {
+    q: "Should we use Moodle or build a custom LMS?",
+    a: "Moodle is a good choice when your teaching needs are standard and someone can host and update it. A custom build makes sense when your fee rules, reporting, branding or the link to your student records are unusual enough that you would otherwise be maintaining a heavily modified Moodle.",
+  },
+  {
+    q: "How do we get teachers to actually use the new system?",
+    a: "Involve a few teachers while the requirements are written, keep everyday tasks such as marking attendance down to a few taps, train with their real classes rather than demo data, name a champion in each department, and retire the old paper or spreadsheet route once the new one is stable.",
   },
 ];
 
@@ -385,12 +379,11 @@ const EducationSoftware = () => {
     <>
       <Helmet>
         <title>
-          Custom Education Software Development | LMS & School Management |
-          QllmSoft
+          Education Software Development: LMS & EdTech | QllmSoft
         </title>
         <meta
           name="description"
-          content="QllmSoft builds custom EdTech solutions, scalable LMS platforms, next gen eLearning apps, and cloud based school management software for global institutions and startups."
+          content="Education software development: custom LMS platforms, eLearning apps and student information systems for schools, universities and EdTech startups."
         />
         <meta
           name="keywords"
@@ -407,11 +400,11 @@ const EducationSoftware = () => {
         <meta property="og:site_name" content="QllmSoft" />
         <meta
           property="og:title"
-          content="Custom Education Software Development & LMS Platforms | QllmSoft"
+          content="Education Software Development: LMS & EdTech | QllmSoft"
         />
         <meta
           property="og:description"
-          content="Scale your educational institution or EdTech startup with custom LMS platforms, school management systems, and high performance eLearning apps."
+          content="Custom LMS platforms, eLearning apps and student information systems for schools, universities and EdTech startups."
         />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -424,11 +417,11 @@ const EducationSoftware = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Custom EdTech & Education Software Development | QllmSoft"
+          content="Education Software Development: LMS & EdTech | QllmSoft"
         />
         <meta
           name="twitter:description"
-          content="Empowering global educational institutions and startups with custom LMS, school management, and next-gen eLearning apps."
+          content="Custom LMS platforms, eLearning apps and student information systems for schools, universities and EdTech startups."
         />
         <meta name="twitter:image" content={OG_IMAGE} />
         <script type="application/ld+json">{JSON.stringify(schemaOrganization)}</script>
@@ -451,29 +444,30 @@ const EducationSoftware = () => {
             <div className="ip-hero__content">
               <div className="ip-hero__eyebrow">
                 <span className="ip-hero__dot" aria-hidden="true" />
-                Next Gen EdTech Solutions - Global Engineering Hub
+                Education software for schools, colleges and EdTech teams
               </div>
               <h1 className="ip-hero__title">
-                Custom EdTech Software
+                Education Software
                 <br />
-                Development Services
+                Development
                 <br />
-                <em>& Enterprise LMS Solutions</em>
+                <em>for LMS & EdTech Platforms</em>
               </h1>
               <p className="ip-hero__sub">
-                We architect scalable learning management systems, custom
-                eLearning applications, and secure cloud infrastructure that
-                empower global universities, institutions, and high-growth{" "}
-                <strong>EdTech startups</strong> to drive measurable learning
-                outcomes.
+                We build learning management systems, student information
+                systems and learning apps for schools, universities, training
+                teams and <strong>EdTech startups</strong>, shaped around the way
+                your staff already mark attendance, set work and collect fees.
               </p>
               <div className="ip-hero__buttons">
                 <Link
                   to="/contact"
                   className="ip-btn-primary"
-                  aria-label="Get a free education software consultation from QllmSoft"
+                  aria-label="Get a free education software estimate from QllmSoft"
+                  data-quote-link
+                  data-cta-location="hero"
                 >
-                  Book Solution Architecture Call
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20education%20software!"
@@ -488,9 +482,9 @@ const EducationSoftware = () => {
               <div className="ip-hero__trust" aria-label="Trust indicators">
                 <span>✓ Custom LMS Development</span>
                 <span className="ip-hero__trust-sep" />
-                <span>✓ Enterprise Student Information Systems (SIS)</span>
+                <span>✓ Student Information Systems (SIS)</span>
                 <span className="ip-hero__trust-sep" />
-                <span>✓ Cross Platform eLearning Mobile Apps</span>
+                <span>✓ Learning apps for Android and iOS</span>
               </div>
             </div>
             <aside
@@ -500,33 +494,33 @@ const EducationSoftware = () => {
               {[
                 {
                   Icon: IconBook,
-                  title: "Enterprise Architecture",
-                  desc: "Scalable core engines for admissions, compliance, and institutional operations.",
+                  title: "Admissions to Results",
+                  desc: "One record per student, from the application form to the final transcript.",
                 },
                 {
                   Icon: IconVideo,
-                  title: "Virtual Classrooms",
-                  desc: "WebRTC-powered live streaming, interactive whiteboards, and multi tenant hosting.",
+                  title: "Live Classes",
+                  desc: "Video lessons, whiteboards and recordings, or your Zoom and Meet accounts linked in.",
                 },
                 {
                   Icon: IconCpu,
-                  title: "LMS Platform Engineering",
-                  desc: "SCORM/xAPI compliant course delivery, automated assessments, and micro credentials.",
+                  title: "Course Delivery (LMS)",
+                  desc: "Courses, assignments, quizzes and certificates, with SCORM and LTI content support.",
                 },
                 {
                   Icon: IconBarChart,
-                  title: "Data & Predictive Analytics",
-                  desc: "Centralized executive dashboards tracking student engagement and retention metrics.",
+                  title: "Reports Leaders Use",
+                  desc: "Attendance, progress and fee dashboards that show a problem while there is time to act.",
                 },
                 {
                   Icon: IconSmartphone,
-                  title: "Omnichannel Learning Apps",
-                  desc: "High performance native and cross platform iOS & Android learner applications.",
+                  title: "Learning Apps",
+                  desc: "Android and iOS apps that keep working on a weak connection and sync later.",
                 },
                 {
                   Icon: IconUsers,
-                  title: "Collaboration Ecosystems",
-                  desc: "Secure, real time portal frameworks connecting educators, learners, and administrators.",
+                  title: "Parent and Teacher Portals",
+                  desc: "Homework, messages and results in one place instead of five WhatsApp groups.",
                 },
               ].map((f, i) => (
                 <div key={i} className="ip-hero__feature">
@@ -539,10 +533,10 @@ const EducationSoftware = () => {
               ))}
               <div className="ip-hero__stats">
                 {[
-                  { num: "50+", label: "EdTech Deliveries" },
-                  { num: "10+ Yrs", label: "Core Experience" },
-                  { num: "5.0★", label: "Clutch Global Rating" },
-                  { num: "Optimized", label: "Offshore Value Arbitrage" },
+                  { num: FACTS.projectsDelivered, label: "Projects delivered" },
+                  { num: "Since 2015", label: "Building software" },
+                  { num: FACTS.upworkScore, label: "Upwork Job Success" },
+                  { num: FACTS.reviewCount, label: "Verified client reviews" },
                 ].map((s) => (
                   <div key={s.label} className="ip-hero__stat">
                     <span className="ip-hero__stat-num">{s.num}</span>
@@ -560,59 +554,50 @@ const EducationSoftware = () => {
             <div className="ip-intro__layout">
               <div className="ip-intro__text">
                 <h2 id="intro-heading">
-                  Enterprise EdTech Engineering That Scales Learning
-                  Infrastructure Across Global Borders
+                  Education software that fits the school day, not the other
+                  way round
                 </h2>
                 <p>
-                  The global digital learning landscape is evolving rapidly. To
-                  deliver true value, modern educational institutions and high
-                  growth platforms require custom digital infrastructure that
-                  ensures high availability, secure data pipelines, and seamless
-                  user experiences. At QllmSoft, we engineer those
-                  enterprise-grade foundations.
+                  Picture the first week of term. The admissions office is
+                  re-typing forms into a spreadsheet, the accounts team is
+                  matching fee challans against a bank statement line by line,
+                  and teachers are marking attendance on paper because the old
+                  portal times out on the staff room Wi-Fi. None of these is a
+                  big technology problem on its own. Together they eat the hours
+                  that should go to students.
                 </p>
                 <p>
-                  Our specialized software engineering teams architect custom
-                  Learning Management Systems (LMS), comprehensive Student
-                  Information Systems (SIS), and native mobile eLearning
-                  applications. Every solution we deliver is optimized for cross
-                  border scalability, automated administrative workflows, and
-                  multi tenant delivery. We proudly deploy robust platforms for
-                  organizations across the globe ranging from enterprise
-                  corporate training hubs to multi campus academic networks.
+                  We build the systems that take that weight off: learning
+                  management systems (LMS) for courses and assessment, student
+                  information systems (SIS) for admissions, attendance, results
+                  and fees, and mobile apps for students and parents. Each one
+                  starts from the way your staff work today, so the new system
+                  feels like a shortcut rather than one more login to remember.
                 </p>
                 <p>
-                  Aligning with international framework benchmarks championed by
-                  entities like{" "}
-                  <a
-                    href="https://www.unesco.org/education"
-                    target="_blank"
-                    rel="noopener noreferrer nofollow"
-                    aria-label="UNESCO education initiatives - external authority"
-                  >
-                    UNESCO
-                  </a>{" "}
-                  and global data standards, our platforms support personalized
-                  learning pathways at scale. Whether you are a venture-backed
-                  EdTech startup scaling an MVP or a major institution
-                  digitizing legacy operations, QllmSoft provides the deep
-                  technical stack proficiency and transparent offshore
-                  engineering efficiency your roadmap demands. Explore our{" "}
+                  We work with schools and colleges in Pakistan, training teams
+                  inside companies, and EdTech startups building their first
+                  product. If you only need an app, see our{" "}
                   <Link to="/mobile-app-development">
                     mobile app development services
-                  </Link>{" "}
-                  or our{" "}
+                  </Link>
+                  ; for systems outside education, our{" "}
                   <Link to="/custom-software-development-services">
-                    custom software capabilities
+                    custom software development
                   </Link>{" "}
-                  to review our comprehensive engineering scope.
+                  page covers the wider scope. Working out a budget? Start with
+                  our guide to{" "}
+                  <Link to="/school-management-software-cost">
+                    school management software cost
+                  </Link>
+                  .
                 </p>
                 <div className="ip-intro__badges">
                   {[
-                    "Global Gateway Integrations (Stripe, PayPal, Local APIs)",
-                    "WebRTC, Zoom & Teams API Sync",
-                    "SCORM, xAPI & LTI Compliance",
-                    "GDPR & FERPA Data Security Standards",
+                    "Stripe, PayPal, JazzCash & Easypaisa",
+                    "Zoom, Google Meet & Teams links",
+                    "SCORM, xAPI & LTI content",
+                    "Role-based access & audit logs",
                   ].map((b) => (
                     <span key={b} className="ip-badge">
                       <IconCheck s={13} />
@@ -628,27 +613,27 @@ const EducationSoftware = () => {
                 {[
                   {
                     Icon: IconTrending,
-                    num: "3×",
+                    num: "1",
                     label:
-                      "Increase in platform engagement with interactive LMS engines",
+                      "Student record shared by admissions, teachers and accounts",
                   },
                   {
                     Icon: IconZap,
-                    num: "40%",
+                    num: "Offline",
                     label:
-                      "Reduction in operational overhead via custom administrative workflows",
+                      "Attendance and lessons that sync when the connection returns",
                   },
                   {
                     Icon: IconDollarSign,
-                    num: "Efficient",
+                    num: "Pilot",
                     label:
-                      "High tier engineering arbitrage compared to onshore Western firms",
+                      "A first release you can test with one class or campus",
                   },
                   {
                     Icon: IconUsers,
                     num: "50+",
                     label:
-                      "EdTech & educational software solutions deployed globally",
+                      "Software projects delivered by QllmSoft since 2015",
                   },
                 ].map((s, i) => (
                   <div key={i} className="ip-stat-card">
@@ -675,88 +660,50 @@ const EducationSoftware = () => {
           <div className="container">
             <div className="section-title">
               <h2 id="services-heading">
-                Enterprise EdTech & Education Software Solutions We Engineer
+                Education software we build
               </h2>
               <p>
-                Six core digital learning solutions engineered to satisfy
-                rigorous administrative, pedagogical, and technical benchmarks
-                for global institutions, enterprise training, and scaling
-                startups.
+                Six building blocks. Most institutions start with one or two and
+                add the rest once staff trust the first.
               </p>
             </div>
             <div className="ip-services__grid">
               {[
                 {
                   Icon: IconBook,
-                  title: "Enterprise School & Campus Management Systems",
-                  desc: "Centralized multi tenant operating hubs that orchestrate admissions pipelines, complex course scheduling, student registries, automated grade books, and academic audit trails. Architected to sync natively with global curriculum structures and enterprise ERP workflows.",
-                  tags: [
-                    "SIS Architecture",
-                    "Automated Rostering",
-                    "Multi Campus Data Sync",
-                    "Admissions CRM",
-                    "API Gateway Sync",
-                  ],
+                  title: "School and Campus Management Systems",
+                  desc: "Admissions, class and section allocation, timetables, attendance, exams and report cards in one system. Each campus sees its own data; head office sees all of it.",
+                  tags: ["Admissions", "Timetables", "Attendance", "Exams & report cards", "Multi-campus"],
                 },
                 {
                   Icon: IconCpu,
-                  title: "Custom LMS Platform Engineering",
-                  desc: "Scalable, high concurrency Learning Management Systems built with decoupled content architecture, automated grading matrix engines, custom certification protocols, and intuitive progression paths. Engineered specifically for complex corporate training structures and academic deployments.",
-                  tags: [
-                    "SCORM / xAPI / LTI",
-                    "Multi Tenant Engines",
-                    "Interactive Quizzing",
-                    "Automated Certifications",
-                    "Custom Learning Paths",
-                  ],
+                  title: "Custom LMS Development",
+                  desc: "Courses, assignments, quizzes, grading and certificates, built around how your teachers actually set and mark work. SCORM and LTI imports mean you keep the content you already own.",
+                  tags: ["SCORM / xAPI / LTI", "Assignments & quizzes", "Gradebook", "Certificates", "Learning paths"],
                 },
                 {
                   Icon: IconVideo,
-                  title: "Next Gen Virtual Classroom Software",
-                  desc: "WebRTC-powered real time video delivery networks supporting low latency interactive whiteboards, dynamic breakout rooms, and live student participation analytics. Built to deliver seamless media streams even in variable bandwidth constraints.",
-                  tags: [
-                    "WebRTC Protocols",
-                    "Low Latency Streaming",
-                    "Session Recording Storage",
-                    "Automated Attendance logs",
-                    "Zoom/Teams Native APIs",
-                  ],
+                  title: "Virtual Classroom Software",
+                  desc: "Live lessons with whiteboards, breakout rooms and recordings, or a tidy link to the Zoom, Google Meet or Teams accounts you already pay for. Attendance is taken from who actually joined.",
+                  tags: ["WebRTC", "Recordings", "Breakout rooms", "Auto attendance", "Zoom / Meet / Teams"],
                 },
                 {
                   Icon: IconSmartphone,
-                  title: "Custom eLearning & Educational Mobile Apps",
-                  desc: "Cross platform and native iOS/Android mobile applications designed with offline first synchronization architectures, smart edge caching for multimedia course content, native push systems, and secure parent educator communication channels.",
-                  tags: [
-                    "React Native / Flutter",
-                    "Offline-First Storage",
-                    "Edge Media Caching",
-                    "Real-time Messaging",
-                    "Biometric Security",
-                  ],
+                  title: "Learning Apps for Students and Parents",
+                  desc: "Android and iOS apps in Flutter or React Native that download lessons for offline use, send homework and fee reminders, and let parents message teachers without sharing personal numbers.",
+                  tags: ["Flutter / React Native", "Offline lessons", "Push reminders", "Parent messaging", "Secure login"],
                 },
                 {
                   Icon: IconBarChart,
-                  title: "Predictive Student Information & Analytics Engines",
-                  desc: "Data layer architectures that aggregate student telemetry data to generate advanced predictive performance models, at risk behavioral indicators, and centralized operational dashboards for real time compliance reporting.",
-                  tags: [
-                    "Telemetry Dashboards",
-                    "Predictive Modeling",
-                    "At Risk Risk Alerts",
-                    "Automated Board Exports",
-                    "Data Pipeline Security",
-                  ],
+                  title: "Student Progress Dashboards",
+                  desc: "Attendance, marks and assignment data pulled into dashboards that flag a student who is slipping while there is still time to help, plus the exports your board or regulator asks for.",
+                  tags: ["Progress dashboards", "Early-warning flags", "Board exports", "Role-based views", "Data security"],
                 },
                 {
                   Icon: IconDollarSign,
-                  title: "Automated Tuition Ledger & Billing Integration",
-                  desc: "Secure financial billing engines supporting multi currency tuition management, split ledger tracking, custom scholarship application rules, and automated invoice scheduling. Built with programmatic hooks for international payment infrastructure.",
-                  tags: [
-                    "Stripe / Global Gateways",
-                    "Multi Currency Invoicing",
-                    "Split Ledger Accounting",
-                    "Automated Webhooks",
-                    "Financial Audit Logs",
-                  ],
+                  title: "Fee Management and Online Payments",
+                  desc: "Fee structures, sibling and scholarship discounts, challans, late fines and receipts, with payment by JazzCash, Easypaisa, bank transfer or Stripe and automatic matching against the bank statement.",
+                  tags: ["Fee challans", "JazzCash / Easypaisa", "Stripe", "Auto reconciliation", "Audit trail"],
                 },
               ].map((s, i) => (
                 <article
@@ -800,9 +747,8 @@ const EducationSoftware = () => {
                 Our Education Software Development Process
               </h2>
               <p>
-                A collaborative, institution centred process that ensures the
-                software we build matches your real workflows not generic
-                education software assumptions.
+                A process planned around the academic calendar, so nothing big
+                goes live in the middle of exams or on result day.
               </p>
             </div>
             <ol
@@ -814,7 +760,7 @@ const EducationSoftware = () => {
                   n: "01",
                   icon: "bi-file-earmark-text",
                   title: "Research & Institutional Analysis",
-                  desc: "We analyse your institution's unique structure , curriculum frameworks, assessment methods, fee systems, and reporting requirements. We also map technical constraints like existing systems and network infrastructure before designing anything.",
+                  desc: "We study how your institution runs: curriculum frameworks, assessment methods, fee systems, and reporting requirements. We also map technical constraints like existing systems and network infrastructure before designing anything.",
                 },
                 {
                   n: "02",
@@ -832,13 +778,13 @@ const EducationSoftware = () => {
                   n: "04",
                   icon: "bi-plug",
                   title: "Integration with Existing Systems & Platforms",
-                  desc: "We integrate with Zoom, Google Meet, Google Classroom, national board APIs, JazzCash, Easypaisa, and any existing ERP or library management systems the institution uses  with thorough data migration from legacy databases.",
+                  desc: "We integrate with Zoom, Google Meet, Google Classroom, national board APIs, JazzCash, Easypaisa, and any existing ERP or library system the institution uses, and migrate records from the old database with a tested import.",
                 },
                 {
                   n: "05",
                   icon: "bi-cloud-upload",
                   title: "Deployment, Staff Training & Ongoing Support",
-                  desc: "We manage phased deployment to minimise disruption to active academic terms, provide staff training sessions and documentation, and deliver 30 days of free post launch support for every engagement.",
+                  desc: "We manage phased deployment to minimise disruption to active academic terms, train staff with their own classes and data, and agree a support plan for the terms that follow.",
                 },
               ].map((step, i) => (
                 <li
@@ -871,46 +817,43 @@ const EducationSoftware = () => {
           <div className="container">
             <div className="section-title">
               <h2 id="why-heading">
-                Why Leading Global Institutions and EdTech Startups Partner with
-                QllmSoft
+                Why schools and EdTech teams work with QllmSoft
               </h2>
               <p>
-                We bridge deep pedagogical domain knowledge with rigorous,
-                cloud-native software engineering delivering premium technical
-                talent through a highly optimized global delivery model.
+                Six plain reasons, not slogans.
               </p>
             </div>
             <div className="ip-why__grid">
               {[
                 {
                   Icon: IconBook,
-                  title: "Global EdTech Domain Expertise",
-                  desc: "Our engineering squad deeply understands multi tenant academic workflows, complex curriculum architectures (including K-12, higher education, and corporate training matrices), and the strict operational realities of modern digital learning.",
+                  title: "We learn your academic year first",
+                  desc: "Terms, exam windows, fee deadlines and result days decide what we build and when we release it. Nothing risky goes live the week report cards are due.",
                 },
                 {
                   Icon: IconShield,
-                  title: "Enterprise Data Security & Student Privacy",
-                  desc: "We prioritize international student data compliance. Every system is architected with role-based access controls (RBAC), end-to-end data encryption, and robust audit logging that complies strictly with GDPR, FERPA, and international data standards.",
+                  title: "Student data stays locked down",
+                  desc: "Role-based access, encryption in transit and at rest, and an audit log of who viewed or changed a record. We design for the privacy rules you work under, such as GDPR or FERPA, and document how the system supports them.",
                 },
                 {
                   Icon: IconDollarSign,
-                  title: "Strategic Cost & Engineering Arbitrage",
-                  desc: "Access premier, Silicon Valley-standard software engineers via our centralized delivery hub. Benefit from massive budget optimization compared to onshore Western development agencies while maintaining 100% IP ownership.",
+                  title: "Honest pricing from a Pakistan-based team",
+                  desc: "Experienced engineers at offshore rates, a fixed quote when the scope is clear, and full ownership of the code and the data from day one.",
                 },
                 {
                   Icon: IconCpu,
-                  title: "Bespoke Engineering - Zero Platform Compromise",
-                  desc: "We write clean, modular software tailored entirely around your unique institutional blueprints. No clunky plugins, no forced adaptations to legacy off-the-shelf modules your platform scales exactly as your vision dictates.",
+                  title: "Built for your rules, not a plugin's",
+                  desc: "Sibling discounts, campus-specific timetables and unusual grading schemes are written into the system instead of being patched around in spreadsheets.",
                 },
                 {
                   Icon: IconZap,
-                  title: "Programmatic Omni-Channel Integrations",
-                  desc: "We build native, highly secure integrations for enterprise global payment gateways (Stripe, PayPal, Adyen) alongside customizable local financial APIs, ensuring flawless multi-currency transactions and real-time ledger reconciliation.",
+                  title: "Local and international payments",
+                  desc: "JazzCash and Easypaisa for families in Pakistan, Stripe or PayPal for international students, all reconciled into one fee ledger.",
                 },
                 {
                   Icon: IconTrending,
-                  title: "Resilient Infrastructure & High-Availability Scaling",
-                  desc: "Operating from Tier 1 technical hubs with full power redundancy and dual fiber connectivity, our systems scale elastically. We ensure high availability and ultra-low latency for student user bases ranging from 1,000 to over 100,000+ simultaneous learners.",
+                  title: "Ready for the busiest days",
+                  desc: "Admission deadlines and result announcements bring everyone online at once. We load-test for those days and host on Azure or AWS so the system scales when it matters.",
                 },
               ].map((w, i) => (
                 <article
@@ -938,7 +881,7 @@ const EducationSoftware = () => {
               </h2>
               <p>
                 Modern, proven technologies selected for reliability,
-                performance, and long-term maintainability not trends.
+                performance and long-term maintainability, not trends.
               </p>
             </div>
             <div className="ip-stack__grid">
@@ -946,7 +889,7 @@ const EducationSoftware = () => {
                 {
                   label: "Backend",
                   items: [
-                    "ASP.NET Core 8",
+                    "ASP.NET Core (.NET 10)",
                     "Node.js",
                     "Python / Django",
                     "REST & GraphQL APIs",
@@ -1024,8 +967,8 @@ const EducationSoftware = () => {
 
 
                <FounderNote
-  title="Engineering Resilient Architecture for Global EdTech Innovation"
-  message="At QllmSoft, we believe true educational transformation requires more than just skin deep digital features it demands embedding robust enterprise grade engineering into the very core of your institution’s digital infrastructure. Our mission is to ensure your campus platforms do not just log records, but actively optimize administrative workflows and student learning outcomes. From our high performance technical delivery hub to enterprise institutions and scaling startups worldwide, we build high concurrency campus hubs, low latency virtual learning networks, and secure predictive analytics frameworks designed for global scale. We aren't just shipping code; we are engineering the resilient, intelligent foundations that empower modern education to adapt, scale, and thrive without limits."
+  title="Why school software has to survive Monday morning"
+  message="Most school systems I have seen were bought for the demo, not for Monday morning. The admissions screen looked polished, but the accounts office still kept a second spreadsheet because the fee rules did not fit. When we build education software, we start in that office and in the staff room, and we only call a feature finished when the person who uses it every day stops needing the workaround."
 />
 
 
@@ -1039,7 +982,7 @@ const EducationSoftware = () => {
           <div className="container">
             <div className="section-title">
               <h2 id="faq-heading">
-                EdTech & Custom Education Software Engineering FAQ
+                Education software development: common questions
               </h2>
               <p>
                 Answers to the most common questions educational institutions
@@ -1067,25 +1010,26 @@ const EducationSoftware = () => {
                   margin: "0 0 12px",
                 }}
               >
-                Scale Your Educational Infrastructure
+                Start with one workflow
               </p>
               <h2 id="cta-heading">
-                Ready to Architect Your Next-Gen EdTech Platform?
+                Which part of the school day costs your staff the most time?
               </h2>
               <p className="ip-cta__desc">
-                Whether you are building an enterprise learning management
-                system, a native cross platform eLearning app, or an intelligent
-                student analytics engine QllmSoft delivers the deep technical
-                stack proficiency and transparent global delivery your
-                engineering roadmap requires.
+                Admissions, attendance, fees or online classes: pick the one that
+                hurts most. We will suggest what to build first, what it would
+                cost and how to pilot it with one class or campus before it goes
+                school-wide.
               </p>
               <div className="ip-cta__buttons">
                 <Link
                   to="/contact"
                   className="ip-btn-primary"
-                  aria-label="Get a free education software consultation from QllmSoft Pakistan"
+                  aria-label="Get a free education software estimate from QllmSoft"
+                  data-quote-link
+                  data-cta-location="cta"
                 >
-                  Get a Free Demo
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20education%20software!"

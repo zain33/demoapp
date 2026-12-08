@@ -73,7 +73,12 @@ const ReviewCard = ({ avatar, name, location, rating, review, link }) => (
    Main Section Component
 ======================= */
 const TestimonialSection = () => {
-  const reviews = clientReviews;
+  // US and UK reviews first: those are the target markets (lead capture plan).
+  const firstMarkets = /USA|UK/;
+  const reviews = [
+    ...clientReviews.filter((r) => firstMarkets.test(r.location)),
+    ...clientReviews.filter((r) => !firstMarkets.test(r.location)),
+  ];
 
   return (
     <section className="section testimonial-section bg-light">

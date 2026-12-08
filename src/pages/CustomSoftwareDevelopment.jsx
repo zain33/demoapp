@@ -125,6 +125,18 @@ const FAQ_DATA = [
     q: "Which industries do you build software for?",
     a: "Business-specific software can support finance, logistics, inventory, document handling, and internal operations. These are application examples rather than claims that one system suits every industry. Discuss sector-specific requirements and any independent security or compliance review your project needs.",
   },
+  {
+    q: "How long does a custom software build usually take?",
+    a: "A focused internal tool with a handful of screens and one integration can often go live within a couple of months. Platforms with several user roles, payments or many integrations take longer and are released in stages, so people start using the first part while the rest is built. You get a dated milestone plan after a short discovery, before you commit to the full build.",
+  },
+  {
+    q: "Should we pay a fixed price or by the hour?",
+    a: "Fixed price suits work whose scope is written down and unlikely to move: you know the number before anything starts. Hourly billing or a dedicated developer suits work where you expect to learn and change direction as you go. A common middle path is a fixed-price discovery and first release, then a monthly team for everything after it.",
+  },
+  {
+    q: "Who owns the source code when the project ends?",
+    a: "You do. The contract assigns the source code, designs and documentation to you once invoices are paid, and the repository is handed over with deployment notes so another team could pick it up without calling us.",
+  },
 ];
 
 const schemaFAQ = {
@@ -222,7 +234,7 @@ const CustomSoftwareDevelopment = () => {
             <p className="csd-hero__eyebrow">Software Development Services</p>
 
             <h1 className="csd-hero__title">
-              Custom Software Development for Business Systems
+              Custom Software Development Services
             </h1>
 
             <p className="csd-hero__sub">
@@ -510,7 +522,7 @@ const CustomSoftwareDevelopment = () => {
               </p>
               <div className="csd-final-cta__buttons">
                 <Link to="/contact" className="btn btn-primary" aria-label="Get your free software development consultation from QllmSoft">
-                  Get Your Free Consultation
+                  Get a free estimate
                 </Link>
                 <a href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20a%20custom%20software%20project!" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light" aria-label="Chat with QllmSoft on WhatsApp about your software development project">
                   Chat on WhatsApp

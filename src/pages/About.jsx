@@ -187,13 +187,13 @@ const About = () => {
       <Helmet>
         {/* Title, identity + brand, globally framed */}
         <title>
-          About QllmSoft | Software Development Company Serving Clients Worldwide
+          About QllmSoft | Software Development Company Since 2015
         </title>
 
         {/* Description, E-E-A-T + commercial intent, global framing */}
         <meta
           name="description"
-          content="QllmSoft has been building custom software for businesses worldwide since 2015. 50+ projects, clients across North America, Europe, and the Middle East, 100% Upwork Job Success Score."
+          content="QllmSoft has built custom software since 2015: 50+ projects for clients in North America, Europe and the Middle East, with a 100% Upwork Job Success Score."
         />
 
         {/* Keywords */}
@@ -215,7 +215,7 @@ const About = () => {
         <meta property="og:site_name" content="QllmSoft" />
         <meta
           property="og:title"
-          content="About QllmSoft | Software Development Company Serving Clients Worldwide"
+          content="About QllmSoft | Software Development Company Since 2015"
         />
         <meta
           property="og:description"
@@ -700,7 +700,7 @@ const About = () => {
                 a free discovery call, no commitment required.
               </p>
               <Link to="/contact" className="btn btn-primary">
-                Get a Free Consultation
+                Get a free estimate
               </Link>
             </div>
           </div>

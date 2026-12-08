@@ -227,6 +227,9 @@ export default function GuestPostPage() {
       <Helmet>
         <title>Write for Us | Join Our Expert Contributor Network | QllmSoft</title>
         <meta name="description" content="Join QllmSoft as an Expert Contributor. Submit a guest post on LLMs, AI infrastructure, prompt engineering, MLOps, or developer tools." />
+        {/* Kept live for contributors, but out of Google: a public guest-post
+            page signals a link-selling site and attracts spam (SEO plan P3). */}
+        <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={PAGE_URL} />
         <script type="application/ld+json">{JSON.stringify(schemaOrganization)}</script>
         <script type="application/ld+json">{JSON.stringify(schemaWebPage)}</script>

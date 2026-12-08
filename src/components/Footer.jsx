@@ -1,7 +1,8 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Linkedin, Facebook, Instagram, ArrowUp, Youtube, Twitter } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Linkedin, Facebook, Instagram, ArrowUp, Youtube, Twitter } from 'lucide-react';
 import { companyInfo, navigationLinks } from '../data/mock';
+import { WORKING_HOURS } from '../data/leadConfig';
 import logo from '../assets/qllmsoft-web-desktop-mobile-app-logo.webp';
 import './Footer.css';
 
@@ -97,11 +98,25 @@ const useParticles = (canvasRef) => {
 };
 
 const services = [
-  ['/website-development-services', 'Web Development'],
+  ['/custom-software-development-services', 'Custom Software'],
+  ['/dotnet-upgrade-services', '.NET 8 to .NET 10 Upgrade'],
+  ['/web-application-development-services', 'Web Applications'],
+  ['/website-development-services', 'Website Development'],
   ['/mobile-app-development', 'Mobile Apps'],
   ['/api-development-services', 'API Development'],
-  ['/custom-software-development-services', 'Custom Software'],
-  ['/digital-marketing-services', 'Digital Marketing'],
+];
+
+/* Lead magnets and buyer guides (SEO plan P3: promote the calculator and
+   checklist site-wide; they convert visitors who are not ready to talk). */
+const resources = [
+  ['/software-development-cost-calculator', 'Software Cost Calculator'],
+  ['/software-project-requirements-checklist', 'Requirements Checklist'],
+  ['/pricing', 'Pricing and Rates'],
+  ['/is-it-safe-to-outsource-software-development-to-pakistan', 'Is Outsourcing to Pakistan Safe?'],
+  ['/pakistan-software-team-for-european-companies', 'For European Companies'],
+  ['/pakistan-vs-india-vs-eastern-europe-dotnet-developers', 'Pakistan vs India vs Europe'],
+  ['/ai-document-management-vs-sharepoint', 'QllmDocs vs SharePoint'],
+  ['/write-for-us', 'Write for Us'],
 ];
 
 const Footer = () => {
@@ -155,11 +170,11 @@ const Footer = () => {
             </ul>
           </nav>
 
-          <nav className="footer-col" aria-label="Products">
-            <h4>Products</h4>
+          <nav className="footer-col" aria-label="Resources">
+            <h4>Resources</h4>
             <ul>
-              <li><a href="https://qllmdocs.com" target="_blank" rel="noopener noreferrer">QllmDocs</a></li>
-              <li><a href="https://zain33-001-site4.ktempurl.com/" target="_blank" rel="noopener noreferrer">QllmFO</a></li>
+              {resources.map(([p, n]) => <li key={p}><Link to={p}>{n}</Link></li>)}
+              <li><a href="https://qllmdocs.com" target="_blank" rel="noopener noreferrer">QllmDocs (product)</a></li>
             </ul>
           </nav>
 
@@ -169,8 +184,9 @@ const Footer = () => {
               <li><MapPin size={16} /><span>{companyInfo.address}</span></li>
               <li><Phone size={16} /><a href={`tel:${companyInfo.phone}`}>{companyInfo.phone}</a></li>
               <li><Mail size={16} /><a href={`mailto:${companyInfo.email}`}>{companyInfo.email}</a></li>
+              <li><Clock size={16} /><span>{WORKING_HOURS.shortDays}, {WORKING_HOURS.local}</span></li>
             </ul>
-            <Link to="/contact" className="footer-cta">Get a free quote</Link>
+            <Link to="/contact#quote" className="footer-cta" data-quote-link data-cta-location="footer">Get a free estimate</Link>
           </div>
         </div>
 

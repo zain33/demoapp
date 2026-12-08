@@ -33,22 +33,25 @@
 
   <link rel="icon" href="%PUBLIC_URL%/qllm-soft-favicon.png" type="image/png" />
 
-  <!-- GA4: DELAYED 3s after load. Skipped during react-snap prerendering. -->
+  <!-- GA4: the gtag queue exists immediately so lead events fired early
+       (form submits, WhatsApp clicks) are kept; only the library download is
+       delayed 3s after load. Skipped during react-snap prerendering. -->
   <script>
-    window.addEventListener('load', function() {
+    (function () {
       if (/ReactSnap/.test(navigator.userAgent)) return;
-      setTimeout(function() {
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-26M61EXJ7H';
-        document.head.appendChild(s);
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        window.gtag = gtag;
-        gtag('js', new Date());
-        gtag('config', 'G-26M61EXJ7H');
-      }, 3000);
-    });
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-26M61EXJ7H');
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-26M61EXJ7H';
+          document.head.appendChild(s);
+        }, 3000);
+      });
+    })();
   </script>
 </head>
 

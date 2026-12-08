@@ -113,7 +113,7 @@ const schemaService = {
   "@type": "Service",
   "@id": PAGE_URL + "#service",
   serviceType: "Finance Management System Development",
-  name: "Finance Management System | Cloud-Based & Automated Reporting",
+  name: "Custom Finance Management Software Development",
   description:
     "QllmSoft builds cloud-based finance management systems to automate financial reporting, budgeting, approvals, and multi-branch finance operations, custom built for your workflows.",
   provider: { "@id": "https://qllmsoft.com/#organization" },
@@ -212,10 +212,10 @@ const FinanceManagementSystem = () => {
   return (
     <>
       <Helmet>
-        <title>Finance Management System | Cloud Based & Automated Reporting | QllmSoft</title>
+        <title>Custom Finance Management Software Development | QllmSoft</title>
         <meta
           name="description"
-          content="QllmSoft builds cloud-based finance management systems to automate financial reporting, budgeting, approvals, and multi-branch finance operations. Custom-built and secure."
+          content="Custom finance management software that automates reporting, budgets, approvals and multi-branch accounts, built around how your finance team works."
         />
         <meta
           name="keywords"
@@ -228,7 +228,7 @@ const FinanceManagementSystem = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Finance Management System | Cloud-Based & Automated Reporting | QllmSoft" />
+        <meta property="og:title" content="Custom Finance Management Software Development | QllmSoft" />
         <meta property="og:description" content="Custom finance management system built by QllmSoft — budgets, approvals, reporting, and multi-branch control in one secure platform." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -283,12 +283,13 @@ const FinanceManagementSystem = () => {
                 scattered spreadsheets and email approval chains with one
                 secure platform: multi-branch budgeting, automated expense
                 tracking, centralized reporting, and a clear audit trail for
-                every decision.
+                every decision. See how one came together in our{" "}
+                <Link to="/projects/financial-management-system">financial management system case study</Link>.
               </p>
 
               <div className="ip-hero__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free finance system consultation from QllmSoft">
-                  Get a Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20an%20Enterprise%20Finance%20Management%20System!"
@@ -614,7 +615,7 @@ const FinanceManagementSystem = () => {
               </p>
               <div className="ip-cta__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free finance system consultation from QllmSoft">
-                  Get Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20a%20Finance%20Management%20System!"

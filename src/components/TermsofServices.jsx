@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
+import SEO from "./SEO";
 import './TermsofServices.css';
 import heroImage from "../assets/termsofservices.jpg"; // Replace with your own hero image
 
@@ -28,7 +29,11 @@ const TermsOfServices = () => {
 
   return (
     <main className="tos-page">
-      <title>Terms of Services | QllmSoft</title>
+      <SEO
+        title="Terms of Services | QllmSoft"
+        description="The terms that govern use of the QllmSoft website and our software development, design and consulting services."
+        url="https://qllmsoft.com/terms-of-services"
+      />
 
       {/* Hero Section */}
       <section

@@ -52,7 +52,7 @@ import { schemaOrganization } from "../data/schema";
 /* ─── Constants ──────────────────────────────────────────── */
 const PAGE_URL = 'https://qllmsoft.com/hire-dotnet-developers-pakistan';
 const OG_IMAGE  = 'https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg';
-const PAGE_TITLE = 'Hire .NET Developers in Pakistan | Dedicated & Remote | QllmSoft';
+const PAGE_TITLE = 'Hire .NET Developers in Pakistan | QllmSoft';
 const PAGE_DESCRIPTION =
   'Hire dedicated, remote, or offshore .NET developers in Pakistan. ASP.NET Core & .NET 8 experts, lower cost than US/UK agencies. Start in days.';
 

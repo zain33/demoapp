@@ -25,7 +25,7 @@ const COMPANY_URL = "https://qllmsoft.com";
 const PAGE_URL = `${COMPANY_URL}/ai-document-management-software`;
 const TITLE = "AI Document Management Software | QllmDocs by QllmSoft";
 const DESCRIPTION =
-  "AI document management software for document controllers: searchable metadata, AskAI natural-language search, role-based access, encryption and Excel/CSV export.";
+  "AI document management software for document controllers: searchable metadata, AskAI natural-language search, role-based access and Excel export.";
 
 const features = [
   { icon: FolderLock, title: "One secure document home", text: "Bring important business files into a centralized cloud repository instead of scattered drives, inboxes, and folders." },
@@ -252,6 +252,12 @@ function QllmDocsPage() {
               Visit qllmdocs.com <ArrowUpRight size={16} />
             </a>
            
+            <Link className="qdocs-text-link" to="/ai-document-management-vs-sharepoint">
+              QllmDocs vs SharePoint <ArrowUpRight size={16} />
+            </Link>
+            <Link className="qdocs-text-link" to="/projects/ai-document-management-system">
+              Read the QllmDocs case study <ArrowUpRight size={16} />
+            </Link>
             <a className="qdocs-text-link" href={COMPANY_URL}>
               More from QllmSoft <ArrowUpRight size={16} />
             </a>

@@ -152,7 +152,7 @@ const DigitalMarketingServices = () => {
     <>
       <Helmet>
         <title>Digital Marketing Services | SEO, Social Media & PPC | QllmSoft</title>
-        <meta name="description" content="QllmSoft provides digital marketing services: SEO, social media marketing, PPC ads, content and email automation, with clear monthly reporting. Get a free strategy call." />
+        <meta name="description" content="Digital marketing services from QllmSoft: SEO, social media, PPC and email automation, with plain monthly reports that tie spend to enquiries." />
         <meta name="keywords" content="digital marketing services, digital marketing agency, SEO services, social media marketing, PPC advertising, content marketing, email marketing automation, digital marketing company Pakistan" />
         <meta name="author" content="QllmSoft" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />

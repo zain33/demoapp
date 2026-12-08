@@ -218,7 +218,7 @@ const OutsourceWebDevelopmentPakistan = () => {
         <title>Outsource Web Development to Pakistan | QllmSoft</title>
         <meta
           name="description"
-          content="Outsource web development to Pakistan through QllmSoft — project-based builds, a dedicated developer, or a full outsourced team, with clear IP ownership and NDA on day one."
+          content="Outsource web development to Pakistan through QllmSoft: a fixed-scope build, a dedicated developer or a full team, with NDA and IP ownership from day one."
         />
         <meta
           name="keywords"
@@ -534,7 +534,7 @@ const OutsourceWebDevelopmentPakistan = () => {
             </p>
             <div className="owp-hero__actions">
               <Link to="/contact" className="owp-btn owp-btn--primary" aria-label="Get a free outsourcing consultation from QllmSoft">
-                Get a Free Consultation
+                Get a free estimate
               </Link>
               <a
                 href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20outsourcing%20our%20web%20development!"

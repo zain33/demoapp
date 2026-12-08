@@ -112,7 +112,7 @@ const HireReactDevelopers = () => {
   return (
     <>
       <Helmet>
-        <title>Hire React Developers in Pakistan | Dedicated ReactJS Engineers | QllmSoft</title>
+        <title>Hire React Developers in Pakistan | QllmSoft</title>
         <meta name="description" content="Hire expert React developers in Pakistan from QllmSoft. Dedicated, remote, and offshore ReactJS engineers for SPAs, dashboards, and full-stack apps." />
         <meta name="author" content="QllmSoft" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -120,7 +120,7 @@ const HireReactDevelopers = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Hire React Developers in Pakistan | Dedicated ReactJS Engineers | QllmSoft" />
+        <meta property="og:title" content="Hire React Developers in Pakistan | QllmSoft" />
         <meta property="og:description" content="Dedicated, remote, and offshore React.js developers in Pakistan. Senior ReactJS engineers at a lower cost than US/UK agencies." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />

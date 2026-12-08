@@ -10,6 +10,12 @@ import {
   articleAuthorSchema,
 } from "../data/authorsData";
 import { ArticleServiceLink } from "../components/RelatedReading";
+import redirects from "../data/redirects.json";
+import { CONTACT_EMAIL, CONTACT_PHONE } from "../data/leadConfig";
+
+const MERGED = Object.fromEntries(
+  redirects.merges.filter((m) => m.enabled).map((m) => [m.from, m.to])
+);
 
 const SectionListItem = ({ text }) => <li>{text}</li>;
 
@@ -100,9 +106,36 @@ const BlogSection = ({ heading, paragraphs, list, html, table, detailedList }) =
   </div>
 );
 
+// Sidebar call to action written per topic, so 30+ posts do not repeat one line.
+const SIDEBAR_CTA = {
+  Development: ["Have a build in mind?", "Tell us what it needs to do and get a rough cost and timeline within one business day."],
+  eCommerce: ["Outgrowing your store?", "Tell us where it hurts and we will say whether to optimise, extend or rebuild."],
+  Outsourcing: ["Thinking about an offshore team?", "Tell us the role or project and we will reply with rates, availability and a plan."],
+  "Hiring Guide": ["Need a developer you can trust?", "Tell us the role and we will introduce a vetted engineer and a paid trial plan."],
+  Hiring: ["Need a developer you can trust?", "Tell us the role and we will introduce a vetted engineer and a paid trial plan."],
+  "Document Management": ["Drowning in shared drives?", "See how QllmDocs or a custom document workflow would fit the way your team files and finds things."],
+  "Pricing Guide": ["Want a number for your project?", "Describe it in a few lines and get an estimate, not a sales call."],
+  "Mobile Development": ["Planning an app?", "Share the idea and we will send a realistic cost and timeline for the first release."],
+  "Education Tech": ["Running a school or EdTech product?", "Tell us which workflow costs your staff the most time and we will suggest where to start."],
+  "AI & Innovation": ["Considering AI for a real workflow?", "Tell us the problem and the data you have, and we will suggest a small pilot."],
+  "Healthcare AI": ["Considering AI for your practice?", "Tell us the workflow and the safeguards you need, and we will suggest a small, safe pilot."],
+  "Legacy Modernization": ["Stuck on an old system?", "Tell us what it runs on and we will outline a safe path off it, one phase at a time."],
+};
+const sidebarCta = (category) => {
+  const [title, text] = SIDEBAR_CTA[category] || ["Working on something similar?", "Tell us about it and get a free estimate within one business day."];
+  return { title, text };
+};
+
 const BlogArticle = () => {
   const { slug } = useParams();
   const post = blogPostsData[slug];
+
+  // Posts merged into a service page (the server sends a 301; this covers
+  // in-app navigation and stale links).
+  const mergedInto = MERGED[`/blog/${slug}`];
+  if (mergedInto) {
+    return <Navigate to={mergedInto} replace />;
+  }
 
   if (!post) {
     return <Navigate to="/blog" replace />;
@@ -141,6 +174,8 @@ const BlogArticle = () => {
         url={post.canonicalUrl}
         image={abs(post.image)}
         schema={schemas[0]}
+        type="article"
+        robots={post.noindex ? "noindex, follow" : undefined}
       />
 
       {schemas.slice(1).map((additionalSchema, index) => (
@@ -238,23 +273,24 @@ const BlogArticle = () => {
               </div>
 
               <div className="sidebar-cta">
-                <h3>Ready to Start Your Project?</h3>
-                <p>
-                  Let us discuss how QllmSoft can help transform your business
-                  with custom software solutions.
-                </p>
+                <h3>{sidebarCta(post.category).title}</h3>
+                <p>{sidebarCta(post.category).text}</p>
                 <Link to="/contact" className="btn btn-primary">
-                  Get Free Quote
+                  Get a free estimate
                 </Link>
               </div>
 
               <div className="sidebar-contact">
                 <h4>Quick Contact</h4>
                 <p>
-                  <strong>Email:</strong> qllmsoft@gmail.com
+                  <strong>Email:</strong>{" "}
+                  <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
                 </p>
                 <p>
-                  <strong>Phone:</strong> +92 334 8229288
+                  <strong>WhatsApp:</strong>{" "}
+                  <a href={`https://wa.me/${CONTACT_PHONE.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer">
+                    {CONTACT_PHONE}
+                  </a>
                 </p>
               </div>
             </aside>
@@ -271,7 +307,7 @@ const BlogArticle = () => {
             solutions.
           </p>
           <Link to="/contact" className="btn btn-primary">
-            Contact Us Today
+            Get a free estimate
           </Link>
         </div>
       </section>

@@ -16,7 +16,7 @@ export const FACTS = {
   globalClients: "50+",
   upworkScore: "100%",
   freelancerRating: "5",
-  reviewCount: "47+",
+  reviewCount: "40+", // Freelancer showed 5.0 from 43 reviews on 2026-12-08; raise if Upwork reviews are counted too
   phone: "+92-334-8229288",
   email: "qllmsoft@gmail.com",
 };
@@ -60,7 +60,11 @@ export const schemaOrganization = {
     "Software Outsourcing",
   ],
   sameAs: [
-    "https://www.linkedin.com/company/qllmsoft",
+    "https://www.linkedin.com/company/qllmsoft/",
+    "https://www.facebook.com/qllmsoft/",
+    "https://www.youtube.com/@QllmSoft",
+    "https://x.com/qllmsoft",
+    "https://www.instagram.com/qllmsoft/",
     "https://www.freelancer.com/u/mrprogrmmr",
     "https://www.upwork.com/freelancers/zainulabedinpk",
   ],

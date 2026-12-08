@@ -1,0 +1,260 @@
+/* Inline quote form shown above the footer on service pages, the homepage,
+   blog posts and /contact. Prefixed qs- so it never collides with page CSS. */
+
+.qs-quote {
+  scroll-margin-top: 110px;
+  background: linear-gradient(160deg, #0f2744 0%, #0d3a6e 60%, #1e5aa8 100%);
+  color: #fff;
+  padding: 72px 20px;
+}
+
+.qs-quote__inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.qs-quote__eyebrow {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(237, 183, 2, 0.16);
+  color: #f6cf4a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.qs-quote h2 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.2;
+}
+
+.qs-quote__intro {
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.qs-quote__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.qs-quote__trust li {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.qs-quote__risks {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.qs-quote__risks li {
+  display: grid;
+  gap: 3px;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.qs-quote__risks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #edb702 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f2744' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+
+.qs-quote__risks strong {
+  color: #fff;
+}
+
+.qs-quote__risks span {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.95rem;
+}
+
+.qs-quote__hours {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.qs-quote__magnets {
+  margin: 14px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.92rem;
+}
+
+.qs-quote__magnets a {
+  color: #edb702;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.qs-quote__card {
+  background: #fff;
+  color: #2d3748;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 24px 60px rgba(4, 16, 34, 0.35);
+}
+
+.qs-quote__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.qs-quote__form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a365d;
+}
+
+.qs-quote__form label span {
+  font-weight: 400;
+  color: #718096;
+}
+
+.qs-quote__wide,
+.qs-quote__submit,
+.qs-quote__note,
+.qs-quote__error {
+  grid-column: 1 / -1;
+}
+
+.qs-quote__form input,
+.qs-quote__form select,
+.qs-quote__form textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  background: #fff;
+  color: #2d3748;
+  font: inherit;
+  font-weight: 400;
+}
+
+.qs-quote__form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.qs-quote__form input:focus,
+.qs-quote__form select:focus,
+.qs-quote__form textarea:focus {
+  outline: none;
+  border-color: #1e5aa8;
+  box-shadow: 0 0 0 3px rgba(30, 90, 168, 0.18);
+}
+
+.qs-quote__hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+}
+
+.qs-quote__submit {
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #edb702;
+  color: #0f2744;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.qs-quote__submit:hover:not(:disabled) {
+  background: #f6cf4a;
+  transform: translateY(-1px);
+}
+
+.qs-quote__submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.qs-quote__note,
+.qs-quote__error {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #4a5568;
+}
+
+.qs-quote__error {
+  color: #c53030;
+}
+
+.qs-quote__done {
+  display: grid;
+  gap: 18px;
+  font-size: 1.05rem;
+}
+
+.qs-quote__done p {
+  margin: 0;
+}
+
+.qs-quote__wa {
+  justify-self: start;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: #25d366;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .qs-quote {
+    padding: 56px 16px;
+  }
+
+  .qs-quote__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 520px) {
+  .qs-quote__card {
+    padding: 22px 18px;
+  }
+
+  .qs-quote__form {
+    grid-template-columns: 1fr;
+  }
+}

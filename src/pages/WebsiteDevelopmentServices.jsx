@@ -42,7 +42,7 @@ import { schemaOrganization } from "../data/schema";
 const PortfolioPdf = "/pdfs/QllmSoft - Website Development Portfolio.pdf";
 /* ─── Page constants ──────────────────────────────────────── */
 const PAGE_URL = "https://qllmsoft.com/website-development-services";
-const PAGE_TITLE = "Website Development for Business & eCommerce | QllmSoft";
+const PAGE_TITLE = "Website Development Services, from $500 | QllmSoft";
 const PAGE_DESCRIPTION = "Get a business website, ecommerce storefront or content-led site built around your goals. Discuss design, integrations and your project estimate.";
 const OG_IMAGE =
   "https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg";
@@ -568,7 +568,7 @@ const WebsiteDevelopmentServices = () => {
             </p>
 
             <h1 className="wds-hero__title" id="svc-hero-h1">
-              Website Development for Business & eCommerce
+              Website Development Services for Growing Businesses
             </h1>
 
             <p className="wds-hero__sub">
@@ -589,7 +589,7 @@ const WebsiteDevelopmentServices = () => {
                 className="btn btn-primary"
                 aria-label="Get a free web development consultation from QllmSoft"
               >
-                Get Free Consultation
+                Get a free estimate
               </Link>
               <Link
                 to="/projects"
@@ -1212,7 +1212,7 @@ const WebsiteDevelopmentServices = () => {
                     className="btn btn-primary"
                     aria-label={`Request a proposal for ${p.title}`}
                   >
-                    Request a Proposal
+                    Get a quote for this package
                   </Link>
                 </article>
               ))}

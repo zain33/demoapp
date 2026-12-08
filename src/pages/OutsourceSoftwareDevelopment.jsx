@@ -127,6 +127,14 @@ const FAQ_DATA = [
     q: 'Which industries benefit most from outsourcing software development to Pakistan?',
     a: 'Software outsourcing to Pakistan delivers strong results across healthcare and telemedicine, fintech and banking, eCommerce and retail, education and eLearning, real estate and property management, logistics and supply chain, and AI and SaaS startups. QllmSoft has delivered specialized solutions across all these sectors for clients in the US, UK, UAE, and Saudi Arabia.',
   },
+  {
+    q: "Can we outsource only the API or integration layer?",
+    a: "Yes. Many clients keep their front end in-house and hand us the API, the integrations with payment, ERP or CRM systems, or an automated API test suite. Both teams build against one agreed OpenAPI specification, so nobody is guessing what the other side will send.",
+  },
+  {
+    q: "What do we receive at the end of an outsourced project?",
+    a: "The source code in your own repository, documentation and an API specification where relevant, automated tests, deployment notes and a short runbook for the most likely failures, so your own developers can run and extend the system without us.",
+  },
 ];
 
 /* ─── JSON-LD: FAQPage ────────────────────────────────────── */
@@ -196,10 +204,10 @@ const OutsourceSoftwareDevelopment = () => {
           SEO HEAD
       ════════════════════════════════════════════════ */}
       <Helmet>
-        <title>Outsource Software Development to Pakistan | 60% Cost Savings | QllmSoft</title>
+        <title>Outsource Software Development to Pakistan | QllmSoft</title>
         <meta
           name="description"
-          content="Outsource software development to Pakistan with QllmSoft. Save 60–70% on costs, access elite .NET, React, Flutter & AI developers, and accelerate delivery. Trusted by businesses in the US, UK, UAE, and Europe. Free consultation."
+          content="Outsource software development to Pakistan with QllmSoft: .NET, React, mobile and AI developers, fixed quotes or dedicated teams, and IP assigned to you."
         />
         <meta
           name="keywords"
@@ -213,7 +221,7 @@ const OutsourceSoftwareDevelopment = () => {
         <meta property="og:type"         content="website" />
         <meta property="og:url"          content={PAGE_URL} />
         <meta property="og:site_name"    content="QllmSoft" />
-        <meta property="og:title"        content="Outsource Software Development to Pakistan | 60% Cost Savings | QllmSoft" />
+        <meta property="og:title"        content="Outsource Software Development to Pakistan | QllmSoft" />
         <meta property="og:description"  content="Save 60–70% on software development costs by outsourcing to Pakistan. Elite .NET, React, Flutter & AI developers. Trusted by US, UK, UAE, and European businesses." />
         <meta property="og:image"        content={OG_IMAGE} />
         <meta property="og:image:width"  content="1200" />
@@ -292,7 +300,7 @@ const OutsourceSoftwareDevelopment = () => {
                   className="btn btn-primary osd-btn-primary"
                   aria-label="Get a free outsourcing consultation from QllmSoft Pakistan"
                 >
-                  Get Free Quote
+                  Get a free estimate
                 </Link>
                 <Link
                   to="/services"
@@ -1134,7 +1142,7 @@ const OutsourceSoftwareDevelopment = () => {
                   className="btn btn-primary osd-btn-primary"
                   aria-label="Get a free outsourcing consultation with QllmSoft Pakistan"
                 >
-                  📞 Get Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="mailto:info@qllmsoft.com"

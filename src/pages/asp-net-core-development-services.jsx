@@ -18,7 +18,7 @@ const ORG_ID = `${SITE}/#organization`;
 const PAGE_ID = `${PAGE_URL}#webpage`;
 const SERVICE_ID = `${PAGE_URL}#service`;
 
-const TITLE = "ASP.NET Core Development Services & Migration | QllmSoft";
+const TITLE = "ASP.NET Core Development Company | QllmSoft";
 const DESCRIPTION =
   "Hire ASP.NET Core developers to build APIs and web applications or migrate from .NET Framework. C#, Azure, CI/CD and clear timelines. Talk to QllmSoft.";
 
@@ -125,6 +125,14 @@ const FAQS = [
   {
     q: "Do you handle deployment and hosting, or just write the code?",
     a: "Both, if you want it. Most of our ASP.NET Core work ends up on Azure: App Service for straightforward deployments, or Azure Kubernetes Service when the system needs to scale horizontally under load. We set up the CI/CD pipeline as part of the build, not as an afterthought, so deployments aren't a manual process someone has to remember to run correctly.",
+  },
+  {
+    q: "Which .NET version should a new ASP.NET Core project target?",
+    a: ".NET 10. It is the current long-term support release, supported until November 2028, while .NET 8 and .NET 9 left support on 10 November 2026. If an existing app is still on .NET 8, our .NET upgrade service moves it across on a fixed quote.",
+  },
+  {
+    q: "Can you fix an ASP.NET Core app that has become slow?",
+    a: "Usually, yes. We profile before we touch anything: slow queries, chatty Entity Framework calls, missing caching and blocking calls inside async code are the usual causes. You get a short list of fixes ranked by impact before anyone talks about a rewrite.",
   },
 ];
 

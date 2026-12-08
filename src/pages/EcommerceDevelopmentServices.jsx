@@ -37,7 +37,7 @@ import { schemaOrganization } from "../data/schema";
 
 const PAGE_URL = 'https://qllmsoft.com/ecommerce-development-services';
 const OG_IMAGE = 'https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg';
-const PAGE_TITLE = "Custom Ecommerce Development & Integrations | QllmSoft";
+const PAGE_TITLE = "Ecommerce Development Services & Integrations | QllmSoft";
 const PAGE_DESCRIPTION =
   "Build a custom storefront around your checkout, pricing and inventory workflows. Discuss ecommerce integrations, migration and ongoing costs with QllmSoft.";
 
@@ -214,7 +214,7 @@ const EcommerceDevelopmentServices = () => {
                 </div>
 
                 <h1 className="ecom-hero__title">
-                  E-Commerce Development <span className="ecom-accent">Services</span>
+                  Ecommerce Development <span className="ecom-accent">Services</span>
                 </h1>
 
                 <p className="ecom-hero__direct-answer">

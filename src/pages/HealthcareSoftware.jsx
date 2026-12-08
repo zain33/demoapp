@@ -212,10 +212,10 @@ const HealthcareSoftware = () => {
   return (
     <>
       <Helmet>
-        <title>Healthcare Software Development Services in Pakistan | HIPAA-Aligned | QllmSoft</title>
+        <title>Healthcare Software Development in Pakistan | QllmSoft</title>
         <meta
           name="description"
-          content="QllmSoft provides custom HIPAA-aligned healthcare software development in Pakistan — hospital management systems, EMR/EHR, telemedicine apps, clinic management, and healthcare automation."
+          content="Healthcare software development in Pakistan: hospital and clinic systems, EMR/EHR, telemedicine apps and patient workflows built with HIPAA-aligned controls."
         />
         <meta
           name="keywords"
@@ -227,7 +227,7 @@ const HealthcareSoftware = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Healthcare Software Development in Pakistan | HIPAA-Aligned | QllmSoft" />
+        <meta property="og:title" content="Healthcare Software Development in Pakistan | QllmSoft" />
         <meta property="og:description" content="Custom HIPAA-aligned healthcare software — HMS, EMR/EHR, telemedicine, clinic management. Serving Pakistan and global healthcare providers." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -281,7 +281,7 @@ const HealthcareSoftware = () => {
               </p>
               <div className="ip-hero__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free healthcare software consultation from QllmSoft">
-                  Get a Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20healthcare%20software!"
@@ -317,7 +317,7 @@ const HealthcareSoftware = () => {
               ))}
               <div className="ip-hero__stats" aria-label="Key figures">
                 {[
-                  { num: "10+", label: "Years Healthcare Dev" },
+                  { num: "10+", label: "Years Building Software" },
                   { num: "HIPAA", label: "Aligned Builds" },
                   { num: "50+", label: "Projects Delivered" },
                 ].map((s) => (
@@ -702,7 +702,7 @@ const HealthcareSoftware = () => {
               </p>
               <div className="ip-cta__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free healthcare software consultation from QllmSoft Pakistan">
-                  Get Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20healthcare%20software!"

@@ -49,8 +49,8 @@ import {
 import "./Home.css";
 import "animate.css";
 
-const PAGE_TITLE = "QllmSoft | Business Software, Web & Mobile Development";
-const PAGE_DESCRIPTION = "Build software around your business workflows. Explore QllmSoft's custom systems, web applications, mobile apps and API integrations. Discuss your project.";
+const PAGE_TITLE = "Custom Software Development Company | QllmSoft";
+const PAGE_DESCRIPTION = "Custom software, web apps, mobile apps and AI tools for businesses in the US, UK and Europe since 2015. Fixed quotes, weekly demos. Get a free estimate.";
 
 /* ─── JSON-LD unique to Home ────────────────────────────────── */
 const schemaHomePage = {
@@ -153,7 +153,7 @@ const engagementSteps = [
     ),
     body: (
       <>
-        Identify who will use the software, how tasks flow, what systems need to connect, and any technical limits.Agree on deliverables, assumptions, and acceptance criteria so you can compare quotes accurately.
+        Identify who will use the software, how tasks flow, what systems need to connect, and any technical limits. Agree on deliverables, assumptions, and acceptance criteria so you can compare quotes accurately.
       </>
     ),
   },
@@ -170,7 +170,7 @@ const engagementSteps = [
     ),
     body: (
       <>
-      Set clear terms around source code rights, repository access, technical guides, and server hosting.list any third-party tools or software licenses that will stay with the system after launch. </>
+      Set clear terms around source code rights, repository access, technical guides, and server hosting. List any third-party tools or software licenses that will stay with the system after launch. </>
     ),
   },
   {
@@ -338,14 +338,23 @@ const Home = () => {
                   Software that connects the work across your business
                 </h2>
                 <p className="direct-answer">
-               Founded in  2015,  <span className="mustard-highlight">QllmSoft</span> is a <strong>custom software development company</strong>
-                 . When standard, ready made software is not enough for your business, we step in to create custom web applications, mobile application, and system integrations. We specialize in helping teams , When standard software packages fall short.To build the right solution, we start by understanding your teams's daily workflow and the existing tools you already use.
+                  Founded in 2015, <span className="mustard-highlight">QllmSoft</span> is a{" "}
+                  <strong>custom software development company</strong> that steps in when ready-made
+                  software stops fitting the way your business works. Most of our projects begin
+                  the same way: a team that has outgrown its spreadsheets, a system nobody wants to
+                  touch, or two tools that should talk to each other but don't. Before we suggest
+                  anything, we sit with your team's daily workflow and the tools you already use.
                 </p>
                 <p>
-                 Led by Founder Zain Ul Abedin. Our team builds software using ASP.NET Core, C#, React, Angular, SQL Server, and Mobile tools like Flutter And React Native. We select the best tech stack for your project by looking at your current systems, device needs, integrations, and future maintenance requirements. We also provide AI-powered solutions to help businesses automate tasks and gain insights from their data.
+                  The company is led by founder Zain Ul Abedin. We build with ASP.NET Core, C#,
+                  React, Angular and SQL Server, and with Flutter and React Native for mobile. The
+                  stack is chosen for your situation, not ours: your current systems, the devices
+                  your people use, the integrations you need, and who will maintain it in five
+                  years. Where it earns its place, we add AI to automate routine work and surface
+                  what is hiding in your data.
                 </p>
                 <p>
-                  You can read feedbacks from our previous clients on our {" "}
+                  You can read reviews from our previous clients on our{" "}
                   <a href="https://www.upwork.com/freelancers/zainulabedinpk" target="_blank" rel="noopener noreferrer">
                     Upwork
                   </a>
@@ -713,11 +722,11 @@ const Home = () => {
             <div className="cta-content">
               <h2 id="cta-heading">What would you like your software to do better?</h2>
               <p>
-              Walk us through your current workflow, the team members involved, and the tools you need to connect. From there , We will review your needs, discuss delivery options, and define the next steps for a project estimate.
+                Walk us through your current workflow, the people involved, and the tools you need to connect. From there, we review your needs, discuss delivery options, and send a rough cost and timeline within one business day.
               </p>
               <div className="cta-buttons">
-                <Link to="/contact" className="btn btn-primary" aria-label="Get a free software development consultation">
-                  Get free consultation
+                <Link to="/contact" className="btn btn-primary" data-cta-location="home_cta">
+                  Get a free project estimate
                 </Link>
               </div>
             </div>
