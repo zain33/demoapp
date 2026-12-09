@@ -25,7 +25,31 @@ const COMPANY_URL = "https://qllmsoft.com";
 const PAGE_URL = `${COMPANY_URL}/ai-document-management-software`;
 const TITLE = "AI Document Management Software | QllmDocs by QllmSoft";
 const DESCRIPTION =
-  "AI document management software for document controllers: searchable metadata, AskAI natural-language search, role-based access, encryption and Excel/CSV export.";
+  "AI document management software from $6.99 a month: AskAI natural-language search, searchable metadata, role-based access and Excel export. 90 days free.";
+const SIGNUP_URL = `${PRODUCT_URL}/Account/Register`;
+
+/** Plan prices as listed on qllmdocs.com (December 2026). Update both together. */
+const plans = [
+  {
+    name: "Basic",
+    price: "6.99",
+    who: "For one person who files and finds their own records.",
+    points: ["1 user", "100 GB storage", "300 AskAI questions a month", "First 90 days free, no card"],
+  },
+  {
+    name: "Standard",
+    price: "24.99",
+    highlight: true,
+    who: "For a small team working from one shared library.",
+    points: ["Up to 5 users included", "$3.99 for each extra user", "500 GB storage", "1,000 AskAI questions a month"],
+  },
+  {
+    name: "Premium",
+    price: "59.99",
+    who: "For larger teams with a busy archive.",
+    points: ["Unlimited users, $3.99 per added user", "1,000 GB storage", "3,000 AskAI questions a month", "Same features as Standard"],
+  },
+];
 
 const features = [
   { icon: FolderLock, title: "One secure document home", text: "Bring important business files into a centralized cloud repository instead of scattered drives, inboxes, and folders." },
@@ -52,9 +76,12 @@ const faqs = [
   { question: "Who builds QllmDocs?", answer: "QllmSoft designs, develops, and maintains QllmDocs in-house. It is our own product, not a third-party tool we resell." },
   { question: "Is my data secure in QllmDocs?", answer: "QllmDocs uses AES-256 encryption at rest, HTTPS/TLS in transit, two-factor authentication, and role-based access to shared documents." },
   { question: "Can I export document information?", answer: "QllmDocs supports exporting document metadata to Excel or CSV, including filtered datasets." },
+  { question: "How much does QllmDocs cost?", answer: "There are three monthly plans. Basic is $6.99 for one user with 100 GB and 300 AskAI questions. Standard is $24.99 for up to five users with 500 GB and 1,000 questions. Premium is $59.99 with unlimited users, 1,000 GB and 3,000 questions. Each extra user on Standard or Premium is $3.99." },
+  { question: "Is there a free trial?", answer: "Yes. The Basic plan is free for its first 90 days with full access, and signing up does not ask for a credit card. When more colleagues need access, move to Standard or Premium." },
 ];
 
 const proof = [
+  [Cloud, "From $6.99 a month"],
   [BrainCircuit, "AI-powered search"],
   [ShieldCheck, "AES-256 encryption"],
   [UsersRound, "Role-based access"],
@@ -99,6 +126,14 @@ function QllmDocsPage() {
             "AES-256 encryption at rest, HTTPS/TLS in transit, two-factor authentication",
             "Export of document metadata to Excel or CSV",
           ],
+          offers: plans.map((plan) => ({
+            "@type": "Offer",
+            name: `QllmDocs ${plan.name}`,
+            price: plan.price,
+            priceCurrency: "USD",
+            category: "Monthly subscription",
+            url: `${PRODUCT_URL}/#subscribe`,
+          })),
           publisher: { "@type": "Organization", name: "QllmSoft", url: COMPANY_URL },
         },
         {
@@ -252,6 +287,12 @@ function QllmDocsPage() {
               Visit qllmdocs.com <ArrowUpRight size={16} />
             </a>
            
+            <Link className="qdocs-text-link" to="/ai-document-management-vs-sharepoint">
+              QllmDocs vs SharePoint <ArrowUpRight size={16} />
+            </Link>
+            <Link className="qdocs-text-link" to="/projects/ai-document-management-system">
+              Read the QllmDocs case study <ArrowUpRight size={16} />
+            </Link>
             <a className="qdocs-text-link" href={COMPANY_URL}>
               More from QllmSoft <ArrowUpRight size={16} />
             </a>
@@ -337,6 +378,40 @@ function QllmDocsPage() {
               <article key={title}><Icon size={22} /><strong>{title}</strong><span>{text}</span></article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="qdocs-section qdocs-pricing" id="qdocs-pricing" aria-labelledby="qdocs-pricing-title">
+        <div className="qdocs-container">
+          <div className="qdocs-heading">
+            <span className="qdocs-section-label">Plans and pricing</span>
+            <h2 id="qdocs-pricing-title">QllmDocs pricing, billed monthly</h2>
+            <p>
+              Every plan has the whole workspace: add, edit, view and download documents, advanced filters,
+              Excel export and AskAI by text or voice. The plans differ only in seats, storage and how many
+              AskAI questions you can ask each month.
+            </p>
+          </div>
+          <div className="qdocs-feature-grid">
+            {plans.map((plan) => (
+              <article className={`qdocs-feature qdocs-plan${plan.highlight ? " qdocs-plan--highlight" : ""}`} key={plan.name}>
+                <h3>{plan.name}</h3>
+                <p className="qdocs-plan__price"><strong>${plan.price}</strong> a month</p>
+                <p>{plan.who}</p>
+                <ul className="qdocs-check-list">
+                  {plan.points.map((point) => (
+                    <li key={point}><Check size={16} /> {point}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="qdocs-plan__note">
+            US dollars as listed on qllmdocs.com in December 2026, before local tax.{" "}
+            <a className="qdocs-text-link" href={SIGNUP_URL} {...external}>
+              Start the 90-day free trial <ArrowUpRight size={16} />
+            </a>
+          </p>
         </div>
       </section>
 

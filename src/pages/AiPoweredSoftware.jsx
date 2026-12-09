@@ -22,6 +22,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import { FACTS } from '../data/schema';
 import { useInView } from 'react-intersection-observer';
 import './AiPoweredSoftware.css';
 import TestimonialSection from "../components/TestimonialSection";
@@ -163,7 +164,7 @@ const schemaArticle = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   '@id': `${PAGE_URL}#article`,
-  headline: 'AI-Powered Software Solutions | QllmSoft',
+  headline: 'AI Software Development & Integration | QllmSoft',
   description: 'AI-powered software solutions by QllmSoft. Add AI to existing software or build new applications with data pipelines, evaluation, and production integration.',
   url: PAGE_URL,
   author: {
@@ -229,6 +230,14 @@ const FAQ_DATA = [
     q: 'How do you handle AI model updates, drift, and ongoing maintenance?',
     a: 'AI software requires ongoing evaluation because model behavior and real-world data can change after deployment. Machine learning systems may experience data or concept drift, while LLM applications can be affected by model-provider changes, prompt changes, retrieval quality, or shifts in the documents and user questions entering the system. A production setup can therefore include model versioning, evaluation datasets, monitoring, regression tests, usage and cost tracking, and a defined process for retraining or changing models. The maintenance plan should be established during architecture and not treated as an afterthought after launch.',
   },
+  {
+    q: "Is it safe to use our company data with AI?",
+    a: "It can be, with the right design. Agree in writing where data is stored and processed, who can see it, and that it will not be used to train outside models. Sensitive workloads can run inside your own cloud account with encryption and access logs. Ask any AI vendor these same questions before you share a single file.",
+  },
+  {
+    q: "What should we send when we first get in touch about an AI project?",
+    a: "A short brief is enough: the problem in one sentence, how you would measure success, what data you have and where it lives, any privacy rules, the systems involved and a budget range. Most projects then start with a small pilot on your own data, so you see real results before deciding to scale.",
+  },
 ];
 
 /* ─── FAQ Accordion ───────────────────────────────────────── */
@@ -265,7 +274,7 @@ const AiPoweredSoftware = () => {
   return (
     <>
       <Helmet>
-        <title>AI-Powered Software Solutions | QllmSoft</title>
+        <title>AI Software Development & Integration | QllmSoft</title>
         <meta name="description" content="AI-powered software solutions by QllmSoft. Add AI to existing software or build new applications with data pipelines, evaluation, and production integration." />
         <meta name="author"  content={AUTHOR_NAME} />
         <meta name="robots"  content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -274,7 +283,7 @@ const AiPoweredSoftware = () => {
         <meta property="og:type" content="article" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="AI-Powered Software Solutions | QllmSoft" />
+        <meta property="og:title" content="AI Software Development & Integration | QllmSoft" />
         <meta property="og:description" content="Add AI to existing software or build an AI-powered application with production-ready integrations, data pipelines, model evaluation, and monitoring." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -286,7 +295,7 @@ const AiPoweredSoftware = () => {
         <meta property="article:modified_time" content="2026-09-01" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="AI-Powered Software Solutions | QllmSoft" />
+        <meta name="twitter:title" content="AI Software Development & Integration | QllmSoft" />
         <meta name="twitter:description" content="Build or extend AI software with machine learning, NLP, computer vision, LLM integration, automation, and production-focused AI engineering." />
         <meta name="twitter:image" content={OG_IMAGE} />
 
@@ -315,7 +324,7 @@ const AiPoweredSoftware = () => {
                   QllmSoft builds AI-powered software solutions that add intelligent capabilities to existing applications or create new AI-first products from scratch. 
                   We handle data pipelines, model integrations, evaluation workflows, and production controls so your AI features work reliably in real business environments.
                 </strong> 
-                Our team has delivered 50+ AI projects across web applications, internal platforms, customer-facing products, and operational workflows since 2015.
+                We add AI to the kind of software we have built since 2015: web applications, internal platforms, customer-facing products and operational workflows. Our own product, QllmDocs, runs AI search on real business documents every day.
               </p>
 
               <div className="ai-hero__buttons">
@@ -330,8 +339,8 @@ const AiPoweredSoftware = () => {
               <div className="ai-hero__stats" aria-label="AI development track record">
                 {[
                   { num: '10+',  label: 'Years Building Software' },
-                  { num: '50+',  label: 'AI Projects Delivered' },
-                  { num: '5',    label: 'Countries Served' },
+                  { num: FACTS.projectsDelivered,  label: 'Software Projects Delivered' },
+                  { num: FACTS.countriesServed,    label: 'Countries Served' },
                 ].map(s => (
                   <div key={s.label} className="ai-hero__stat">
                     <span className="ai-hero__stat-num">{s.num}</span>
@@ -404,7 +413,7 @@ const AiPoweredSoftware = () => {
 
                 {/* E-E-A-T: "How this was created" disclosure [16] */}
                 <p className="ai-disclosure">
-                  <em>This guidance reflects QllmSoft's experience delivering 50+ AI projects since 2015. We disclose our use of AI-assisted development 
+                  <em>This guidance reflects QllmSoft's experience building software since 2015 and running AI search in production in QllmDocs. We disclose our use of AI-assisted development 
                   where it improves efficiency, but all architectural decisions, evaluation frameworks, and production controls are designed by our engineering team.</em>
                 </p>
               </div>

@@ -1167,10 +1167,10 @@ const LegacyModernization = () => {
               <div className="ip-cta__contact">
                 <h3>Quick Contact</h3>
                 <a
-                  href="mailto:qllmsoft@gmail.com"
+                  href="mailto:info@qllmsoft.com"
                   className="ip-cta__contact-row"
                 >
-                  📧 qllmsoft@gmail.com
+                  📧 info@qllmsoft.com
                 </a>
                 <a
                   href="https://wa.me/923348229288"
@@ -1190,6 +1190,10 @@ const LegacyModernization = () => {
                   Custom Software
                 </Link>
                 <Link to="/api-development-services">API Development</Link>
+                <Link to="/vb6-to-dotnet-migration">VB6 to .NET Migration</Link>
+                <Link to="/ms-access-to-web-app-migration">MS Access to Web App</Link>
+                <Link to="/desktop-to-web-app-migration">Desktop to Web Migration</Link>
+                <Link to="/dotnet-maintenance-support-services">.NET Maintenance &amp; Support</Link>
                 <Link to="/hire-dotnet-developers-pakistan">
                   Hire .NET Developers
                 </Link>

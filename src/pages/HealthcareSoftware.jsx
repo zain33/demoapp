@@ -32,7 +32,7 @@ import HealthCare from "../assets/daycare.webp";
 import HealthCare2 from "../assets/daycare2.webp";
 import HealthCare3 from "../assets/daycare3.webp";
 import TestimonialSection from "../components/TestimonialSection";
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 const PAGE_URL =
   "https://qllmsoft.com/healthcare-software-development-pakistan";
@@ -157,6 +157,14 @@ const FAQ_DATA = [
     a: "Yes. We build integration layers using HL7, FHIR, and custom REST APIs to connect with existing laboratory information systems (LIS), pharmacy management systems, radiology systems (PACS/RIS), and billing platforms. We assess your existing system architecture during discovery and design integration that minimizes disruption to live operations.",
   },
   {
+    q: "Can clinic management software replace the patient system we already use?",
+    a: "Yes, but we check two things first: whether your current system exports patient and appointment records cleanly, and which daily tasks staff cannot afford to lose. If the export is good, a staged move clinic by clinic is safer than a single switch-over weekend.",
+  },
+  {
+    q: "Can one system run several clinic branches?",
+    a: "Yes. Each branch keeps its own doctors, rooms, services, fee schedules and day-end cash, while owners and authorised managers see combined reports across every branch.",
+  },
+  {
     q: "Do you provide post-launch maintenance for healthcare software?",
     a: "Yes. All healthcare software engagements include a defined post-launch support period covering security patch management, performance monitoring, user training, and bug fixes. Ongoing SLA-based maintenance contracts are available for healthcare providers that need continuous support beyond that window.",
   },
@@ -212,10 +220,10 @@ const HealthcareSoftware = () => {
   return (
     <>
       <Helmet>
-        <title>Healthcare Software Development Services in Pakistan | HIPAA-Aligned | QllmSoft</title>
+        <title>Healthcare Software Development in Pakistan | QllmSoft</title>
         <meta
           name="description"
-          content="QllmSoft provides custom HIPAA-aligned healthcare software development in Pakistan — hospital management systems, EMR/EHR, telemedicine apps, clinic management, and healthcare automation."
+          content="Healthcare software development in Pakistan: hospital and clinic systems, EMR/EHR, telemedicine apps and patient workflows built with HIPAA-aligned controls."
         />
         <meta
           name="keywords"
@@ -227,7 +235,7 @@ const HealthcareSoftware = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Healthcare Software Development in Pakistan | HIPAA-Aligned | QllmSoft" />
+        <meta property="og:title" content="Healthcare Software Development in Pakistan | QllmSoft" />
         <meta property="og:description" content="Custom HIPAA-aligned healthcare software — HMS, EMR/EHR, telemedicine, clinic management. Serving Pakistan and global healthcare providers." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -281,7 +289,7 @@ const HealthcareSoftware = () => {
               </p>
               <div className="ip-hero__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free healthcare software consultation from QllmSoft">
-                  Get a Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20healthcare%20software!"
@@ -317,9 +325,9 @@ const HealthcareSoftware = () => {
               ))}
               <div className="ip-hero__stats" aria-label="Key figures">
                 {[
-                  { num: "10+", label: "Years Healthcare Dev" },
+                  { num: "10+", label: "Years Building Software" },
                   { num: "HIPAA", label: "Aligned Builds" },
-                  { num: "50+", label: "Projects Delivered" },
+                  { num: FACTS.projectsDelivered, label: "Projects Delivered" },
                 ].map((s) => (
                   <div key={s.label} className="ip-hero__stat">
                     <span className="ip-hero__stat-num">{s.num}</span>
@@ -702,7 +710,7 @@ const HealthcareSoftware = () => {
               </p>
               <div className="ip-cta__buttons">
                 <Link to="/contact" className="ip-btn-primary" aria-label="Get a free healthcare software consultation from QllmSoft Pakistan">
-                  Get Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20healthcare%20software!"
@@ -720,7 +728,7 @@ const HealthcareSoftware = () => {
             <aside className="ip-cta__right">
               <div className="ip-cta__contact">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com" className="ip-cta__contact-row">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com" className="ip-cta__contact-row">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer" className="ip-cta__contact-row">💬 WhatsApp — replies in 5 mins</a>
                 <a href="tel:+923348229288" className="ip-cta__contact-row">📞 +92 334 8229288</a>
               </div>

@@ -1,19 +1,22 @@
-import React, { lazy, Suspense } from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import React, { lazy, Suspense, useEffect } from "react";
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ChatBot from "./components/ChatBot";
-import WhatsAppButton from "./components/WhatsAppButton";
+import StickyContact from "./components/StickyContact";
+import QuoteForm from "./components/QuoteForm";
+import { installLinkTracking } from "./lib/analytics";
+import { QUOTE_FORM_EXCLUDED, serviceForPath } from "./data/leadConfig";
+import { guidePages } from "./data/guidePages";
+import redirects from "./data/redirects.json";
 import CostCalculator from "./pages/CostCalculator";
 import RequirementsChecklist from "./pages/RequirementsChecklist";
 import EcommerceDevelopmentServices from './pages/EcommerceDevelopmentServices';
 import AspnetCoreDevelopmentServices from './pages/asp-net-core-development-services';
-import OutsourceWebDevelopmentPakistan from "./pages/OutsourceWebDevelopmentPakistan";
 
 
 import WordPressDevelopmentServices from "./pages/WordPressDevelopmentServices";
-import CustomSchoolManagementSoftwareDevelopment from "./pages/CustomSchoolManagementSoftwareDevelopment";
 import CustomBusinessAutomationSolutions from "./pages/CustomBusinessAutomationSolutions";
 
 import AuthorPage from "./pages/AuthorPage";
@@ -56,9 +59,6 @@ const HireAngularDevelopers = lazy(
 const HealthcareSoftware = lazy(() => import("./pages/HealthcareSoftware"));
 const EducationSoftware = lazy(() => import("./pages/EducationSoftware"));
 const LegacyModernization = lazy(() => import("./pages/LegacyModernization"));
-const OutsourceApiDevelopment = lazy(
-	() => import("./pages/OutsourceApiDevelopment"),
-);
 const WebAppDevelopment = lazy(() => import("./pages/WebAppDevelopment"));
 
 
@@ -70,11 +70,29 @@ const GuestPostPage = lazy(
 	() => import("./pages/GuestPostPage"),
 );
 const PakistanWorkflowSoftware = lazy(() => import("./pages/PakistanWorkflowSoftware"));
+const GuidePage = lazy(() => import("./pages/GuidePage"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 import "./styles/global.css";
 import "./App.css";
 import { HelmetProvider } from "react-helmet-async";
 
+/* Merged URLs (SEO plan P2). The server answers with a real 301 from
+   web.config; these client routes only cover in-app navigation. */
+const activeMerges = redirects.merges.filter((m) => m.enabled);
+const mergedPaths = new Set(activeMerges.map((m) => m.from));
+
+/* Inline quote form above the footer on every page except the excluded ones. */
+function SiteQuoteForm() {
+	const { pathname } = useLocation();
+	if (QUOTE_FORM_EXCLUDED.includes(pathname) || mergedPaths.has(pathname)) return null;
+	return <QuoteForm key={pathname} service={serviceForPath(pathname)} />;
+}
+
 function App() {
+	useEffect(() => {
+		installLinkTracking();
+	}, []);
+
 	return (
 		<HelmetProvider>
 			<BrowserRouter>
@@ -83,6 +101,14 @@ function App() {
 					<ScrollToTop />
 					<Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
 						<Routes>
+							{activeMerges
+								.filter((m) => !m.from.startsWith("/blog/"))
+								.map((m) => (
+									<Route key={m.from} path={m.from} element={<Navigate to={m.to} replace />} />
+								))}
+							{guidePages.map((page) => (
+								<Route key={page.path} path={page.path} element={<GuidePage page={page} />} />
+							))}
 							<Route path="/" element={<Home />} />
 							<Route path="/about" element={<About />} />
 							<Route path="/services" element={<Services />} />
@@ -151,7 +177,12 @@ function App() {
 							/>
 							<Route
 								path="/outsource-software-development-to-pakistan"
-								element={<OutsourceSoftwareDevelopment />}
+								element={
+									<>
+										<OutsourceSoftwareDevelopment />
+										<RelatedReading servicePath="/outsource-software-development-to-pakistan" />
+									</>
+								}
 							/>
 							<Route
 								path="/ai-powered-software-solutions"
@@ -185,7 +216,12 @@ function App() {
 							/>
 							<Route
 								path="/legacy-system-modernization-services"
-								element={<LegacyModernization />}
+								element={
+									<>
+										<LegacyModernization />
+										<RelatedReading servicePath="/legacy-system-modernization-services" />
+									</>
+								}
 							/>
 							<Route
 								path="/web-application-development-services"
@@ -195,10 +231,6 @@ function App() {
 										<RelatedReading servicePath="/web-application-development-services" />
 									</>
 								}
-							/>
-							<Route
-								path="/outsource-api-development-to-pakistan"
-								element={<OutsourceApiDevelopment />}
 							/>
 							<Route
 								path="/real-estate-software-development"
@@ -211,11 +243,6 @@ function App() {
 							<Route path="/write-for-us" element={<GuestPostPage />} />
 							<Route path="/payroll-software-development-pakistan" element={<PakistanWorkflowSoftware />} />
 							<Route path="/inventory-management-software-pakistan" element={<PakistanWorkflowSoftware />} />
-							<Route path="/clinic-management-software-pakistan" element={<PakistanWorkflowSoftware />} />
-							<Route
-								path="/outsource-web-development-to-pakistan"
-								element={<OutsourceWebDevelopmentPakistan />}
-							/>
 							<Route
 								path="/software-development-cost-calculator"
 								element={<CostCalculator />}
@@ -237,28 +264,23 @@ function App() {
 								element={<WordPressDevelopmentServices />}
 							/>
 							<Route
-								path="/custom-school-management-software-development"
-								element={<CustomSchoolManagementSoftwareDevelopment />}
-							/>
-							<Route
 								path="/custom-business-automation-solutions"
 								element={<CustomBusinessAutomationSolutions />}
 							/>
 							<Route path="/outsource-mobile-app-development-to-pakistan"
-  element={<Navigate to="/blog/outsource-mobile-app-development-to-pakistan" replace />} />
+  element={<Navigate to="/outsource-software-development-to-pakistan" replace />} />
 							<Route
 	path="/mobile-app-development-cost-in-pakistan"
 	element={<Navigate to="/blog/mobile-app-development-cost-in-pakistan" replace />}
 />
 							<Route path="/author/:authorSlug" element={<AuthorPage />} />
-							
-
-
+							<Route path="*" element={<NotFound />} />
 						</Routes>
+						<SiteQuoteForm />
 					</Suspense>
 					<Footer />
 					<div>
-						<WhatsAppButton />
+						<StickyContact />
 						<ChatBot />
 					</div>
 				</div>

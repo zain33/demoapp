@@ -250,3 +250,11 @@
     linear-gradient(115deg, #0c3670, #1455a0);
   background-size: 60px 60px, 60px 60px, auto;
 }
+/* Pricing */
+.qdocs-pricing { background: var(--qd-soft); }
+.qdocs-plan h3 { margin-top: 0; }
+.qdocs-plan__price { margin: 0 0 10px !important; color: var(--qd-ink) !important; }
+.qdocs-plan__price strong { font-size: 2rem; letter-spacing: -.03em; color: var(--qd-navy); }
+.qdocs-plan .qdocs-check-list { margin-top: 16px; }
+.qdocs-plan--highlight { border-color: var(--qd-blue-bright); box-shadow: 0 5px 0 #cfe2fb, 0 18px 38px rgba(20, 85, 160, .14); }
+.qdocs-plan__note { margin: 24px 0 0; color: var(--qd-muted); font-size: .9rem; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }

@@ -44,7 +44,7 @@ import { schemaOrganization } from "../data/schema";
 const PortfolioPdf = "/pdfs/QllmSoft - Website Development Portfolio.pdf";
 /* ─── Page constants ──────────────────────────────────────── */
 const PAGE_URL = "https://qllmsoft.com/website-development-services";
-const PAGE_TITLE = "Website Development for Business & eCommerce | QllmSoft";
+const PAGE_TITLE = "Website Development Services, from $500 | QllmSoft";
 const PAGE_DESCRIPTION = "Get a business website, ecommerce storefront or content-led site built around your goals. Discuss design, integrations and your project estimate.";
 const OG_IMAGE =
   "https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg";
@@ -561,39 +561,64 @@ const WebsiteDevelopmentServices = () => {
       </Helmet>
 
       <main id="main-content" className="wds-page" role="main">
-        <header
-          className="wds-hero services-hero"
-          style={{ "--wds-hero-bg": `url(${serviceHeroBg})` }}
-        >
-          <motion.div
-            className="container wds-hero__layout"
-            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
-          >
-            <div className="wds-hero__copy">
-              <p className="csd-hero__eyebrow">Web Development Services</p>
-              <h1 className="wds-hero__title" id="svc-hero-h1">
-                Website Development for <span>Business &amp; eCommerce</span>
-              </h1>
-              <p className="wds-hero__sub">
-                QllmSoft provides custom-coded websites engineered for strong
-                performance, clear navigation and measurable conversions.
-                Looking for a custom internal tool or SaaS platform instead? See{" "}
-                <Link to="/web-application-development-services">
-                  Web Application Development Services
-                </Link>.
-              </p>
-              <div className="csd-hero__buttons">
-                <Link to="/contact" className="btn btn-primary">
-                  Get Free Consultation
-                </Link>
-                <Link to="/projects" className="btn btn-outline-light">
-                  View Case Studies
-                </Link>
-              </div>
+        <header className="wds-hero services-hero">
+          <div className="services-hero-shape-1" aria-hidden="true"></div>
+          <div className="services-hero-shape-2" aria-hidden="true"></div>
+
+          <div className="container">
+            <p className="csd-hero__eyebrow">
+              Web Development Services
+            </p>
+
+            <h1 className="wds-hero__title" id="svc-hero-h1">
+              Website Development for Business & eCommerce
+            </h1>
+
+            <p className="wds-hero__sub">
+              QllmSoft provides web development services for businesses that need a
+              custom-coded website: marketing sites, eCommerce storefronts and
+              content-driven builds engineered for Core Web Vitals and built to
+              convert visitors into leads or customers. Looking for a custom internal
+              tool or SaaS platform instead of a public-facing website? See{" "}
+              <Link to="/web-application-development-services">
+                Web Application Development Services
+              </Link>
+              .
+            </p>
+
+            <div className="csd-hero__buttons">
+              <Link
+                to="/contact"
+                className="btn btn-primary"
+                aria-label="Get a free web development consultation from QllmSoft"
+              >
+                Get Free Consultation
+              </Link>
+              <Link
+                to="/projects"
+                className="btn btn-outline-light"
+                aria-label="Explore QllmSoft web development case studies and portfolio"
+              >
+                View Case Studies
+              </Link>
             </div>
-          </motion.div>
+            <div
+              className="wds-hero__pills"
+              aria-label="Core engineering capabilities"
+            >
+              {ENGINEERING_CAPABILITIES.map((pill) => (
+                <div key={pill.title} className="wds-hero__pill">
+                  <span className="wds-pill-icon" aria-hidden="true">
+                    <i className={pill.icon}></i>
+                  </span>
+                  <div>
+                    <strong>{pill.title}</strong>
+                    <p>{pill.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </header>
 
         {/* ── TRUST BAND ── */}
@@ -1200,7 +1225,7 @@ const WebsiteDevelopmentServices = () => {
                     className="btn btn-primary"
                     aria-label={`Request a proposal for ${p.title}`}
                   >
-                    Request a Proposal
+                    Get a quote for this package
                   </Link>
                 </article>
               ))}

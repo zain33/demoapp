@@ -151,6 +151,18 @@ const FAQ_DATA = [
     q: "Should my application use REST or GraphQL?",
     a: "REST often suits resource-based operations and integrations with established HTTP endpoints. GraphQL lets clients request selected fields when different screens need different data shapes. Both require authorization, validation, and performance controls. Choose based on client needs, caching, query complexity, and maintenance; GraphQL does not automatically make an API faster.",
   },
+  {
+    q: "How long does an API integration take?",
+    a: "Connecting two well-documented systems with a clear field map is often a matter of a few weeks. It takes longer when the data needs cleaning first, when one side has no test environment, or when several systems have to agree on the same record. A short discovery pins the timeline down before we quote.",
+  },
+  {
+    q: "Do we need a custom API, or will an integration platform do?",
+    a: "Tools such as Zapier or Make are a sensible start for simple, low-volume connections. A custom API earns its cost when you need business rules those tools cannot express, high volumes, strict security, or one stable layer that several applications depend on.",
+  },
+  {
+    q: "How do you stop an integration from losing or duplicating records?",
+    a: "Each write carries an idempotency key so a retry cannot create a second record, failed calls retry with backoff, anything that still fails lands in a review queue, and a scheduled reconciliation compares records between systems so drift is caught early instead of at month end.",
+  },
 ];
 
 /* ─── JSON-LD: FAQPage ────────────────────────────────────── */
@@ -422,7 +434,7 @@ const ApiDevelopmentServices = () => {
                   className="btn btn-primary"
                   aria-label="Get a free API development consultation from QllmSoft"
                 >
-                  Get a Free Consultation
+                  Get a free estimate
                 </Link>
                 <a
                   href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20an%20API%20project!"

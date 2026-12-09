@@ -1,0 +1,54 @@
+.nf-page {
+  min-height: 70vh;
+  padding: 160px 20px 80px;
+  background: #f7fafc;
+}
+
+.nf-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.nf-code {
+  margin: 0;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #1e5aa8;
+}
+
+.nf-inner h1 {
+  margin: 12px 0 16px;
+  color: #0f2744;
+}
+
+.nf-inner p {
+  color: #4a5568;
+  line-height: 1.7;
+}
+
+.nf-inner ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 28px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nf-inner li a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: 999px;
+  background: #fff;
+  color: #0d3a6e;
+  text-decoration: none;
+}
+
+.nf-home {
+  font-weight: 700;
+  color: #1e5aa8;
+}

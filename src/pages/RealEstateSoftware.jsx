@@ -47,7 +47,7 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useInView } from 'react-intersection-observer';
 import './RealEstateSoftware.css';
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 /* ─── Constants ───────────────────────────────────────────────── */
 const PAGE_URL = 'https://qllmsoft.com/real-estate-software-development';
@@ -124,7 +124,7 @@ const schemaWebPage = {
   '@type': 'WebPage',
   '@id': `${PAGE_URL}/#webpage`,
   url: PAGE_URL,
-  name: 'Real Estate Software Development Company in Pakistan | QllmSoft',
+  name: 'Real Estate Software Development in Pakistan | QllmSoft',
   description: 'Custom real estate software development in Pakistan. Build property management systems, real estate CRM, MLS portals, PropTech apps. Trusted by agencies in USA, UAE, UK.',
   inLanguage: 'en',
   publisher: { '@id': 'https://qllmsoft.com/#organization' },
@@ -236,7 +236,7 @@ const SERVICES = [
     title: 'Cloud & AWS Infrastructure',
     slug: 'cloud',
     desc: 'AWS-hosted, auto-scaling real estate platforms designed for high-concurrency — handling thousands of concurrent property searches without performance degradation.',
-    features: ['AWS multi-region hosting', 'Auto-scaling architecture', 'CDN & media optimisation', '99.9% uptime SLA'],
+    features: ['AWS multi-region hosting', 'Auto-scaling architecture', 'CDN & media optimisation', 'Uptime monitoring and alerts'],
   },
   {
     icon: <IconRefresh size={28} />,
@@ -284,10 +284,10 @@ const INDUSTRIES = [
 ];
 
 const WHY_POINTS = [
-  { icon: <IconAward size={22} />,       title: 'PropTech Specialists', desc: '8+ years building property software. We understand agents, landlords, tenants, and developers — not just code.' },
-  { icon: <IconDollarSign size={22} />,  title: '50–70% Cost Saving',   desc: 'Enterprise-grade real estate software at Pakistan rates — a fraction of what US, UK or UAE agencies charge.' },
+  { icon: <IconAward size={22} />,       title: 'Business Software First', desc: 'Property software is business software with a few unforgiving parts: listings that must sync, lease dates that matter and rent that must reconcile. We design for those parts first.' },
+  { icon: <IconDollarSign size={22} />,  title: 'Pakistan Rates, Fixed Quotes', desc: 'Custom real estate software at Pakistan rates, with a fixed quote agreed before work starts.' },
   { icon: <IconZap size={22} />,         title: 'Agile, Fast Delivery', desc: 'Working software every two weeks. No long waits. No vague timelines. Sprint-based delivery keeps you in control.' },
-  { icon: <IconShield size={22} />,      title: 'NDA + Data Security',  desc: 'NDA signed on day one. AWS-hosted with AES-256 encryption, daily backups, and penetration-tested releases.' },
+  { icon: <IconShield size={22} />,      title: 'NDA + Data Security',  desc: 'NDA signed before we see your data. Encryption, backups and access rules agreed in writing and set up on hosting you own.' },
   { icon: <IconCode size={22} />,        title: 'Clean, Scalable Code', desc: 'React, .NET Core, and PostgreSQL stacks — production-grade code with documented APIs and full source ownership.' },
   { icon: <IconTrendingUp size={22} />,  title: 'SEO-Ready Platforms',  desc: 'Property listing portals built with server-side rendering, structured data, and Core Web Vitals optimisation to rank on Google.' },
 ];
@@ -364,8 +364,8 @@ const RealEstateSoftware = () => {
       {/* ══════ <head> ══════ */}
       <Helmet>
         <html lang="en-PK" />
-        <title>Real Estate Software Development Company in Pakistan | QllmSoft 2026</title>
-        <meta name="description" content="Custom real estate software development in Pakistan. We build property management systems, real estate CRM, MLS portals, PropTech mobile apps & listing platforms. Trusted by agencies in USA, UAE & UK. Get a free quote." />
+        <title>Real Estate Software Development in Pakistan | QllmSoft</title>
+        <meta name="description" content="Real estate software development in Pakistan: property management systems, real estate CRM, listing portals and PropTech apps for agencies and developers." />
         <meta name="keywords" content="real estate software development Pakistan, property management software Pakistan, real estate CRM development, MLS software development, PropTech development Pakistan, property listing portal development, real estate mobile app development, real estate ERP Pakistan, custom property software, real estate web portal Pakistan, QllmSoft" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
         <meta name="author" content="QllmSoft Engineering Team" />
@@ -380,7 +380,7 @@ const RealEstateSoftware = () => {
         <link rel="alternate" hrefLang="en-US" href={PAGE_URL} />
         {/* Open Graph */}
         <meta property="og:type"        content="website" />
-        <meta property="og:title"       content="Real Estate Software Development Company in Pakistan | QllmSoft" />
+        <meta property="og:title"       content="Real Estate Software Development in Pakistan | QllmSoft" />
         <meta property="og:description" content="Custom PropTech & real estate software development in Pakistan. Property management systems, CRM, MLS portals, mobile apps. Trusted by agencies in USA, UAE & UK." />
         <meta property="og:image"       content={OG_IMAGE} />
         <meta property="og:image:width"  content="1200" />
@@ -393,7 +393,7 @@ const RealEstateSoftware = () => {
         <meta name="twitter:card"        content="summary_large_image" />
         <meta name="twitter:site"        content="@qllmsoft" />
         <meta name="twitter:creator"     content="@qllmsoft" />
-        <meta name="twitter:title"       content="Real Estate Software Development Company in Pakistan | QllmSoft" />
+        <meta name="twitter:title"       content="Real Estate Software Development in Pakistan | QllmSoft" />
         <meta name="twitter:description" content="Custom PropTech solutions — property management systems, real estate CRM, MLS portals & mobile apps developed in Pakistan. 50–70% cost saving vs US rates." />
         <meta name="twitter:image"       content={OG_IMAGE} />
         <meta name="twitter:image:alt"   content="Real estate software development Pakistan — QllmSoft" />
@@ -457,7 +457,7 @@ const RealEstateSoftware = () => {
                   className="res-btn res-btn--gold"
                   aria-label="Get free real estate software consultation on WhatsApp"
                 >
-                  Get Free Consultation
+                  Get a free estimate
                 </a>
                 <a href="#res-services" className="res-btn res-btn--ghost"
                   aria-label="View all real estate software development services">
@@ -465,7 +465,7 @@ const RealEstateSoftware = () => {
                 </a>
               </div>
               <div className="res-hero__trust">
-                {['NDA on Day One', 'AWS Certified', 'Agile Delivery', 'GDPR Compliant', '5★ Rated on Upwork'].map(t => (
+                {['NDA on Day One', 'Fixed-Price Quotes', 'Agile Delivery', 'GDPR-Ready Data Handling', '5★ Rated on Freelancer'].map(t => (
                   <span key={t} className="res-hero__trust-pill">
                     <IconCheckCircle size={12} /> {t}
                   </span>
@@ -476,10 +476,10 @@ const RealEstateSoftware = () => {
             <aside className="res-hero__stats-panel" aria-label="Real estate software development statistics">
               <header className="res-hero__panel-head">Our PropTech Track Record</header>
               {[
-                { val: '100%', label: 'Real Estate Software Development', icon: <IconBuilding size={18} /> },
-                { val: '10+',  label: 'Years in PropTech Development',   icon: <IconAward size={18} /> },
-                { val: '15+', label: 'Countries Served',                icon: <IconGlobe size={18} /> },
-                { val: '5★',  label: 'Average Client Rating',           icon: <IconStar size={18} /> },
+                { val: FACTS.projectsDelivered, label: 'Software projects delivered since 2015', icon: <IconBuilding size={18} /> },
+                { val: FACTS.yearsExperience,  label: 'Years building business software', icon: <IconAward size={18} /> },
+                { val: FACTS.countriesServed, label: 'Countries with active clients', icon: <IconGlobe size={18} /> },
+                { val: '5★',  label: 'Rating on Freelancer', icon: <IconStar size={18} /> },
               ].map((s, i) => (
                 <div key={i} className="res-hero__stat-row">
                   <div className="res-hero__stat-icon">{s.icon}</div>
@@ -507,16 +507,16 @@ const RealEstateSoftware = () => {
         <div className="res-stats-band" ref={statsRef} aria-label="Real estate software development key metrics">
           <div className="res-container res-stats-band__inner">
             {[
-              { target: 60,  suffix: '+',  label: 'PropTech Projects', icon: <IconBuilding size={22}/> },
-              { target: 8,   suffix: '+',  label: 'Years Experience',   icon: <IconAward size={22}/> },
-              { target: 15,  suffix: '+',  label: 'Countries Served',   icon: <IconGlobe size={22}/> },
-              { target: 70,  suffix: '%',  label: 'Cost Saving vs US',  icon: <IconDollarSign size={22}/> },
-              { target: 99,  suffix: '.9%', label: 'Uptime SLA',        icon: <IconShield size={22}/> },
+              { target: parseInt(FACTS.projectsDelivered, 10), suffix: '+', label: 'Projects Delivered', icon: <IconBuilding size={22}/> },
+              { target: parseInt(FACTS.yearsExperience, 10), suffix: '+', label: 'Years Building Software', icon: <IconAward size={22}/> },
+              { target: parseInt(FACTS.countriesServed, 10), suffix: '', label: 'Countries Served', icon: <IconGlobe size={22}/> },
+              { target: parseInt(FACTS.upworkScore, 10), suffix: '%', label: 'Upwork Job Success', icon: <IconShield size={22}/> },
+              { target: parseInt(FACTS.reviewCount, 10), suffix: '+', label: 'Client Reviews', icon: <IconStar size={22}/> },
             ].map((s, i) => (
               <div key={i} className="res-stats-band__item">
                 <div className="res-stats-band__icon">{s.icon}</div>
                 <span className="res-stats-band__val">
-                  {statsInView ? <AnimatedCounter target={s.target} suffix={s.suffix} /> : `0${s.suffix}`}
+                  {statsInView ? <AnimatedCounter target={s.target} suffix={s.suffix} /> : `${s.target}${s.suffix}`}
                 </span>
                 <span className="res-stats-band__label">{s.label}</span>
               </div>
@@ -579,16 +579,16 @@ const RealEstateSoftware = () => {
                 />
               </div>
               <div className="res-author-card__body">
-                <p className="res-author-card__role">Lead PropTech Engineer</p>
+                <p className="res-author-card__role">Engineering team, led by founder Zain Ul Abedin</p>
                 <strong className="res-author-card__name p-name">QllmSoft Engineering Team</strong>
                 <p className="res-author-card__bio">
-                  8+ years architecting property management systems, MLS portals, and real estate
-                  CRM platforms for agencies in Pakistan, UAE, and the UK. AWS Certified Solutions
-                  Architect with deep domain knowledge of real estate data standards.
+                  The team behind QllmSoft's business systems since 2015. Zain has written full-stack
+                  .NET software since 2011, and the same engineers who build our finance, HR and
+                  inventory systems design the listing, tenancy and CRM features described here.
                 </p>
                 <div className="res-author-card__creds">
-                  <span><IconCheckCircle size={13}/> AWS Certified</span>
-                  <span><IconCheckCircle size={13}/> MLS Integration Specialist</span>
+                  <span><IconCheckCircle size={13}/> Building software since 2015</span>
+                  <span><IconCheckCircle size={13}/> NDA on request</span>
                   <span><IconCheckCircle size={13}/> Upwork Top-Rated</span>
                 </div>
               </div>
@@ -781,8 +781,7 @@ const RealEstateSoftware = () => {
                 What Real Estate Clients Say About QllmSoft
               </h2>
               <p className="res-section-lead">
-                Verified reviews from property agencies, PropTech startups, and real estate developers
-                across four continents — independently published on Upwork and Freelancer.
+                Verified client reviews, independently published on Upwork and Freelancer.
               </p>
             </div>
             <div className="res-reviews__grid">
@@ -934,7 +933,7 @@ const RealEstateSoftware = () => {
                 { to: '/outsource-software-development-to-pakistan', label: 'Outsource to Pakistan' },
                 { to: '/web-application-development-services',       label: 'Web Application Development' },
                 { to: '/legacy-system-modernization-services',       label: 'Legacy System Modernisation' },
-                { to: '/best-software-house-in-pakistan',            label: 'Best Software House in Pakistan' },
+                { to: '/blog/best-software-house-in-pakistan',            label: 'Best Software House in Pakistan' },
               ].map((l, i) => (
                 <Link key={i} to={l.to} className="res-related__link">
                   <span>{l.label}</span>

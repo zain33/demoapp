@@ -202,7 +202,7 @@ const ChatBot = () => {
 			const errorChatMessage = {
 				id: messages.length + 2,
 				type: "bot",
-				content: `Sorry, I encountered an error: ${errorMessage}. Please try again or contact us directly at qllmsoft@gmail.com or WhatsApp: +92 334 8229288`,
+				content: `Sorry, I encountered an error: ${errorMessage}. Please try again or contact us directly at info@qllmsoft.com or WhatsApp: +92 334 8229288`,
 				timestamp: new Date(),
 				isHTML: false,
 			};

@@ -152,7 +152,7 @@ const DigitalMarketingServices = () => {
     <>
       <Helmet>
         <title>Digital Marketing Services | SEO, Social Media & PPC | QllmSoft</title>
-        <meta name="description" content="QllmSoft provides digital marketing services: SEO, social media marketing, PPC ads, content and email automation, with clear monthly reporting. Get a free strategy call." />
+        <meta name="description" content="Digital marketing services from QllmSoft: SEO, social media, PPC and email automation, with plain monthly reports that tie spend to enquiries." />
         <meta name="keywords" content="digital marketing services, digital marketing agency, SEO services, social media marketing, PPC advertising, content marketing, email marketing automation, digital marketing company Pakistan" />
         <meta name="author" content="QllmSoft" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -408,7 +408,7 @@ const DigitalMarketingServices = () => {
             <aside className="dm-cta__side">
               <div className="dm-contact">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer">💬 WhatsApp - quick reply</a>
                 <a href="tel:+923348229288">📞 +92 334 8229288</a>
               </div>

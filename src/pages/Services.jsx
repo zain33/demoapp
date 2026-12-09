@@ -141,7 +141,7 @@ const Services = () => {
   return (
     <>
       <Helmet>
-        <title>Custom Software Development Services | QllmSoft</title>
+        <title>Software Development Services: Web, Mobile & AI | QllmSoft</title>
         <meta
           name="description"
           content="QllmSoft delivers custom software development, web apps, mobile apps, and AI solutions to businesses worldwide. Fixed price. Free quote in 24 hours."
@@ -157,13 +157,13 @@ const Services = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://qllmsoft.com/services" />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Custom Software Development Services | QllmSoft" />
+        <meta property="og:title" content="Software Development Services: Web, Mobile & AI | QllmSoft" />
         <meta property="og:description" content="Enterprise web platforms, mobile apps, and AI tools for global clients. Fixed pricing, verified track record." />
         <meta property="og:image" content="https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg" />
         <meta property="og:locale" content="en_US" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Custom Software Development Services | QllmSoft" />
+        <meta name="twitter:title" content="Software Development Services: Web, Mobile & AI | QllmSoft" />
         <meta name="twitter:description" content="Enterprise software, mobile apps, and AI solutions from a globally trusted technology partner." />
 
         <script type="application/ld+json">{JSON.stringify(schemaOrganization)}</script>
@@ -196,7 +196,7 @@ const Services = () => {
           />
           <div className="container">
             <span className="services-hero-eyebrow">Software solutions built around your business</span>
-            <h1 id="svc-hero-h1">Custom software development services for businesses worldwide</h1>
+            <h1 id="svc-hero-h1">Software development services, from first scope to long-term support</h1>
             <p>
               QllmSoft engineers production ready{" "}
               <Link to="/web-application-development-services">enterprise web applications</Link>,{" "}
@@ -438,7 +438,7 @@ const Services = () => {
             <div className="cta-content">
               <h2 id="cta-h2">Ready to scope your project?</h2>
               <p>Get a detailed fixed price proposal within 24 hours, with no commitment required.</p>
-              <Link to="/contact" className="btn btn-primary">Get a free consultation</Link>
+              <Link to="/contact" className="btn btn-primary">Get a free estimate</Link>
             </div>
           </div>
         </section>

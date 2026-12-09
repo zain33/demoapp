@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
+import SEO from "./SEO";
 import './TermsofServices.css';
 import heroImage from "../assets/termsofservices.jpg"; // Replace with your own hero image
 
@@ -28,7 +29,11 @@ const TermsOfServices = () => {
 
   return (
     <main className="tos-page">
-      <title>Terms of Services | QllmSoft</title>
+      <SEO
+        title="Terms of Services | QllmSoft"
+        description="The terms that govern use of the QllmSoft website and our software development, design and consulting services."
+        url="https://qllmsoft.com/terms-of-services"
+      />
 
       {/* Hero Section */}
       <section
@@ -113,7 +118,7 @@ const TermsOfServices = () => {
           <article>
             <h2>Customer Support & Complaints</h2>
             <p>
-              Our support team is here to address your concerns. Contact us at <a href="mailto:qllmsoft@gmail.com">support@qllmsoft.com</a>, and we will respond promptly with:
+              Our support team is here to address your concerns. Contact us at <a href="mailto:info@qllmsoft.com">info@qllmsoft.com</a>, and we will respond promptly with:
             </p>
             <ul>
               <li>Acknowledgment within <b>2 business days</b></li>
@@ -135,7 +140,7 @@ const TermsOfServices = () => {
               For inquiries or assistance, reach out to:
             </p>
             <ul>
-              <li><strong>Email:</strong> <a href="mailto:qllmsoft@gmail.com">qllmsoft@gmail.com</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@qllmsoft.com">info@qllmsoft.com</a></li>
             </ul>
             <p>
               We value your feedback and aim to provide a safe, transparent, and reliable experience.

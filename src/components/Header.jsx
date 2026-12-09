@@ -147,15 +147,8 @@ const Header = () => {
                       QllmDocs
                     </a>
                   </li>
-                  <li>
-                    <a
-                      href="https://zain33-001-site4.ktempurl.com/"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      QllmFO
-                    </a>
-                  </li>
+                  {/* QllmFO is hidden until it has a real domain: the
+                      temporary *.ktempurl.com host looked unfinished to buyers. */}
                 </ul>
               </details>
             </li>
@@ -163,9 +156,12 @@ const Header = () => {
 
           {/* CTA + Hamburger */}
           <div className="nav-actions">
-            <a href={`mailto:${companyInfo.email}`} className="cta-btn">
-              Get in Touch
-            </a>
+            {/* Was a mailto link, which often opens nothing on desktop and
+                cannot be tracked. Scrolls to the on-page form when there is
+                one, otherwise opens /contact. */}
+            <Link to="/contact#quote" className="cta-btn" data-quote-link data-cta-location="header">
+              Get a free estimate
+            </Link>
             <button
               className="hamburger"
               onClick={() => setIsMobileMenuOpen((prev) => !prev)}
@@ -222,15 +218,6 @@ const Header = () => {
                 <li>
                   <a href="https://qllmdocs.com" target="_blank" rel="noreferrer">
                     QllmDocs
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://zain33-001-site4.ktempurl.com/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    QllmFO
                   </a>
                 </li>
               </ul>

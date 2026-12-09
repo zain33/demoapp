@@ -1,0 +1,86 @@
+# QllmSoft
+
+> QllmSoft is a custom software development company founded in 2015 and based in Lalamusa, Gujrat district, Pakistan. It builds business software, web applications, websites, mobile apps, APIs and AI features for clients in North America, Europe and the Middle East, specialising in .NET (ASP.NET Core, C#, SQL Server), legacy modernization and business automation. It also builds and runs its own AI document management product, QllmDocs.
+
+## Key facts
+
+- Founded: 2015. Founder and team lead: Zain Ul Abedin, full-stack .NET developer since 2011.
+- Projects delivered: 100+. Clients in 5 countries: the US, UK, UAE, Saudi Arabia and Jordan.
+- Ratings: 100% Job Success on Upwork; 5.0 on Freelancer from 40+ client reviews.
+- Address: H # 181, Camping Ground, Lalamusa, Punjab, Pakistan.
+- Email: info@qllmsoft.com (also qllmsoft@gmail.com). Phone and WhatsApp: +92 334 8229288.
+- Hours: Saturday to Thursday, 9 AM to 6 PM PKT (UTC+5, no daylight saving), which covers the whole European morning.
+- Discovery calls: 30 minutes, booked at https://calendly.com/qllmsoft/30min
+- Ownership: clients own the code and IP; NDAs are signed before project details are shared.
+
+## Published prices (USD)
+
+- Business website: from $500. Ecommerce website: from $1,200.
+- Dedicated .NET, React or Angular developer: from $1,000 a month.
+- .NET 8 to .NET 10 upgrade: small apps from $300; larger solutions on a fixed quote after assessment.
+- Custom business systems (indicative bands): small from about $8,000; medium $15,000 to $30,000; large $30,000 and up.
+- QllmDocs: Basic $6.99/month (1 user), Standard $24.99/month (up to 5 users), Premium $59.99/month (unlimited users); extra users $3.99; Basic includes a 90-day free trial with no card.
+
+## Services
+
+- [Custom software development](https://qllmsoft.com/custom-software-development-services)
+- [Web application development](https://qllmsoft.com/web-application-development-services)
+- [Website development](https://qllmsoft.com/website-development-services)
+- [Mobile app development](https://qllmsoft.com/mobile-app-development)
+- [API development and integration](https://qllmsoft.com/api-development-services)
+- [ASP.NET Core development](https://qllmsoft.com/asp-net-core-development-services)
+- [AI-powered software](https://qllmsoft.com/ai-powered-software-solutions)
+- [Business automation](https://qllmsoft.com/custom-business-automation-solutions)
+- [Legacy system modernization](https://qllmsoft.com/legacy-system-modernization-services)
+- [.NET 8 to .NET 10 upgrade](https://qllmsoft.com/dotnet-upgrade-services)
+- [.NET maintenance and support](https://qllmsoft.com/dotnet-maintenance-support-services)
+- [MS Access to web app migration](https://qllmsoft.com/ms-access-to-web-app-migration)
+- [VB6 to .NET migration](https://qllmsoft.com/vb6-to-dotnet-migration)
+- [WinForms and WPF to web migration](https://qllmsoft.com/desktop-to-web-app-migration)
+- [Excel to web app development](https://qllmsoft.com/excel-to-web-app-development)
+- [FBR digital invoicing integration (Pakistan)](https://qllmsoft.com/fbr-digital-invoicing-integration)
+- [Hire .NET developers in Pakistan](https://qllmsoft.com/hire-dotnet-developers-pakistan)
+- [Outsource software development to Pakistan](https://qllmsoft.com/outsource-software-development-to-pakistan)
+
+## Industries and local work
+
+- [Healthcare and clinic software](https://qllmsoft.com/healthcare-software-development-pakistan)
+- [Education and school software](https://qllmsoft.com/education-software-development-pakistan)
+- [Payroll software](https://qllmsoft.com/payroll-software-development-pakistan)
+- [Inventory management software](https://qllmsoft.com/inventory-management-software-pakistan)
+- [Finance management system](https://qllmsoft.com/finance-management-system)
+- [Real estate software](https://qllmsoft.com/real-estate-software-development)
+- [Software house in Gujrat and Lalamusa](https://qllmsoft.com/software-house-in-gujrat)
+
+## Product
+
+- [QllmDocs AI document management](https://qllmsoft.com/ai-document-management-software): metadata, AskAI natural-language and voice search, role-based access, AES-256 encryption, Excel export. Product site: https://qllmdocs.com
+- [QllmDocs vs SharePoint for accounting firms](https://qllmsoft.com/ai-document-management-vs-sharepoint)
+
+## Buyer guides
+
+- [Pricing and rates](https://qllmsoft.com/pricing)
+- [Software cost calculator](https://qllmsoft.com/software-development-cost-calculator)
+- [Is it safe to outsource software development to Pakistan?](https://qllmsoft.com/is-it-safe-to-outsource-software-development-to-pakistan)
+- [Pakistan vs India vs Eastern Europe for .NET developers](https://qllmsoft.com/pakistan-vs-india-vs-eastern-europe-dotnet-developers)
+- [A Pakistan software team for European companies](https://qllmsoft.com/pakistan-software-team-for-european-companies)
+- [Web Forms and MVC to .NET 10 migration cost](https://qllmsoft.com/webforms-to-dotnet-migration-cost)
+- [Clinic management software cost](https://qllmsoft.com/clinic-management-software-cost)
+- [School management software cost](https://qllmsoft.com/school-management-software-cost)
+- [Inventory software for small manufacturers](https://qllmsoft.com/inventory-software-for-small-manufacturers)
+- [Biometric attendance and payroll integration](https://qllmsoft.com/biometric-attendance-payroll-integration)
+
+## Case studies
+
+- [AI document management system (QllmDocs)](https://qllmsoft.com/projects/ai-document-management-system)
+- [Biometric attendance management system](https://qllmsoft.com/projects/biometric-attendance-management-system)
+- [Payroll management system](https://qllmsoft.com/projects/payroll-management-system)
+- [Inventory management system](https://qllmsoft.com/projects/inventory-management-system)
+- [All projects](https://qllmsoft.com/projects)
+
+## Optional
+
+- [Blog](https://qllmsoft.com/blog)
+- [About QllmSoft](https://qllmsoft.com/about)
+- [Contact](https://qllmsoft.com/contact)
+- [Company profile (PDF)](https://qllmsoft.com/pdfs/QllmSoft-Company-Profile-2026.pdf)

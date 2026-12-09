@@ -21,7 +21,7 @@ import { Helmet } from 'react-helmet-async';
 import { useInView } from 'react-intersection-observer';
 import './HireDeveloper.css';
 import 'animate.css';
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 const PAGE_URL = 'https://qllmsoft.com/hire-react-developers-pakistan';
 const OG_IMAGE  = 'https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg';
@@ -112,7 +112,7 @@ const HireReactDevelopers = () => {
   return (
     <>
       <Helmet>
-        <title>Hire React Developers in Pakistan | Dedicated ReactJS Engineers | QllmSoft</title>
+        <title>Hire React Developers in Pakistan | QllmSoft</title>
         <meta name="description" content="Hire expert React developers in Pakistan from QllmSoft. Dedicated, remote, and offshore ReactJS engineers for SPAs, dashboards, and full-stack apps." />
         <meta name="author" content="QllmSoft" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -120,7 +120,7 @@ const HireReactDevelopers = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:site_name" content="QllmSoft" />
-        <meta property="og:title" content="Hire React Developers in Pakistan | Dedicated ReactJS Engineers | QllmSoft" />
+        <meta property="og:title" content="Hire React Developers in Pakistan | QllmSoft" />
         <meta property="og:description" content="Dedicated, remote, and offshore React.js developers in Pakistan. Senior ReactJS engineers at a lower cost than US/UK agencies." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
@@ -165,7 +165,7 @@ const HireReactDevelopers = () => {
                 <a href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20hire%20a%20React%20developer!" target="_blank" rel="noopener noreferrer" className="hd-btn-whatsapp" aria-label="WhatsApp QllmSoft to hire a React developer">💬 WhatsApp Us</a>
               </div>
               <div className="hd-hero__stats" aria-label="QllmSoft React development track record">
-                {[{num:'50+',label:'React Projects'},{num:'10+',label:'Years Experience'},{num:'100%',label:'Job Success'},{num:'24-48hr',label:'Onboard Time'}].map(s=>(
+                {[{num:FACTS.projectsDelivered,label:'Projects Delivered'},{num:'10+',label:'Years Experience'},{num:'100%',label:'Job Success'},{num:'24-48hr',label:'Onboard Time'}].map(s=>(
                   <div key={s.label} className="hd-hero__stat">
                     <span className="hd-hero__stat-num">{s.num}</span>
                     <span className="hd-hero__stat-label">{s.label}</span>
@@ -205,7 +205,7 @@ const HireReactDevelopers = () => {
               <div className="hd-intro__text">
                 <h2 id="intro-heading">Senior React.js Developers Available for Hire — Pakistan's Premier ReactJS Team</h2>
                 <p>React.js has become the dominant choice for building modern, component-based user interfaces — powering everything from early-stage startup MVPs to the dashboards of large enterprises. At QllmSoft, our React developers bring production-grade expertise across the React ecosystem: state management with Redux Toolkit and React Query, server-side rendering with Next.js, and full-stack integration with ASP.NET Core and Node.js backends.</p>
-                <p>Hiring <strong>React developers in Pakistan</strong> from QllmSoft means access to engineers who have delivered 50+ React-based projects for clients in the US, UK, UAE, and Saudi Arabia — at a meaningfully lower cost than equivalent talent in Western markets. Our developers don't just write React components; they architect scalable frontend systems, enforce code quality through peer review, and document every interface so your team can maintain and extend the work confidently.</p>
+                <p>Hiring <strong>React developers in Pakistan</strong> from QllmSoft means access to engineers who build the React front ends of the business systems we deliver for clients in the US, UK, UAE, and Saudi Arabia — at a meaningfully lower cost than equivalent talent in Western markets. Our developers don't just write React components; they architect scalable frontend systems, enforce code quality through peer review, and document every interface so your team can maintain and extend the work confidently.</p>
                 <p>Whether you need a single dedicated ReactJS developer to embed in your existing team, a fixed-price React project delivered from scratch, or a full offshore React engineering squad — QllmSoft provides the right engagement model, the right talent level, and the right delivery structure for your business. Explore our <Link to="/website-development-services">web development services</Link> or our <Link to="/api-development-services">API development capabilities</Link> for full-stack engagements.</p>
               </div>
               <aside className="hd-intro__highlights" aria-label="React hiring advantages">
@@ -488,7 +488,7 @@ const HireReactDevelopers = () => {
             <aside className="hd-cta__right">
               <div className="hd-cta__contact-card">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com" className="hd-cta__contact-row">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com" className="hd-cta__contact-row">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer" className="hd-cta__contact-row" aria-label="WhatsApp QllmSoft">💬 WhatsApp — replies in 5 mins</a>
                 <a href="tel:+923348229288" className="hd-cta__contact-row">📞 +92 334 8229288</a>
               </div>

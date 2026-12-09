@@ -45,7 +45,7 @@ import { schemaOrganization } from "../data/schema";
 
 /* ─── Constants ───────────────────────────────────────────── */
 const PAGE_URL = "https://qllmsoft.com/mobile-app-development";
-const PAGE_TITLE = "Mobile App Development for Android & iOS | QllmSoft";
+const PAGE_TITLE = "Mobile App Development Services (iOS & Android) | QllmSoft";
 const PAGE_DESCRIPTION = "Build an Android, iOS or cross-platform app around your users. Discuss device features, backend integrations, testing and release planning with QllmSoft.";
 const OG_IMAGE =
   "https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg";
@@ -181,6 +181,18 @@ const FAQ_DATA = [
   {
     q: "How do you choose between Flutter and React Native?",
     a: "Review the required screens, device integrations, accessibility needs, supported OS versions, and available libraries. React Native may fit a team already working with React; Flutter offers its own UI toolkit. Both need platform-specific testing and ongoing dependency updates. Prototype the highest-risk device feature before committing.",
+  },
+  {
+    q: "Whose name are the App Store and Google Play accounts in?",
+    a: "Yours. Apps are published under developer accounts registered to your business, so the listing, its reviews and its download history stay with you if you ever change developers. If you do not have accounts yet, we walk you through opening them.",
+  },
+  {
+    q: "What costs sit outside a mobile app development quote?",
+    a: "Plan separately for the Apple and Google developer accounts, backend hosting, paid services such as maps, SMS or push notifications, store commission on in-app sales, and maintenance after launch for new OS versions. A good proposal lists these so you can see the first year's total, not only the build price.",
+  },
+  {
+    q: "What should a mobile app proposal spell out?",
+    a: "The platforms, the features in and out of the first release, milestones with acceptance criteria, the pricing model, how change requests are priced, the warranty period after launch and the support terms that follow it. If any of these is missing, ask before you sign.",
   },
 ];
 
@@ -1020,7 +1032,7 @@ const MobileAppDevelopment = () => {
                     }}
                     aria-label="Get a free mobile app development consultation from QllmSoft"
                   >
-                    Get Free Consultation
+                    Get a free estimate
                   </Link>
                 </div>
               </aside>
@@ -1669,7 +1681,7 @@ const MobileAppDevelopment = () => {
                 className="btn btn-primary mob-btn-primary"
                 aria-label="Get a free quote for mobile app development from QllmSoft"
               >
-                Get a Free Quote
+                Get a free estimate
               </Link>
             </div>
           </div>
@@ -1703,7 +1715,7 @@ const MobileAppDevelopment = () => {
                 className="btn btn-primary mob-btn-primary mob-btn-cta"
                 aria-label="Get a free mobile app development consultation from QllmSoft"
               >
-                Get a Free Consultation
+                Get a free estimate
               </Link>
               <a
                 href="https://wa.me/923348229288?text=Hi%20QllmSoft%2C%20I%27d%20like%20to%20discuss%20a%20mobile%20app%20project!"

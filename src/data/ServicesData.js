@@ -106,7 +106,7 @@ export const SERVICES = [
     id: "outsource-api",
     title: "Outsource API Dev",
     desc: "Specialized API engineering and third party system integrations.",
-    link: "/outsource-api-development-to-pakistan",
+    link: "/outsource-software-development-to-pakistan",
     image: apiimg,
     categories: ["api","servicePage"]
   },

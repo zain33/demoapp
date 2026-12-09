@@ -14,6 +14,7 @@ import {
   schemaOrganization, schemaFounder, schemaWebsite,
   buildBreadcrumb, buildFAQSchema, FACTS,
 } from "../data/schema";
+import { COMPANY_PROFILE_PDF, COMPANY_PROFILE_SIZE } from "../data/leadConfig";
 import "./Projects.css";
 
 
@@ -218,24 +219,10 @@ const Projects = () => {
                     <span className="case-pin-chip">Pinned case study</span>
                     <span className="case-badge">{c.category}</span>
                     <h3 itemProp="name">{c.title}</h3>
-                    <p className="case-summary">{c.shortDescription}</p>
                     <ul className="chip-row case-stack">
                       {c.stack.slice(0, 3).map((tech) => <li key={tech}>{tech}</li>)}
                       {c.stack.length > 3 && <li>+{c.stack.length - 3}</li>}
                     </ul>
-                    <details className="case-extra">
-                      <summary>Challenge &amp; approach</summary>
-                      <div className="case-extra-content">
-                        <div className="case-detail">
-                          <span className="case-detail-label">The challenge</span>
-                          <p>{c.problem}</p>
-                        </div>
-                        <div className="case-detail">
-                          <span className="case-detail-label">What we delivered</span>
-                          <p>{c.approach}</p>
-                        </div>
-                      </div>
-                    </details>
                     <div className="case-detail case-detail-result">
                       <span className="case-detail-label">The outcome</span>
                       <p>{c.result}</p>
@@ -308,19 +295,23 @@ const Projects = () => {
           <div className="container">
             <div className="portfolio-download-card reveal">
               <div className="portfolio-download-copy">
-                <span className="portfolio-download-kicker">Download portfolio</span>
-                <h2 id="portfolio-download-heading">Download the full QllmSoft portfolio</h2>
+                <span className="portfolio-download-kicker">Company profile</span>
+                <h2 id="portfolio-download-heading">Download the QllmSoft company profile</h2>
                 <p>
-                  10+ technical capabilities, delivery methodologies, and measurable client outcomes across six industries,
-                  including architecture approach, technology stack, and engagement models used for each engagement listed above.
+                  The products we built and run ourselves, the services behind the projects above, our marketplace
+                  ratings and how a first call turns into a fixed-price proposal, in one PDF to keep or forward.
+                  Only need websites? Get the{" "}
+                  <a href={PortfolioPdf} download="QllmSoft-Website-Development-Portfolio.pdf">website development portfolio</a>{" "}
+                  instead.
                 </p>
               </div>
               <a
                 className="portfolio-download-btn"
-                href={PortfolioPdf}
-                download="QllmSoft-Website-Development-Portfolio.pdf"
+                href={COMPANY_PROFILE_PDF}
+                download="QllmSoft-Company-Profile.pdf"
+                aria-label={`Download the QllmSoft company profile (${COMPANY_PROFILE_SIZE})`}
               >
-                Download full portfolio
+                Download company profile
               </a>
             </div>
           </div>
@@ -350,7 +341,7 @@ const Projects = () => {
         discussion, so your project stays confidential.
       </p>
       <div className="cta-actions">
-        <Link to="/contact" className="cta-btn cta-primary">Request a free consultation</Link>
+        <Link to="/contact" className="cta-btn cta-primary">Get a free estimate</Link>
         <Link to="/software-development-cost-calculator" className="cta-btn cta-secondary">
           Use the software cost calculator
         </Link>

@@ -28,7 +28,8 @@ export const companyInfo = {
   tagline: "Best for your business",
   description: "We specialize in providing custom solutions for web, mobile, and desktop applications to meet your business needs.",
   phone: "+92 334 8229288",
-  email: "qllmsoft@gmail.com",
+  email: "info@qllmsoft.com",
+  altEmail: "qllmsoft@gmail.com",
   address: "H # 181, Camping Ground, Lalamusa, Pakistan",
   whatsappLink: "https://wa.me/923348229288?text=Hi%20QllmSoft,%20I%27d%20like%20to%20discuss%20a%20project!",
   socialLinks: {
@@ -48,8 +49,10 @@ export const navigationLinks = [
   { name: "Services", path: "/services" },
   { name: "Projects", path: "/projects" },
   { name: "Blog", path: "/blog" },
-  { name: "Contact", path: "/contact" },
-  { name: "Write for Us", path: "/write-for-us" }
+  { name: "Pricing", path: "/pricing" },
+  { name: "Contact", path: "/contact" }
+  // "Write for Us" removed from the menu (SEO plan P3). The page stays live
+  // and noindexed, linked only from the footer.
 ];
 
 export const heroSlides = [
@@ -270,6 +273,7 @@ export const projectsData = [
     title: "QllmDocs: AI-Powered Document Management System",
     shape: "orb",
     accent: "#edb702",
+    metaDescription: "QllmDocs case study: how QllmSoft built its own cloud document management platform with secure storage, smart metadata and AI-powered document search.",
     shortDescription: "Built in house by QllmSoft, QllmDocs is our cloud document management platform that brings secure storage, smart metadata organization, and AI-powered document search together in one unified workspace.",
     productUrl: "https://qllmdocs.com",
     stack: ["C#", "ASP.NET Core", ".NET 10", "MVC", "EF Core", "SQL Server", "Azure", "AI Chatbot", "RAG"],

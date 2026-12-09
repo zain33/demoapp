@@ -1,474 +1,443 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
+  <url>
     <loc>https://qllmsoft.com/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/about</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/privacy-policy</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/terms-of-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/contact</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/custom-software-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/website-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/digital-marketing-services</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/ai-document-management-software</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/api-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/hire-dotnet-developers-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/mobile-app-development</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/outsource-software-development-to-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/ai-powered-software-solutions</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/hire-react-developers-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/hire-angular-developers-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/healthcare-software-development-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/education-software-development-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/legacy-system-modernization-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/web-application-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/outsource-api-development-to-pakistan</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/real-estate-software-development</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/finance-management-system</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/write-for-us</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/payroll-software-development-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/inventory-management-software-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/clinic-management-software-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/outsource-web-development-to-pakistan</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/software-development-cost-calculator</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/software-project-requirements-checklist</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/ecommerce-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/asp-net-core-development-services</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+  <url>
+    <loc>https://qllmsoft.com/software-project-requirements-checklist</loc>
+    <lastmod>2026-08-29</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
+    <loc>https://qllmsoft.com/ecommerce-development-services</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/asp-net-core-development-services</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://qllmsoft.com/wordpress-development-services</loc>
     <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/custom-school-management-software-development</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/custom-business-automation-solutions</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/best-software-house-in-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/csharp-desktop-application-development</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/website-development-cost-in-pakistan</loc>
-    <lastmod>2026-09-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/mobile-app-development-cost-in-pakistan</loc>
-    <lastmod>2026-09-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/outsource-mobile-app-development-to-pakistan</loc>
-    <lastmod>2026-09-13</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
+    <loc>https://qllmsoft.com/custom-business-automation-solutions</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/dotnet-upgrade-services</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/webforms-to-dotnet-migration-cost</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/pricing</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/is-it-safe-to-outsource-software-development-to-pakistan</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/pakistan-software-team-for-european-companies</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/pakistan-vs-india-vs-eastern-europe-dotnet-developers</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/clinic-management-software-cost</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/inventory-software-for-small-manufacturers</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/biometric-attendance-payroll-integration</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/school-management-software-cost</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/ai-document-management-vs-sharepoint</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/ms-access-to-web-app-migration</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/vb6-to-dotnet-migration</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/desktop-to-web-app-migration</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/excel-to-web-app-development</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/dotnet-maintenance-support-services</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/software-house-in-gujrat</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/fbr-digital-invoicing-integration</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/blog/best-software-house-in-pakistan</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/blog/csharp-desktop-application-development</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/blog/website-development-cost-in-pakistan</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://qllmsoft.com/blog/mobile-app-development-cost-in-pakistan</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://qllmsoft.com/blog/scalable-ecommerce-development-for-smbs</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/blog/asp-net-core-development</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/mobile-app-devsecops-in-2026</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/shopify-isnt-scaling-what-companies-do-next</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/custom-vs-saas-ecommerce-for-growing-smbs</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/hiring-dotnet-developers-guide</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/legacy-system-modernization-without-downtime-or-data-loss</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/when-internal-software-slows-teams-instead-of-helping</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/role-based-access-problems-why-teams-break-systems</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/custom-software-for-financial-services-compliance-and-growth</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/role-based-vs-policy-based-authorization-asp-net-core</loc>
     <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/marketing-tech-stack-for-enterprises</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-13</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/blog/qllmsoft-at-banoqabil-graduation</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/how-to-organize-unorganized-documents-in-cloud-storage</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-19</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/what-is-natural-language-search-in-document-management</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-19</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/how-to-export-metadata-from-pdf-to-excel-automatically</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-20</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/is-aes-256-encryption-safe-enough-for-storing-sensitive-financial-documents</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/how-to-avoid-technical-debt-in-custom-web-software</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-21</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/dotnet-10-aot-compilation-performance-benefits</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-27</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/custom-saas-vs-website-template-roi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-27</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/offshore-software-development-fixed-price-model</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-28</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/blog/buy-custom-software-development-services</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/web-application-planning-and-architecture-guide</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-30</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/blog/hire-api-development-integration-services</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/how-to-buy-mobile-app-development-services</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/how-to-vet-dotnet-developers-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/enquire-about-custom-ai-projects</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
-    <loc>https://qllmsoft.com/blog/buy-education-software-lms-development</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/how-to-choose-an-ai-healthcare</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-14</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/school-fee-reconciliation-software-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/biometric-attendance-payroll-integration-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/excel-to-inventory-software-migration-pakistan</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/dotnet-8-end-of-support-what-to-do-now</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-13</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
-    <loc>https://qllmsoft.com/blog/sdk</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/blog/upgrade-dotnet-8-to-10-checklist-for-small-teams</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-16</lastmod>
+    <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/ai-document-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/biometric-attendance-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/human-resource-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/payroll-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/financial-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/logistics-fleet-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://qllmsoft.com/projects/inventory-management-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

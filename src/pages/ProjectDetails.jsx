@@ -9,6 +9,18 @@ import { projectsData } from "../data/mock";
 import { buildBreadcrumb } from "../data/schema";
 import "./ProjectDetails.css";
 
+// Each case study ends with a call to action to the service page that sells
+// the same kind of system (SEO plan P2: service page <-> case study).
+const SERVICE_FOR_PROJECT = {
+  "ai-document-management-system": { to: "/ai-document-management-software", label: "AI document management software", text: "Want QllmDocs, or a document system shaped around your own approval rules?" },
+  "biometric-attendance-management-system": { to: "/payroll-software-development-pakistan", label: "payroll software development", text: "Need attendance data that flows straight into payroll without a spreadsheet in between?" },
+  "human-resource-management-system": { to: "/custom-software-development-services", label: "custom software development", text: "Need an HR platform built around your own positions, grades and approval chain?" },
+  "payroll-management-system": { to: "/payroll-software-development-pakistan", label: "payroll software development", text: "Running payroll across branches, grades and deductions that off-the-shelf tools get wrong?" },
+  "financial-management-system": { to: "/finance-management-system", label: "finance management software development", text: "Need budgets, approvals and reports in one finance system instead of five spreadsheets?" },
+  "logistics-fleet-management-system": { to: "/web-application-development-services", label: "web application development", text: "Need shipments, stock and carrier data in one web application your whole team can use?" },
+  "inventory-management-system": { to: "/inventory-management-software-pakistan", label: "inventory management software", text: "Need stock you can trace by location, unit and batch instead of a sheet nobody trusts?" },
+};
+
 const ProjectDetails = () => {
   const { slug } = useParams();
   const project = projectsData.find((p) => p.slug === slug);
@@ -19,7 +31,7 @@ const ProjectDetails = () => {
 
   const canonicalUrl = `https://qllmsoft.com/projects/${project.slug}`;
   const pageTitle = `${project.title} | QllmSoft Case Study`;
-  const metaDescription = project.shortDescription;
+  const metaDescription = project.metaDescription || project.shortDescription;
 
   const breadcrumbSchema = buildBreadcrumb([
     { name: "Home", url: "https://qllmsoft.com/" },
@@ -117,6 +129,17 @@ const ProjectDetails = () => {
                       <a href={project.productUrl} target="_blank" rel="noopener noreferrer">
                         visit qllmdocs.com
                       </a>
+                    </p>
+                  </>
+                )}
+                {SERVICE_FOR_PROJECT[project.slug] && (
+                  <>
+                    <h3>Need a system like this?</h3>
+                    <p className="paragraph">
+                      {SERVICE_FOR_PROJECT[project.slug].text} Our{" "}
+                      <Link to={SERVICE_FOR_PROJECT[project.slug].to}>{SERVICE_FOR_PROJECT[project.slug].label}</Link>{" "}
+                      page explains how we scope and price a build like this one, or{" "}
+                      <Link to="/contact#quote" data-quote-link data-cta-location="case_study">ask for a free estimate</Link>.
                     </p>
                   </>
                 )}

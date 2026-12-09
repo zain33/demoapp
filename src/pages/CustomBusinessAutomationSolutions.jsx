@@ -237,7 +237,7 @@ export default function CustomBusinessAutomationSolutions() {
           <div className="ba-hero__copy">
            
             <p className="ba-kicker">Business Automation</p>
-            <h1 className="ba-hero__title">Replace the spreadsheet relay race with one system</h1>
+            <h1 className="ba-hero__title">Business automation solutions that replace the spreadsheet relay race</h1>
             <p className="ba-hero__lede">
               If a task moves between three people, two spreadsheets, and an email thread before it's done, that's not a
               training problem, it's a tooling problem. We build software that runs the process itself, so approvals,
@@ -467,7 +467,7 @@ export default function CustomBusinessAutomationSolutions() {
             <h2>Know exactly which process is wasting your time?</h2>
             <p>Tell us how it works today and we'll tell you what's realistic to automate first.</p>
             <p className="ba-cta__contact">
-              Prefer to write? <a href="mailto:qllmsoft@gmail.com">qllmsoft@gmail.com</a> or WhatsApp{" "}
+              Prefer to write? <a href="mailto:info@qllmsoft.com">info@qllmsoft.com</a> or WhatsApp{" "}
               <a href="tel:+923348229288">+92 334 8229288</a>
             </p>
           </div>

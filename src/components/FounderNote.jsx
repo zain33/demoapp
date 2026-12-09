@@ -118,9 +118,11 @@ const FounderNote = ({ title, message = '' }) => {
 
             <p className={`fn-line fn-line--cta ${done ? 'is-visible' : ''}`}>
               <span className="fn-prompt">$</span>{' '}
-              <a href="/contact" className="fn-run">
-                <span className="fn-run__text">./start-direct-consultation</span>
-                <span className="fn-run__tag">Run</span>
+              {/* Read as "./start-direct-consultationRun" in crawled text,
+                  which looked like a bug to buyers (lead plan, CTA table). */}
+              <a href="/contact#quote" className="fn-run" data-quote-link data-cta-location="founder_note">
+                <span className="fn-run__text">Talk to Zain directly</span>
+                <span className="fn-run__tag" aria-hidden="true">→</span>
               </a>
             </p>
           </div>

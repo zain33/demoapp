@@ -184,7 +184,7 @@ const CostCalculator = () => {
         </title>
         <meta
           name="description"
-          content="Estimate your software project cost and timeline in under a minute. Free instant range for web apps, mobile apps, enterprise software, and AI features, no email required to see it."
+          content="Estimate your software project's cost and timeline in under a minute: a free instant range for web, mobile, enterprise and AI projects, no email needed."
         />
         <meta
           name="keywords"

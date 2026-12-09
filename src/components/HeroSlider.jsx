@@ -173,13 +173,24 @@ const HeroSlider = () => {
           </h1>
 
           <p className="hero-subtitle">
-            Business software, web applications and mobile apps planned around
-            your users, existing systems and day-to-day operations.
+            Engineers in Pakistan building web apps, mobile apps and AI tools
+            for businesses in the US, UK and Europe since 2015. Fixed quotes,
+            weekly demos, and calls in your business hours.
           </p>
 
-          <Link to="/services" className="hero-btn" aria-label="Explore QllmSoft services">
-            Explore Our Services
-          </Link>
+          <div className="hero-actions">
+            <Link
+              to="/contact#quote"
+              className="hero-btn"
+              data-quote-link
+              data-cta-location="home_hero"
+            >
+              Get a free project estimate
+            </Link>
+            <Link to="/services" className="hero-text-link">
+              See our services
+            </Link>
+          </div>
         </div>
       </div>
     </section>
