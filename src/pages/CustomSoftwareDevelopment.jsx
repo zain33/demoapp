@@ -22,7 +22,9 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { useInView } from "react-intersection-observer";
+import { motion, useReducedMotion } from "framer-motion";
 import "./CustomSoftwareDevelopment.css";
+import "../styles/CoreServicePageBorders.css";
 import FounderNote from "../components/FounderNote";
 import TestimonialSection from "../components/TestimonialSection";
 import RelatedSolutions from "../components/RelatedSolutions";
@@ -183,6 +185,7 @@ const FAQItem = ({ faq, index }) => {
    PAGE COMPONENT
 ═══════════════════════════════════════════════════════════ */
 const CustomSoftwareDevelopment = () => {
+  const reduceMotion = useReducedMotion();
   const { ref: aboutRef, inView: aboutInView } = useInView({ triggerOnce: true, threshold: 0.15 });
   const { ref: servicesRef, inView: servicesInView } = useInView({ triggerOnce: true, threshold: 0.1 });
   const { ref: processRef, inView: processInView } = useInView({ triggerOnce: true, threshold: 0.1 });
@@ -332,16 +335,18 @@ const CustomSoftwareDevelopment = () => {
                   desc: "Purpose-built systems for regulated or specialized industries, most commonly finance and logistics in our own project history.",
                 },
               ].map((s, i) => (
-                <article
+                <motion.article
                   key={i}
                   className={`csd-service-card animate__animated ${servicesInView ? "animate__fadeInUp" : ""}`}
                   style={{ animationDelay: `${i * 0.1}s` }}
+                  whileHover={reduceMotion ? undefined : { y: -5 }}
+                  transition={{ duration: 0.2, ease: "easeOut" }}
                   itemScope
                   itemType="https://schema.org/Service"
                 >
                   <h3 className="csd-service-card__title" itemProp="name">{s.title}</h3>
                   <p className="csd-service-card__desc" itemProp="description">{s.desc}</p>
-                </article>
+                </motion.article>
               ))}
             </div>
           </div>

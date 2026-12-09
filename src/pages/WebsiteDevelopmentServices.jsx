@@ -28,6 +28,7 @@ import { Helmet } from "react-helmet-async";
 import { useInView } from "react-intersection-observer";
 import { motion, useReducedMotion } from "framer-motion";
 import "./WebsiteDevelopmentServices.css";
+import "../styles/CoreServicePageBorders.css";
 import "animate.css";
 import TestimonialSection from "../components/TestimonialSection";
 import FounderNote from "../components/FounderNote";

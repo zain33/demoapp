@@ -20,8 +20,10 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useInView } from 'react-intersection-observer';
+import { motion, useReducedMotion } from 'framer-motion';
 import './IndustryPage.css';
 import './WebPages.css';
+import "../styles/CoreServicePageBorders.css";
 import 'animate.css';
 import { clientReviews } from "../data/clientReviews";
 import { schemaOrganization } from "../data/schema";
@@ -118,6 +120,7 @@ const FAQItem = ({faq,index}) => {
    PAGE
 ═══════════════════════════════════════════════════════════ */
 const WebAppDevelopment = () => {
+  const reduceMotion = useReducedMotion();
   const {ref:advRef, inView:advInView} = useInView({triggerOnce:true,threshold:0.08});
   const {ref:svRef,  inView:svInView}  = useInView({triggerOnce:true,threshold:0.08});
   const {ref:procRef,inView:procInView}= useInView({triggerOnce:true,threshold:0.08});
@@ -155,7 +158,7 @@ const WebAppDevelopment = () => {
         <script type="application/ld+json">{JSON.stringify(schemaFAQ)}</script>
       </Helmet>
 
-      <main id="main-content" className="ip-page" style={{'--ip-hero-from':'#06091a','--ip-hero-mid':'#1A365D','--ip-hero-to':'#2B6CB0','--ip-accent':'#edb702','--ip-icon-bg':'#EBF8FF','--ip-icon-color':'#1A365D'}} role="main">
+      <main id="main-content" className="ip-page" style={{'--ip-hero-from':'#0F2D5E','--ip-hero-mid':'#16407F','--ip-hero-to':'#081A3A','--ip-accent':'#e9bf37','--ip-icon-bg':'#EBF8FF','--ip-icon-color':'#0F2D5E'}} role="main">
 
 
         {/* ── HERO ── */}
@@ -202,11 +205,16 @@ const WebAppDevelopment = () => {
                 {Icon:IconDatabase, title:"Entity Framework Core",   desc:'Code-first migrations, LINQ, SQL Server'},
                 {Icon:IconGlobe,    title:'Cross-Platform Deployment',  desc:'Windows, Linux, or macOS, your choice'},
               ].map((f,i)=>(
-                <div key={i} className="ip-hero__feature">
+                <motion.div
+                  key={i}
+                  className="ip-hero__feature"
+                  whileHover={reduceMotion ? undefined : { y: -5 }}
+                  transition={{ duration: 0.2, ease: "easeOut" }}
+                >
                   <div className="ip-hero__feature-icon"><f.Icon s={20} /></div>
                   <strong>{f.title}</strong>
                   <span>{f.desc}</span>
-                </div>
+                </motion.div>
               ))}
               <div className="ip-hero__stats" aria-label="Track record">
                 {[{num:'10+',label:'Years .NET Dev'},{num:"Build",label:"Workflow-specific software"},{num:"Read",label:"Client feedback"},{num:"Read",label:"Client feedback"}].map(s=>(

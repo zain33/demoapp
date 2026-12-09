@@ -32,7 +32,9 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { useInView } from "react-intersection-observer";
+import { motion, useReducedMotion } from "framer-motion";
 import "./MobileAppDevelopment.css";
+import "../styles/CoreServicePageBorders.css";
 import "animate.css";
 import stickersmasher from "../assets/image7.webp";
 import stickersmasher2 from "../assets/image8.webp";
@@ -249,6 +251,7 @@ const FAQItem = ({ faq, index }) => {
    MAIN PAGE
 ═══════════════════════════════════════════════════════════ */
 const MobileAppDevelopment = () => {
+  const reduceMotion = useReducedMotion();
   const { ref: introRef, inView: introInView } = useInView({
     triggerOnce: true,
     threshold: 0.08,
@@ -428,7 +431,11 @@ const MobileAppDevelopment = () => {
               aria-label="Mobile platforms we develop for"
             >
               {/* Android */}
-              <div className="mob-platform-card mob-platform-card--android">
+              <motion.div
+                className="mob-platform-card mob-platform-card--android"
+                whileHover={reduceMotion ? undefined : { y: -5 }}
+                transition={{ duration: 0.2, ease: "easeOut" }}
+              >
                 <div className="mob-platform-card__icon" aria-hidden="true">
                   <svg
                     viewBox="0 0 24 24"
@@ -444,10 +451,14 @@ const MobileAppDevelopment = () => {
                   <p>Kotlin & Java</p>
                 </div>
                 <span className="mob-platform-card__stat">Play Store</span>
-              </div>
+              </motion.div>
 
               {/* iOS */}
-              <div className="mob-platform-card mob-platform-card--ios">
+              <motion.div
+                className="mob-platform-card mob-platform-card--ios"
+                whileHover={reduceMotion ? undefined : { y: -5 }}
+                transition={{ duration: 0.2, ease: "easeOut" }}
+              >
                 <div className="mob-platform-card__icon" aria-hidden="true">
                   <svg
                     viewBox="0 0 24 24"
@@ -463,10 +474,14 @@ const MobileAppDevelopment = () => {
                   <p>Swift</p>
                 </div>
                 <span className="mob-platform-card__stat">App Store</span>
-              </div>
+              </motion.div>
 
               {/* Flutter */}
-              <div className="mob-platform-card mob-platform-card--flutter">
+              <motion.div
+                className="mob-platform-card mob-platform-card--flutter"
+                whileHover={reduceMotion ? undefined : { y: -5 }}
+                transition={{ duration: 0.2, ease: "easeOut" }}
+              >
                 <div
                   className="mob-platform-card__icon mob-platform-card__icon--text"
                   aria-hidden="true"
@@ -478,10 +493,14 @@ const MobileAppDevelopment = () => {
                   <p>Cross Platform</p>
                 </div>
                 <span className="mob-platform-card__stat">Android + iOS</span>
-              </div>
+              </motion.div>
 
               {/* React Native */}
-              <div className="mob-platform-card mob-platform-card--rn">
+              <motion.div
+                className="mob-platform-card mob-platform-card--rn"
+                whileHover={reduceMotion ? undefined : { y: -5 }}
+                transition={{ duration: 0.2, ease: "easeOut" }}
+              >
                 <div className="mob-platform-card__icon" aria-hidden="true">
                   <svg
                     viewBox="0 0 24 24"
@@ -497,7 +516,7 @@ const MobileAppDevelopment = () => {
                   <p>Cross Platform</p>
                 </div>
                 <span className="mob-platform-card__stat">Android + iOS</span>
-              </div>
+              </motion.div>
 
               {/* Stats strip */}
               <div className="mob-hero__stats" aria-label="Key figures">

@@ -48,6 +48,18 @@
   transform: translateY(-2px);
   color: #fff;
 }
+.ip-page .ip-btn-primary {
+  border: 1px solid rgba(255, 225, 106, 0.72);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe779 0%, #edb702 52%, #c99400 100%);
+  box-shadow: 0 10px 24px rgba(233, 191, 55, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.58);
+  color: #081a3a;
+}
+.ip-page .ip-btn-primary:hover {
+  background: linear-gradient(135deg, #ffe779 0%, #edb702 52%, #c99400 100%);
+  box-shadow: 0 15px 32px rgba(233, 191, 55, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.64);
+  color: #081a3a;
+}
 .ip-btn-ghost {
   background: transparent;
   border: 2px solid rgba(255,255,255,0.55);
@@ -60,6 +72,12 @@
   transition: all 0.3s ease;
 }
 .ip-btn-ghost:hover { background: rgba(255,255,255,0.12); border-color: #fff; }
+.ip-page .ip-btn-ghost {
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
 .ip-btn-outline {
   background: transparent;
   border: 2px solid #1A365D;
