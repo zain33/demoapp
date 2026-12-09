@@ -293,7 +293,7 @@ const HireAngularDevelopers = () => {
                 {color:'#1A365D',label:'Angular Ecosystem',items:['Angular (Standalone + Signals)','Angular CLI & Schematics','TypeScript (strict mode)','RxJS 7+','Angular server rendering (SSR)']},
                 {color:'#2B6CB0',label:'State & Data',items:['NgRx (Store, Effects, Entity)','Akita State Management','Angular HTTP Client','GraphQL (Apollo Angular)','WebSockets & SignalR']},
                 {color:'#edb702',label:'UI & Design',items:['Angular Material (v15+)','PrimeNG Enterprise UI','Tailwind CSS','Angular CDK','Storybook Component Docs']},
-                {color:'#276749',label:'Backend & DevOps',items:['ASP.NET Core Web API','.NET 8','SQL Server / PostgreSQL','Azure Pipelines & DevOps','Docker / Kubernetes']},
+                {color:'#276749',label:'Backend & DevOps',items:['ASP.NET Core Web API','.NET 10','SQL Server / PostgreSQL','Azure Pipelines & DevOps','Docker / Kubernetes']},
               ].map((col,i)=>(
                 <article key={i} className={`hd-stack-col animate__animated ${stackInView?'animate__fadeInUp':''}`} style={{animationDelay:`${i*0.1}s`,'--col-color':col.color}} aria-label={`${col.label} technologies`}>
                   <h3 className="hd-stack-col__label">{col.label}</h3>
@@ -517,7 +517,7 @@ const HireAngularDevelopers = () => {
             <aside className="hd-cta__right">
               <div className="hd-cta__contact-card">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com" className="hd-cta__contact-row">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com" className="hd-cta__contact-row">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer" className="hd-cta__contact-row" aria-label="WhatsApp QllmSoft">💬 WhatsApp — discuss your requirements</a>
                 <a href="tel:+923348229288" className="hd-cta__contact-row">📞 +92 334 8229288</a>
               </div>

@@ -37,6 +37,26 @@ const RELATED_READING = {
       title: ".NET 8 to .NET 10 Upgrade Service",
     },
     {
+      to: "/ms-access-to-web-app-migration",
+      anchor: "Moving a Microsoft Access database to a web app",
+      title: "MS Access to Web App Migration",
+    },
+    {
+      to: "/vb6-to-dotnet-migration",
+      anchor: "Leaving Visual Basic 6 one module at a time",
+      title: "VB6 to .NET Migration",
+    },
+    {
+      to: "/desktop-to-web-app-migration",
+      anchor: "Turning a WinForms or WPF app into a browser app",
+      title: "Desktop to Web App Migration",
+    },
+    {
+      to: "/dotnet-maintenance-support-services",
+      anchor: "Monthly support for a .NET app nobody wants to touch",
+      title: ".NET Maintenance and Support",
+    },
+    {
       slug: "legacy-system-modernization-without-downtime-or-data-loss",
       anchor: "Modernizing a legacy system without downtime or data loss",
       title: "Legacy System Modernization Without Downtime or Data Loss",
@@ -125,15 +145,15 @@ const RELATED_READING = {
       title: "Mobile App DevSecOps in 2026",
     },
     {
-      slug: "outsource-mobile-app-development-to-pakistan",
-      anchor: "What to consider when outsourcing mobile app development",
-      title: "Outsource Mobile App Development to Pakistan",
+      to: "/outsource-software-development-to-pakistan",
+      anchor: "What to check before outsourcing an app build to Pakistan",
+      title: "Outsource Software Development to Pakistan",
     },
   ],
   "/hire-dotnet-developers-pakistan": [
     {
       to: "/dotnet-upgrade-services",
-      anchor: "Fixed-price upgrade from .NET 8 to .NET 10",
+      anchor: "Fixed-price upgrade from .NET 8 to .NET 10, from $300",
       title: ".NET 8 to .NET 10 Upgrade Service",
     },
     {
@@ -234,10 +254,6 @@ const ARTICLE_SERVICE_LINKS = {
   "mobile-app-devsecops-in-2026": {
     path: "/mobile-app-development",
     label: "mobile app development services with security built into delivery",
-  },
-  "outsource-mobile-app-development-to-pakistan": {
-    path: "/mobile-app-development",
-    label: "mobile app development services for a dedicated project team",
   },
   "dotnet-8-end-of-support-what-to-do-now": {
     path: "/dotnet-upgrade-services",

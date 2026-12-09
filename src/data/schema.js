@@ -12,13 +12,14 @@
 export const FACTS = {
   foundingYear: 2015,
   yearsExperience: "10+",
-  projectsDelivered: "50+",
+  projectsDelivered: "100+", // matches the company profile PDF (December 2026)
   globalClients: "50+",
+  countriesServed: "5",
   upworkScore: "100%",
   freelancerRating: "5",
   reviewCount: "40+", // Freelancer showed 5.0 from 43 reviews on 2026-12-08; raise if Upwork reviews are counted too
   phone: "+92-334-8229288",
-  email: "qllmsoft@gmail.com",
+  email: "info@qllmsoft.com",
 };
 
 export const schemaOrganization = {

@@ -46,12 +46,8 @@ const BlogCardItem = ({ slug, post, priority }) => {
   );
 };
 const orgSchema = schemaOrganization;
+// Posts the server 301-redirects (src/data/redirects.json)
 const REDIRECTED_POSTS = new Set([
-  "outsource-software-development-to-pakistan",
-  "ai-powered-software-solutions",
-  "education-software-development-pakistan",
-  "hire-angular-developers-pakistan",
-  // Posts merged into service pages (src/data/redirects.json, SEO plan P2)
   ...redirects.merges
     .filter((m) => m.enabled && m.from.startsWith("/blog/"))
     .map((m) => m.from.slice(6)),

@@ -100,10 +100,13 @@ const useParticles = (canvasRef) => {
 const services = [
   ['/custom-software-development-services', 'Custom Software'],
   ['/dotnet-upgrade-services', '.NET 8 to .NET 10 Upgrade'],
+  ['/dotnet-maintenance-support-services', '.NET Maintenance & Support'],
   ['/web-application-development-services', 'Web Applications'],
   ['/website-development-services', 'Website Development'],
   ['/mobile-app-development', 'Mobile Apps'],
   ['/api-development-services', 'API Development'],
+  ['/fbr-digital-invoicing-integration', 'FBR Digital Invoicing'],
+  ['/software-house-in-gujrat', 'Software House in Gujrat'],
 ];
 
 /* Lead magnets and buyer guides (SEO plan P3: promote the calculator and
@@ -184,6 +187,7 @@ const Footer = () => {
               <li><MapPin size={16} /><span>{companyInfo.address}</span></li>
               <li><Phone size={16} /><a href={`tel:${companyInfo.phone}`}>{companyInfo.phone}</a></li>
               <li><Mail size={16} /><a href={`mailto:${companyInfo.email}`}>{companyInfo.email}</a></li>
+              <li><Mail size={16} /><a href={`mailto:${companyInfo.altEmail}`}>{companyInfo.altEmail}</a></li>
               <li><Clock size={16} /><span>{WORKING_HOURS.shortDays}, {WORKING_HOURS.local}</span></li>
             </ul>
             <Link to="/contact#quote" className="footer-cta" data-quote-link data-cta-location="footer">Get a free estimate</Link>

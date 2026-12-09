@@ -6,7 +6,7 @@ import './Contact.css';
 import heroVideo from "../assets/herovdTrim .mp4";
 import ParticleField from "../components/ParticleField";
 import QuoteForm from "../components/QuoteForm";
-import { WORKING_HOURS, BOOKING_URL, whatsappLink } from "../data/leadConfig";
+import { WORKING_HOURS, BOOKING_URL, BOOKING_LENGTH, whatsappLink } from "../data/leadConfig";
 
 const Contact = () => {
   useEffect(() => {
@@ -168,6 +168,7 @@ const Contact = () => {
                   <div className="contact-item-content">
                     <h4>Email Address</h4>
                     <a href={`mailto:${companyInfo.email}`}>{companyInfo.email}</a>
+                    <p>Also reaches us: <a href={`mailto:${companyInfo.altEmail}`}>{companyInfo.altEmail}</a></p>
                   </div>
                 </div>
 
@@ -181,7 +182,7 @@ const Contact = () => {
                     <p>{WORKING_HOURS.overlap}</p>
                     {BOOKING_URL && (
                       <p>
-                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a 20-minute call</a>
+                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a {BOOKING_LENGTH} discovery call</a>
                       </p>
                     )}
                   </div>

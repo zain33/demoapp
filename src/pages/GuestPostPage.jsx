@@ -315,7 +315,7 @@ export default function GuestPostPage() {
               <div className="gp-section-head">
                
                 <h2>How Our Editorial Board Evaluates Content</h2>
-                <p>To preserve the elite standard of our knowledge network, every abstract submission passes a strict three-tier assessment loop.</p>
+                <p>To keep quality high, every submission is reviewed in three stages.</p>
               </div>
               <div className="evaluation-grid">
                 {EVALUATION_METRICS.map((metric, i) => (
@@ -477,8 +477,8 @@ export default function GuestPostPage() {
                   <p>Send your core abstract, target tech stream, and professional background to our global editorial channel.</p>
                 </div>
                 <div className="pitch-box-action">
-                  <a href="mailto:qllmsoft@gmail.com" className="email-direct-button">
-                    <Icon.Send /> Pitch Desk: qllmsoft@gmail.com
+                  <a href="mailto:info@qllmsoft.com" className="email-direct-button">
+                    <Icon.Send /> Pitch Desk: info@qllmsoft.com
                   </a>
                 </div>
               </div>

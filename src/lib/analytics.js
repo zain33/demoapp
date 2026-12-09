@@ -5,7 +5,7 @@
  * network load of gtag.js, so events sent here are queued in dataLayer and
  * delivered to GA4 once the library arrives. Event names follow the lead
  * capture plan: generate_lead, whatsapp_click, email_click, phone_click,
- * form_cta_click, cta_open, portfolio_download.
+ * form_cta_click, cta_open, portfolio_download, booking_click, trial_click.
  */
 export function trackEvent(name, params = {}) {
   if (typeof window === "undefined") return;
@@ -41,6 +41,8 @@ export function installLinkTracking() {
       if (href.startsWith("mailto:")) trackEvent("email_click", { cta_location });
       else if (href.startsWith("tel:")) trackEvent("phone_click", { cta_location });
       else if (/wa\.me\//.test(href) && !link.dataset.tracked) trackEvent("whatsapp_click", { cta_location });
+      else if (/calendly\.com\//.test(href)) trackEvent("booking_click", { cta_location });
+      else if (/qllmdocs\.com\/Account\/Register/i.test(href)) trackEvent("trial_click", { cta_location });
       else if (/\/pdfs\/|\.pdf($|\?)/.test(href)) trackEvent("portfolio_download", { cta_location });
     },
     true

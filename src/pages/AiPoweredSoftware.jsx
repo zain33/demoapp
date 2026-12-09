@@ -22,6 +22,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import { FACTS } from '../data/schema';
 import { useInView } from 'react-intersection-observer';
 import './AiPoweredSoftware.css';
 import TestimonialSection from "../components/TestimonialSection";
@@ -323,7 +324,7 @@ const AiPoweredSoftware = () => {
                   QllmSoft builds AI-powered software solutions that add intelligent capabilities to existing applications or create new AI-first products from scratch. 
                   We handle data pipelines, model integrations, evaluation workflows, and production controls so your AI features work reliably in real business environments.
                 </strong> 
-                Our team has delivered 50+ AI projects across web applications, internal platforms, customer-facing products, and operational workflows since 2015.
+                We add AI to the kind of software we have built since 2015: web applications, internal platforms, customer-facing products and operational workflows. Our own product, QllmDocs, runs AI search on real business documents every day.
               </p>
 
               <div className="ai-hero__buttons">
@@ -338,8 +339,8 @@ const AiPoweredSoftware = () => {
               <div className="ai-hero__stats" aria-label="AI development track record">
                 {[
                   { num: '10+',  label: 'Years Building Software' },
-                  { num: '50+',  label: 'Software Projects Delivered' },
-                  { num: '5',    label: 'Countries Served' },
+                  { num: FACTS.projectsDelivered,  label: 'Software Projects Delivered' },
+                  { num: FACTS.countriesServed,    label: 'Countries Served' },
                 ].map(s => (
                   <div key={s.label} className="ai-hero__stat">
                     <span className="ai-hero__stat-num">{s.num}</span>
@@ -412,7 +413,7 @@ const AiPoweredSoftware = () => {
 
                 {/* E-E-A-T: "How this was created" disclosure [16] */}
                 <p className="ai-disclosure">
-                  <em>This guidance reflects QllmSoft's experience delivering 50+ AI projects since 2015. We disclose our use of AI-assisted development 
+                  <em>This guidance reflects QllmSoft's experience building software since 2015 and running AI search in production in QllmDocs. We disclose our use of AI-assisted development 
                   where it improves efficiency, but all architectural decisions, evaluation frameworks, and production controls are designed by our engineering team.</em>
                 </p>
               </div>

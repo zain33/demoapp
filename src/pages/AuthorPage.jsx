@@ -17,13 +17,9 @@ import "./AuthorPage.css";
 
 const SITE = "https://qllmsoft.com";
 
-// Posts that the server 301-redirects (legacy moves in web.config plus the
-// merges in redirects.json) must not be linked from author profiles.
+// Posts that the server 301-redirects (listed in redirects.json) must not be
+// linked from author profiles.
 const MERGED_SLUGS = new Set([
-  "outsource-software-development-to-pakistan",
-  "ai-powered-software-solutions",
-  "education-software-development-pakistan",
-  "hire-angular-developers-pakistan",
   ...redirects.merges
     .filter((m) => m.enabled && m.from.startsWith("/blog/"))
     .map((m) => m.from.slice(6)),

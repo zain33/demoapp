@@ -156,6 +156,7 @@ export default function GuidePage({ page }) {
     );
   }
   if (page.faqs?.length) schemas.push(buildFAQSchema(page.faqs));
+  if (page.extraSchema) schemas.push(...page.extraSchema);
 
   const onPrimary = (event) => {
     if (scrollToQuote()) {
@@ -199,9 +200,15 @@ export default function GuidePage({ page }) {
               </ul>
             )}
             <div className="gp-hero__ctas">
-              <a href="/contact#quote" className="gp-btn" onClick={onPrimary}>
-                {page.cta || "Get a free estimate"}
-              </a>
+              {page.ctaHref ? (
+                <a href={page.ctaHref} className="gp-btn" target="_blank" rel="noopener noreferrer" data-cta-location="guide_hero">
+                  {page.cta}
+                </a>
+              ) : (
+                <a href="/contact#quote" className="gp-btn" onClick={onPrimary}>
+                  {page.cta || "Get a free estimate"}
+                </a>
+              )}
               {page.secondaryCta && (
                 <Link to={page.secondaryCta.to} className="gp-btn gp-btn--ghost">
                   {page.secondaryCta.label}
@@ -217,6 +224,12 @@ export default function GuidePage({ page }) {
 
         <div className="gp-wrap gp-layout">
           <article className="gp-body">
+            {page.summary && (
+              <aside className="gp-summary" aria-label="In short">
+                <p className="gp-summary__label">In short</p>
+                <p>{page.summary}</p>
+              </aside>
+            )}
             {page.sections.map((s) => (
               <Section key={s.id} section={s} />
             ))}

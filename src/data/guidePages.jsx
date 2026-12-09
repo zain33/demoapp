@@ -4,19 +4,22 @@
  *
  * PRICES: only figures QllmSoft already publishes elsewhere on the site are
  * used (websites from $500, ecommerce from $1,200, dedicated developer from
- * $1,000/month, cost-calculator bands). Fill UPGRADE_PRICE_BANDS with real
- * "from" prices when the team has agreed them; until then each band shows
- * "Fixed quote after the assessment".
+ * $1,000/month, cost-calculator bands), plus the .NET upgrade starting
+ * price (from $300, agreed December 2026) and QllmDocs plan prices as listed
+ * on qllmdocs.com. Upgrade bands left as null show "Custom quote after the
+ * assessment".
  */
 import React from "react";
 import { Link } from "react-router-dom";
+import { BOOKING_URL, BOOKING_LENGTH } from "./leadConfig";
+import { gapPages } from "./guidePagesGaps";
 
 export const UPGRADE_PRICE_BANDS = {
-  small: null, // e.g. "From $1,500"
+  small: "From $300",
   medium: null,
   large: null,
 };
-const band = (key) => UPGRADE_PRICE_BANDS[key] || "Fixed quote after the assessment";
+const band = (key) => UPGRADE_PRICE_BANDS[key] || "Custom quote after the assessment";
 
 const REVIEWED = { updated: "2026-12-08", updatedLabel: "December 8, 2026", published: "2026-12-08" };
 
@@ -28,15 +31,16 @@ const dotnetUpgrade = {
   service: ".NET 8 to .NET 10 Upgrade Service",
   breadcrumb: ".NET 8 to .NET 10 upgrade",
   parent: { name: "Services", path: "/services" },
-  title: ".NET 8 to .NET 10 Upgrade Service, Fixed Quote | QllmSoft",
+  title: ".NET 8 to .NET 10 Upgrade Service, From $300 | QllmSoft",
   description:
-    ".NET 8 support ended on 10 November 2026. We upgrade .NET 8 and 9 apps to .NET 10 LTS on a fixed quote, starting with a 5-day assessment.",
+    ".NET 8 support ended on November 10, 2026. We upgrade .NET 8 and 9 apps to .NET 10 LTS from $300, with one fixed price agreed before any code changes.",
   eyebrow: ".NET upgrade service",
   h1: "Move from .NET 8 to .NET 10 on a fixed quote, without stopping the work",
   lede:
     "On November 10, 2026, every .NET 8 application in production stopped receiving security patches. Nothing crashed. The login page still loads and the nightly job still runs, which is exactly why it is easy to ignore. The next vulnerability Microsoft fixes will not be fixed for your version, and you will usually hear about it from a scanner, an auditor or a customer's security questionnaire.",
-  heroPoints: ["5-day assessment", "Fixed price before we start", "Supported until November 2028", "Your repo, your branch"],
-  cta: "Book a free 20-minute code review",
+  heroPoints: ["Small apps from $300", "Fixed price before we start", "Supported until November 2028", "Your repo, your branch"],
+  cta: `Book a free ${BOOKING_LENGTH} code review`,
+  ctaHref: BOOKING_URL,
   secondaryCta: { to: "/pricing", label: "See our rates" },
   sections: [
     {
@@ -69,7 +73,7 @@ const dotnetUpgrade = {
       short: "Fixed-price packages",
       heading: "Three package sizes, one fixed quote",
       body: [
-        "Upgrades are more predictable than new builds, because the code already exists and can be measured. After the assessment you get one price for the whole job. If we underestimated, that is our problem, not yours.",
+        "Upgrades are more predictable than new builds, because the code already exists and can be measured. A single small app starts from $300. Anything bigger gets its own price once we have looked at the code, and that price covers the whole job. If we underestimated, that is our problem, not yours.",
       ],
       cards: [
         {
@@ -103,12 +107,12 @@ const dotnetUpgrade = {
       heading: "How the upgrade runs, week by week",
       steps: [
         {
-          title: "Free 20-minute code review call",
-          body: "You share the solution structure (or screen-share it). We tell you on the call whether this is a small, medium or large job, and what we would look at first.",
+          title: `Free ${BOOKING_LENGTH} code review call`,
+          body: "Pick a slot in our calendar and share the solution structure, or screen-share it. We tell you on the call whether this is a small, medium or large job, and what we would look at first.",
         },
         {
-          title: "5-day assessment",
-          body: "We inventory every project's target framework, every NuGet package and its .NET 10 status, the breaking changes that touch your code, test coverage and the build pipeline. You get a written report and the fixed quote. The assessment has its own small fixed price, agreed before it starts, and the report is yours to keep whoever does the work.",
+          title: "Assessment, up to 5 days",
+          body: "We inventory every project's target framework, every NuGet package and its .NET 10 status, the breaking changes that touch your code, test coverage and the build pipeline. You get a written report and the fixed quote. For a small app this takes a day or two and sits inside the price. For larger solutions it has its own small fixed fee, agreed before it starts, and the report is yours to keep whoever does the work.",
         },
         {
           title: "Upgrade in a branch",
@@ -159,6 +163,10 @@ const dotnetUpgrade = {
     },
   ],
   faqs: [
+    {
+      q: "How much does a .NET 8 to .NET 10 upgrade cost?",
+      a: "A single small app or API whose packages are reasonably current starts from $300. Larger solutions are priced one by one, because the cost depends on how many projects share code, how many packages need replacing and how much of the app is covered by tests. Either way you get one fixed figure before any code changes.",
+    },
     {
       q: "Can we skip .NET 9 and go straight from .NET 8 to .NET 10?",
       a: "Yes, and you should. .NET 9 reached end of support on the same day as .NET 8, so there is no reason to stop there. Microsoft publishes breaking-change lists for both versions, and we review both during the assessment.",
@@ -455,7 +463,11 @@ const pricing = {
         <><Link to="/inventory-software-for-small-manufacturers">Inventory software for small manufacturers</Link>: cost and timeline</>,
         <><Link to="/biometric-attendance-payroll-integration">Biometric attendance and payroll integration</Link>: three ways to start</>,
         <><Link to="/webforms-to-dotnet-migration-cost">Web Forms and MVC to .NET 10 migration cost</Link></>,
-        <><Link to="/dotnet-upgrade-services">.NET 8 to .NET 10 upgrade</Link> on a fixed quote</>,
+        <><Link to="/ms-access-to-web-app-migration">MS Access to web app migration</Link>: what moves where, and what it costs</>,
+        <><Link to="/vb6-to-dotnet-migration">VB6 to .NET migration</Link>: routes, risks and a phased plan</>,
+        <><Link to="/desktop-to-web-app-migration">WinForms and WPF to web</Link>: Blazor or React, and what to reuse</>,
+        <><Link to="/excel-to-web-app-development">Replacing a spreadsheet with a web app</Link>: the three-question test</>,
+        <><Link to="/dotnet-upgrade-services">.NET 8 to .NET 10 upgrade</Link>: small apps from $300, larger ones on a fixed quote</>,
       ],
     },
   ],
@@ -1048,7 +1060,7 @@ const clinicCost = {
   ],
   related: [
     ["/healthcare-software-development-pakistan", "Healthcare software development"],
-    ["/clinic-management-software-pakistan", "Clinic management software"],
+    ["/healthcare-software-development-pakistan", "Healthcare and clinic software development"],
     ["/pakistan-software-team-for-european-companies", "Working with a Pakistan team from Europe"],
     ["/software-development-cost-calculator", "Software cost calculator"],
     ["/pricing", "Pricing and rates"],
@@ -1429,7 +1441,7 @@ const schoolCost = {
   ],
   related: [
     ["/education-software-development-pakistan", "Education software development"],
-    ["/custom-school-management-software-development", "Custom school management software"],
+    ["/education-software-development-pakistan", "School and education software development"],
     ["/blog/school-fee-reconciliation-software-pakistan", "School fee reconciliation guide"],
     ["/software-development-cost-calculator", "Software cost calculator"],
     ["/pricing", "Pricing and rates"],
@@ -1445,13 +1457,14 @@ const dmsVsSharepoint = {
   parent: { name: "AI document management", path: "/ai-document-management-software" },
   title: "AI Document Management vs SharePoint for Accounting Firms",
   description:
-    "SharePoint or a purpose-built AI document system for a small accounting firm? Costs, setup effort, search, client filing and security compared honestly.",
+    "SharePoint or a purpose-built AI document system for a small accounting firm? Monthly cost for five users, setup effort, search and security compared.",
   eyebrow: "Comparison",
   h1: "AI document management vs SharePoint for small accounting firms",
   lede:
     "It is twenty to five on a Friday in tax season. A client wants last year's return, three supplier invoices over 5,000 and the signed engagement letter, before the weekend. In theory it is all in SharePoint. In practice it is in a folder called \"Clients 2025 FINAL\", a subfolder named after a partner who left, and an email attachment nobody saved. This page compares two ways to fix that: making SharePoint work properly, or using a document system built around finding things.",
-  heroPoints: ["Prices from Microsoft's own pages", "Where SharePoint wins", "Where a focused tool wins", "Using both together"],
-  cta: "Ask about a QllmDocs demo",
+  heroPoints: ["Real prices from both vendors", "Where SharePoint wins", "Where a focused tool wins", "Using both together"],
+  cta: "Try QllmDocs free for 90 days",
+  ctaHref: "https://qllmdocs.com/Account/Register",
   secondaryCta: { to: "/ai-document-management-software", label: "See QllmDocs" },
   sections: [
     {
@@ -1469,16 +1482,35 @@ const dmsVsSharepoint = {
       table: {
         headers: ["", "SharePoint (Microsoft 365)", "QllmDocs"],
         rows: [
-          ["Price", "SharePoint Plan 1 from $5 per user per month, or included in Microsoft 365 Business plans from $7*", "Ask us for current plans"],
-          ["Already paying for it?", "Often, if the firm uses Microsoft 365", "A separate subscription"],
+          ["Price", "SharePoint Plan 1 from $5 per user per month, or included in Microsoft 365 Business plans from $7*", "Basic $6.99 a month for 1 user, Standard $24.99 for up to 5 users, Premium $59.99 with unlimited users; extra users $3.99 each**"],
+          ["Already paying for it?", "Often, if the firm uses Microsoft 365", "A separate subscription; Basic is free for its first 90 days"],
+          ["AI search allowance", "Copilot Business at $21 per user per month on top of the plan*", "300, 1,000 or 3,000 AskAI questions a month, depending on the plan**"],
           ["Setting it up", "Sites, libraries, metadata columns and permissions need planning, usually with an IT partner", "Categories, client, date, amount and custom tags are there from the start"],
           ["Finding a document", "Keyword search; plain-language answers need a Microsoft 365 Copilot licence per user*", "AskAI natural-language and voice search, limited to each user's permissions"],
           ["Lists for year-end", "Possible with columns and views", "Export filtered metadata to Excel or CSV"],
           ["Co-authoring Word and Excel", "Yes, its strongest point", "No: QllmDocs files and finds documents, editing stays in your usual tools"],
           ["Records management", "Mature retention and eDiscovery options through Microsoft Purview", "Role-based access, AES-256 encryption and two-factor sign-in; confirm formal records rules first"],
         ],
-        caption: "*Microsoft list prices as shown on Microsoft's websites in December 2026, billed annually, before tax. Microsoft lists Copilot Business at $21 per user per month, with a promotional $18 running to the end of 2026.",
+        caption: "*Microsoft list prices as shown on Microsoft's websites in December 2026, billed annually, before tax. Microsoft lists Copilot Business at $21 per user per month, with a promotional $18 running to the end of 2026. **QllmDocs prices as listed on qllmdocs.com in December 2026, billed monthly, before tax.",
       },
+    },
+    {
+      id: "five-users",
+      short: "Cost for five users",
+      heading: "What plain-language search costs a five-person firm each month",
+      body: [
+        "Prices per user look small until you multiply them. Here is the monthly bill for a five-person firm that wants to ask questions of its documents in plain English, using list prices only:",
+      ],
+      table: {
+        headers: ["Setup", "Monthly cost, 5 users", "What the money buys"],
+        rows: [
+          ["SharePoint Plan 1 plus Copilot Business", "$130 (5 × $5, plus 5 × $21)", "Document libraries, plus Copilot for all five people"],
+          ["Microsoft 365 plan plus Copilot Business", "From $140 (5 × $7, plus 5 × $21)", "Email, Teams and SharePoint, plus Copilot"],
+          ["QllmDocs Standard", "$24.99", "Up to 5 users, 500 GB and 1,000 AskAI questions a month"],
+        ],
+        caption: "Copilot at its $21 list price, since the $18 promotion ends with 2026.",
+      },
+      note: "This is not a like-for-like contest. Copilot also drafts emails, summarises meetings and works inside Word and Excel. If your firm already pays for Microsoft 365, SharePoint costs nothing extra, and the honest comparison is $105 a month of Copilot against $24.99 of QllmDocs, for the one job of finding documents.",
     },
     {
       id: "needs",
@@ -1531,10 +1563,11 @@ const dmsVsSharepoint = {
       heading: "Try it on your own documents",
       body: [
         <>
-          The fairest test is a week with your own files. See the{" "}
+          The fairest test is a month of real work with your own files, and the Basic plan costs nothing for its first
+          90 days, with no card asked for at sign-up. See the{" "}
           <Link to="/ai-document-management-software">QllmDocs product overview</Link>, read{" "}
-          <Link to="/projects/ai-document-management-system">how we built it</Link>, or start at{" "}
-          <a href="https://qllmdocs.com" target="_blank" rel="noopener noreferrer">qllmdocs.com</a>. If you want to see
+          <Link to="/projects/ai-document-management-system">how we built it</Link>, or{" "}
+          <a href="https://qllmdocs.com/Account/Register" target="_blank" rel="noopener noreferrer">open a free QllmDocs account</a>. If you want to see
           how natural-language search works in general, our guide to{" "}
           <Link to="/blog/what-is-natural-language-search-in-document-management">natural language search in document management</Link>{" "}
           explains it without the sales pitch.
@@ -1550,6 +1583,10 @@ const dmsVsSharepoint = {
     {
       q: "Do I need Copilot to search SharePoint in plain language?",
       a: "SharePoint's built-in search is keyword-based. Natural-language answers across your files come with Microsoft 365 Copilot, which Microsoft licenses per user on top of a Microsoft 365 plan.",
+    },
+    {
+      q: "How much does QllmDocs cost compared with SharePoint?",
+      a: "QllmDocs Basic is $6.99 a month for one user, Standard is $24.99 for up to five users and Premium is $59.99 with unlimited users, each with a monthly AskAI allowance. SharePoint Plan 1 is $5 per user per month, and plain-language answers through Microsoft 365 Copilot add $21 per user. For five people that is about $25 a month against $130.",
     },
     {
       q: "Can QllmDocs replace SharePoint completely?",
@@ -1577,4 +1614,5 @@ const dmsVsSharepoint = {
 export const guidePages = [
   dotnetUpgrade, webformsCost, pricing, safePakistan, europe, comparison,
   clinicCost, manufacturingInventory, attendancePayroll, schoolCost, dmsVsSharepoint,
+  ...gapPages,
 ];

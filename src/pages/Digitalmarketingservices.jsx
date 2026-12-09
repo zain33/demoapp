@@ -408,7 +408,7 @@ const DigitalMarketingServices = () => {
             <aside className="dm-cta__side">
               <div className="dm-contact">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer">💬 WhatsApp - quick reply</a>
                 <a href="tel:+923348229288">📞 +92 334 8229288</a>
               </div>

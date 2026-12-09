@@ -8,6 +8,7 @@ import {
   TRUST_POINTS,
   WORKING_HOURS,
   BOOKING_URL,
+  BOOKING_LENGTH,
   whatsappLink,
 } from "../data/leadConfig";
 import "./QuoteForm.css";
@@ -240,7 +241,7 @@ export default function QuoteForm({
                   <>
                     {" "}Prefer to talk?{" "}
                     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                      Book a 20-minute call
+                      Book a {BOOKING_LENGTH} call
                     </a>
                     .
                   </>

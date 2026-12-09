@@ -32,7 +32,7 @@ import HealthCare from "../assets/daycare.webp";
 import HealthCare2 from "../assets/daycare2.webp";
 import HealthCare3 from "../assets/daycare3.webp";
 import TestimonialSection from "../components/TestimonialSection";
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 const PAGE_URL =
   "https://qllmsoft.com/healthcare-software-development-pakistan";
@@ -155,6 +155,14 @@ const FAQ_DATA = [
   {
     q: "Can you integrate with existing laboratory and pharmacy systems?",
     a: "Yes. We build integration layers using HL7, FHIR, and custom REST APIs to connect with existing laboratory information systems (LIS), pharmacy management systems, radiology systems (PACS/RIS), and billing platforms. We assess your existing system architecture during discovery and design integration that minimizes disruption to live operations.",
+  },
+  {
+    q: "Can clinic management software replace the patient system we already use?",
+    a: "Yes, but we check two things first: whether your current system exports patient and appointment records cleanly, and which daily tasks staff cannot afford to lose. If the export is good, a staged move clinic by clinic is safer than a single switch-over weekend.",
+  },
+  {
+    q: "Can one system run several clinic branches?",
+    a: "Yes. Each branch keeps its own doctors, rooms, services, fee schedules and day-end cash, while owners and authorised managers see combined reports across every branch.",
   },
   {
     q: "Do you provide post-launch maintenance for healthcare software?",
@@ -319,7 +327,7 @@ const HealthcareSoftware = () => {
                 {[
                   { num: "10+", label: "Years Building Software" },
                   { num: "HIPAA", label: "Aligned Builds" },
-                  { num: "50+", label: "Projects Delivered" },
+                  { num: FACTS.projectsDelivered, label: "Projects Delivered" },
                 ].map((s) => (
                   <div key={s.label} className="ip-hero__stat">
                     <span className="ip-hero__stat-num">{s.num}</span>
@@ -720,7 +728,7 @@ const HealthcareSoftware = () => {
             <aside className="ip-cta__right">
               <div className="ip-cta__contact">
                 <h3>Quick Contact</h3>
-                <a href="mailto:qllmsoft@gmail.com" className="ip-cta__contact-row">📧 qllmsoft@gmail.com</a>
+                <a href="mailto:info@qllmsoft.com" className="ip-cta__contact-row">📧 info@qllmsoft.com</a>
                 <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer" className="ip-cta__contact-row">💬 WhatsApp — replies in 5 mins</a>
                 <a href="tel:+923348229288" className="ip-cta__contact-row">📞 +92 334 8229288</a>
               </div>

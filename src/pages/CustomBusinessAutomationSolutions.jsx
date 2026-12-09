@@ -467,7 +467,7 @@ export default function CustomBusinessAutomationSolutions() {
             <h2>Know exactly which process is wasting your time?</h2>
             <p>Tell us how it works today and we'll tell you what's realistic to automate first.</p>
             <p className="ba-cta__contact">
-              Prefer to write? <a href="mailto:qllmsoft@gmail.com">qllmsoft@gmail.com</a> or WhatsApp{" "}
+              Prefer to write? <a href="mailto:info@qllmsoft.com">info@qllmsoft.com</a> or WhatsApp{" "}
               <a href="tel:+923348229288">+92 334 8229288</a>
             </p>
           </div>

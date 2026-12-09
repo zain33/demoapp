@@ -12,6 +12,7 @@ import {
 import { ArticleServiceLink } from "../components/RelatedReading";
 import redirects from "../data/redirects.json";
 import { CONTACT_EMAIL, CONTACT_PHONE } from "../data/leadConfig";
+import { buildFAQSchema } from "../data/schema";
 
 const MERGED = Object.fromEntries(
   redirects.merges.filter((m) => m.enabled).map((m) => [m.from, m.to])
@@ -148,15 +149,24 @@ const BlogArticle = () => {
   const authorSlug = post.author || DEFAULT_AUTHOR;
   const author = authorsData[authorSlug] || authorsData[DEFAULT_AUTHOR];
 
-  const schemas = (post.schemas || []).map((s) =>
-    ["Article", "TechArticle"].includes(s["@type"])
-      ? {
-          ...s,
-          author: articleAuthorSchema(authorSlug),
-          image: [abs(post.image), abs(post.secondaryImage)].filter(Boolean),
-        }
-      : s
-  );
+  // Posts with a visible `faqs` list generate their FAQ schema from it, so the
+  // markup can never drift from what readers see.
+  const schemas = (post.schemas || [])
+    .filter((s) => !(post.faqs?.length && s["@type"] === "FAQPage"))
+    .map((s) =>
+      ["Article", "TechArticle"].includes(s["@type"])
+        ? {
+            ...s,
+            headline: post.title,
+            description: post.description,
+            author: articleAuthorSchema(authorSlug),
+            image: [abs(post.image), abs(post.secondaryImage)].filter(Boolean),
+            ...(post.updatedISO && { dateModified: post.updatedISO }),
+            ...(post.summary && { abstract: post.summary }),
+          }
+        : s
+    );
+  if (post.faqs?.length) schemas.push(buildFAQSchema(post.faqs));
 
   const sections = post.sections || [];
 
@@ -199,6 +209,9 @@ const BlogArticle = () => {
             <span className="blog-article-date">
               <Calendar size={14} />
               {post.date}
+              {post.dateModified && post.dateModified !== post.date && (
+                <> · Updated {post.dateModified}</>
+              )}
             </span>
             <span className="blog-article-author">
               <User size={14} />
@@ -218,6 +231,19 @@ const BlogArticle = () => {
           <div className="blog-article-layout">
             {/* Main Content */}
             <article className="blog-article-main">
+              {(post.summary || post.keyTakeaways) && (
+                <aside className="blog-short-answer" aria-label="The short answer">
+                  <p className="blog-short-answer__label">The short answer</p>
+                  {post.summary && <p>{post.summary}</p>}
+                  {post.keyTakeaways && (
+                    <ul>
+                      {post.keyTakeaways.map((t) => (
+                        <li key={t}>{t}</li>
+                      ))}
+                    </ul>
+                  )}
+                </aside>
+              )}
               {sections[0] && <BlogSection {...sections[0]} />}
 
               {/* SECOND IMAGE */}
@@ -241,6 +267,18 @@ const BlogArticle = () => {
               {sections.slice(1).map((section, index) => (
                 <BlogSection key={index} {...section} />
               ))}
+
+              {post.faqs?.length > 0 && (
+                <section id="faq" className="blog-article-section blog-faq" aria-labelledby="blog-faq-heading">
+                  <h2 id="blog-faq-heading">Frequently asked questions</h2>
+                  {post.faqs.map((f) => (
+                    <div key={f.q} className="blog-faq__item">
+                      <h3>{f.q}</h3>
+                      <p>{f.a}</p>
+                    </div>
+                  ))}
+                </section>
+              )}
 
               <ArticleServiceLink slug={slug} />
 

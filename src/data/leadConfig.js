@@ -1,14 +1,13 @@
 /**
  * Lead capture settings, one place for every contact fact a buyer sees.
  *
- * Before switching CONTACT_EMAIL to hello@qllmsoft.com, create that mailbox
- * (or a forwarder to the existing inbox) and send a test message to it.
- * Publishing an address that bounces loses more leads than the gmail one.
+ * info@qllmsoft.com is the main inbox (webmail). The gmail address still
+ * works and is shown as a second address in the footer and on /contact.
  */
 import { FACTS } from "./schema";
 
 export const WHATSAPP_NUMBER = "923348229288";
-export const CONTACT_EMAIL = "qllmsoft@gmail.com";
+export const CONTACT_EMAIL = "info@qllmsoft.com";
 export const CONTACT_PHONE = "+92 334 8229288";
 
 /** Pakistan does not observe daylight saving, so PKT is always UTC+5. */
@@ -23,14 +22,19 @@ export const WORKING_HOURS = {
   reply: "Replies within 1 business day",
 };
 
-/** Optional: paste a free Calendly or Google Calendar booking page URL here. */
-export const BOOKING_URL = "";
+/** 30-minute discovery call on Calendly. Keep BOOKING_LENGTH in step with the event length. */
+export const BOOKING_URL = "https://calendly.com/qllmsoft/30min";
+export const BOOKING_LENGTH = "30-minute";
+
+/** Company profile PDF. Give a new version a new file name so the year-long static cache cannot serve the old one. */
+export const COMPANY_PROFILE_PDF = "/pdfs/QllmSoft-Company-Profile-2026.pdf";
+export const COMPANY_PROFILE_SIZE = "PDF, 15 MB";
 
 export const TRUST_POINTS = [
   `${FACTS.upworkScore} job success on Upwork`,
   `${FACTS.reviewCount} client reviews`,
   `Building software since ${FACTS.foundingYear}`,
-  "Clients in the US, UK, Saudi Arabia and Jordan",
+  "Clients in the US, UK, UAE, Saudi Arabia and Jordan",
 ];
 
 export const RISK_REDUCERS = [
@@ -86,14 +90,19 @@ const SERVICE_LABELS = {
   "/hire-react-developers-pakistan": "Hire React developers",
   "/hire-angular-developers-pakistan": "Hire Angular developers",
   "/outsource-software-development-to-pakistan": "Outsourcing to Pakistan",
-  "/outsource-web-development-to-pakistan": "Outsource web development",
-  "/outsource-api-development-to-pakistan": "Outsource API development",
   "/healthcare-software-development-pakistan": "Healthcare software",
   "/education-software-development-pakistan": "Education software",
   "/real-estate-software-development": "Real estate software",
   "/finance-management-system": "Finance management system",
   "/dotnet-upgrade-services": ".NET 8 to .NET 10 upgrade",
   "/webforms-to-dotnet-migration-cost": "Web Forms / MVC migration",
+  "/ms-access-to-web-app-migration": "MS Access to web app migration",
+  "/vb6-to-dotnet-migration": "VB6 to .NET migration",
+  "/desktop-to-web-app-migration": "Desktop to web migration",
+  "/excel-to-web-app-development": "Excel to web app",
+  "/dotnet-maintenance-support-services": ".NET maintenance and support",
+  "/software-house-in-gujrat": "Local project (Gujrat / Lalamusa)",
+  "/fbr-digital-invoicing-integration": "FBR digital invoicing integration",
   "/pricing": "Pricing page",
   "/is-it-safe-to-outsource-software-development-to-pakistan": "Outsourcing safety guide",
   "/pakistan-software-team-for-european-companies": "Europe engagement",

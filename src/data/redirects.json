@@ -9,10 +9,14 @@
     { "from": "/blog/buy-education-software-lms-development", "to": "/education-software-development-pakistan", "enabled": true },
     { "from": "/blog/asp-net-core-development", "to": "/asp-net-core-development-services", "enabled": true },
     { "from": "/blog/how-to-vet-dotnet-developers-pakistan", "to": "/blog/hiring-dotnet-developers-guide", "enabled": true },
-    { "from": "/outsource-web-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": false },
-    { "from": "/blog/outsource-mobile-app-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": false },
-    { "from": "/custom-school-management-software-development", "to": "/education-software-development-pakistan", "enabled": false },
-    { "from": "/clinic-management-software-pakistan", "to": "/healthcare-software-development-pakistan", "enabled": false }
+    { "from": "/outsource-web-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": true },
+    { "from": "/blog/outsource-mobile-app-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": true },
+    { "from": "/custom-school-management-software-development", "to": "/education-software-development-pakistan", "enabled": true },
+    { "from": "/clinic-management-software-pakistan", "to": "/healthcare-software-development-pakistan", "enabled": true },
+    { "from": "/blog/outsource-software-development-to-pakistan", "to": "/outsource-software-development-to-pakistan", "enabled": true },
+    { "from": "/blog/ai-powered-software-solutions", "to": "/ai-powered-software-solutions", "enabled": true },
+    { "from": "/blog/education-software-development-pakistan", "to": "/education-software-development-pakistan", "enabled": true },
+    { "from": "/blog/hire-angular-developers-pakistan", "to": "/hire-angular-developers-pakistan", "enabled": true }
   ],
   "noindex": ["/write-for-us", "/blog/qllmsoft-at-banoqabil-graduation"]
 }

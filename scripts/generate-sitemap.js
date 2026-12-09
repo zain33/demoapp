@@ -39,10 +39,6 @@ const noindex = new Set(redirects.noindex);
 // Legacy URLs that web.config redirects. Never list them.
 const legacyRedirects = new Set([
   "/document-control-software",
-  "/blog/outsource-software-development-to-pakistan",
-  "/blog/ai-powered-software-solutions",
-  "/blog/education-software-development-pakistan",
-  "/blog/hire-angular-developers-pakistan",
   "/best-software-house-in-pakistan",
   "/website-development-cost-in-pakistan",
   "/top-software-house-in-pakistan",
@@ -124,9 +120,11 @@ for (const m of appSource.matchAll(/<Route\b[\s\S]*?\/>/g)) {
 }
 
 /* ── guide and landing pages ─────────────────────────────────── */
-const guideSource = read("src/data/guidePages.jsx");
-const guideDate = fileDate("src/data/guidePages.jsx");
-for (const m of guideSource.matchAll(/^\s{2}path: "(\/[^"]+)",$/gm)) add(m[1], guideDate);
+for (const file of ["src/data/guidePages.jsx", "src/data/guidePagesGaps.jsx"]) {
+  const guideSource = read(file);
+  const guideDate = fileDate(file);
+  for (const m of guideSource.matchAll(/^\s{2}path: "(\/[^"]+)",$/gm)) add(m[1], guideDate);
+}
 
 /* ── blog posts (real object keys) ───────────────────────────── */
 traverse(parse("src/data/blogPostsData.js"), {

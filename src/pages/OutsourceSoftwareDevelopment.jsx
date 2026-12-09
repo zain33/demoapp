@@ -32,7 +32,7 @@ import { Helmet } from 'react-helmet-async';
 import { useInView } from 'react-intersection-observer';
 import './OutsourceSoftwareDevelopment.css';
 import 'animate.css';
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 /* ─── Constants ───────────────────────────────────────────── */
 const PAGE_URL = 'https://qllmsoft.com/outsource-software-development-to-pakistan';
@@ -47,7 +47,7 @@ const schemaWebPage = {
   '@type': 'WebPage',
   name: 'Outsource Software Development to Pakistan | QllmSoft',
   url: PAGE_URL,
-  description: 'Outsource software development to Pakistan with QllmSoft. Save 60-70% on development costs, access elite .NET, React, Flutter, and AI developers, and accelerate delivery without compromising quality.',
+  description: 'Outsource software development to Pakistan with QllmSoft: .NET, React, mobile and AI developers, fixed quotes or dedicated teams, and IP assigned to you.',
   publisher: { '@type': 'Organization', name: 'QllmSoft' },
 };
 /* ─── JSON-LD: Service ────────────────────────────────────── */
@@ -58,7 +58,7 @@ const schemaService = {
   name: 'Outsource Software Development to Pakistan',
   description: 'QllmSoft provides offshore software development outsourcing services from Pakistan — custom web apps, mobile apps, enterprise software, API development, AI/ML integrations, and dedicated developer teams for global businesses.',
   provider: { '@type': 'Organization', name: 'QllmSoft', url: 'https://qllmsoft.com' },
-  areaServed: ['Pakistan', 'United States', 'United Kingdom', 'UAE', 'Saudi Arabia', 'Europe'],
+  areaServed: ['Pakistan', 'United States', 'United Kingdom', 'United Arab Emirates', 'Saudi Arabia', 'Jordan', 'Europe'],
   url: PAGE_URL,
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -89,7 +89,7 @@ const schemaBreadcrumb = {
 const FAQ_DATA = [
   {
     q: 'Why should I outsource software development to Pakistan?',
-    a: 'Pakistan has become one of the world\'s top software outsourcing destinations due to its large pool of highly skilled developers, cost-effective rates, and rapidly growing IT industry. Outsourcing to Pakistan gives you access to world-class talent in .NET, React, Angular, Flutter, Python, and AI — at 60–70% lower cost than equivalent teams in the US, UK, or Australia — without any compromise on quality, communication, or delivery speed.',
+    a: 'Pakistan has a large pool of experienced developers, working hours that overlap with Europe and the Gulf, and rates well below US, UK or Australian teams. Through QllmSoft you get developers in .NET, React, Angular, Flutter and AI, with a fixed quote or a dedicated team, code review, and IP assigned to you.',
   },
   {
     q: 'What types of software development services can I outsource to Pakistan?',
@@ -97,11 +97,11 @@ const FAQ_DATA = [
   },
   {
     q: 'Is outsourcing software development to Pakistan cost-effective?',
-    a: 'Yes — significantly so. Outsourcing to Pakistan typically saves businesses 60–70% compared to equivalent development costs in the USA, UK, or Europe. Pakistan offers high-quality engineering at competitive rates, making it an ideal destination for startups managing tight budgets and enterprises looking to optimize their technology spend without sacrificing output quality.',
+    a: 'Usually, yes. Market rates for developers in Pakistan are well below those in the USA, UK or Western Europe; the FAQ below on mobile developers gives typical hourly ranges. The saving is real only if quality holds, so judge a partner on references, code review and a paid trial, not on rate alone. At QllmSoft, dedicated developers start from $1,000 a month.',
   },
   {
     q: 'Are Pakistani developers skilled and technically experienced?',
-    a: 'Absolutely. Pakistan produces hundreds of thousands of IT graduates and certified developers every year. Pakistani developers are experienced in ASP.NET Core, Angular, React, Node.js, Python, Java, Flutter, React Native, and AI/ML frameworks. They have successfully delivered global projects for clients across the USA, Europe, UAE, and Saudi Arabia — bringing both technical depth and international best practices to every engagement.',
+    a: 'Yes. Pakistani developers are experienced in ASP.NET Core, Angular, React, Node.js, Python, Java, Flutter, React Native, and AI/ML frameworks. They have successfully delivered global projects for clients across the USA, Europe, UAE, and Saudi Arabia — bringing both technical depth and international best practices to every engagement.',
   },
   {
     q: 'How do Pakistani outsourcing companies ensure quality in projects?',
@@ -130,6 +130,18 @@ const FAQ_DATA = [
   {
     q: "Can we outsource only the API or integration layer?",
     a: "Yes. Many clients keep their front end in-house and hand us the API, the integrations with payment, ERP or CRM systems, or an automated API test suite. Both teams build against one agreed OpenAPI specification, so nobody is guessing what the other side will send.",
+  },
+  {
+    q: "Who owns the code and intellectual property?",
+    a: "You do, once each milestone is paid. The contract transfers all IP to you outright rather than licensing it back, the code lives in a repository your company owns from day one, and we sign your NDA before you share any details.",
+  },
+  {
+    q: "Should we hire a Pakistani freelancer or an outsourcing company?",
+    a: "A freelancer is the efficient choice for a small, well-defined task. For software your business will depend on for months, a company is lower risk: there is a legal entity to contract with, someone to cover holidays and illness, and a replacement if a developer leaves mid-project.",
+  },
+  {
+    q: "What do mobile app developers in Pakistan charge per hour?",
+    a: "Market rates for mobile developers in Pakistan run from about $15 to $30 an hour, depending on seniority and whether the app is Flutter, React Native or fully native. That compares with roughly $50 to $120 in Western Europe and $70 to $150 in the US. For a whole app, a fixed quote for the first release is usually easier to budget than hours.",
   },
   {
     q: "What do we receive at the end of an outsourced project?",
@@ -222,7 +234,7 @@ const OutsourceSoftwareDevelopment = () => {
         <meta property="og:url"          content={PAGE_URL} />
         <meta property="og:site_name"    content="QllmSoft" />
         <meta property="og:title"        content="Outsource Software Development to Pakistan | QllmSoft" />
-        <meta property="og:description"  content="Save 60–70% on software development costs by outsourcing to Pakistan. Elite .NET, React, Flutter & AI developers. Trusted by US, UK, UAE, and European businesses." />
+        <meta property="og:description"  content="Outsource software development to Pakistan: .NET, React, Flutter and AI developers, fixed quotes or dedicated teams. Clients across the US, UK, Europe and the Gulf." />
         <meta property="og:image"        content={OG_IMAGE} />
         <meta property="og:image:width"  content="1200" />
         <meta property="og:image:height" content="630" />
@@ -232,7 +244,7 @@ const OutsourceSoftwareDevelopment = () => {
         {/* Twitter Card */}
         <meta name="twitter:card"        content="summary_large_image" />
         <meta name="twitter:title"       content="Outsource Software Development to Pakistan | QllmSoft" />
-        <meta name="twitter:description" content="Save 60–70% by outsourcing to Pakistan. Elite developers, agile delivery, transparent pricing. Trusted by US, UK & UAE clients." />
+        <meta name="twitter:description" content="Outsource software development to Pakistan: fixed quotes or dedicated teams, weekly demos, IP assigned to you." />
         <meta name="twitter:image"       content={OG_IMAGE} />
         <meta name="twitter:image:alt"   content="QllmSoft Software Outsourcing Pakistan" />
 
@@ -289,9 +301,9 @@ const OutsourceSoftwareDevelopment = () => {
               </h1>
 
               <p className="osd-hero__sub">
-                Scale your business with confidence. Partner with QllmSoft to reduce costs by
-                <strong> 60–70%</strong>, accelerate delivery, and access elite developers in
-                .NET, React, Flutter, and AI — without ever compromising on quality.
+                Work with experienced developers in .NET, React, Flutter and AI at Pakistan
+                rates, with a fixed quote or a dedicated team, weekly demos and the code
+                and IP assigned to you.
               </p>
 
               <div className="osd-hero__buttons">
@@ -329,7 +341,7 @@ const OutsourceSoftwareDevelopment = () => {
                 </div>
                 <div className="osd-hero__proof-sep" aria-hidden="true" />
                 <div className="osd-hero__proof-item">
-                  <span className="osd-hero__proof-num">50+</span>
+                  <span className="osd-hero__proof-num">{FACTS.globalClients}</span>
                   <span>Global Clients</span>
                 </div>
               </div>
@@ -1133,7 +1145,7 @@ const OutsourceSoftwareDevelopment = () => {
               </h2>
               <p>
                 Whether you need a dedicated offshore team, a fixed-price project, or a
-                single expert developer — QllmSoft delivers world-class software from Pakistan,
+                single expert developer — QllmSoft builds and supports it from Pakistan,
                 on time and within budget. Let's discuss your project.
               </p>
               <div className="osd-cta__buttons">

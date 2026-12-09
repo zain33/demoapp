@@ -14,11 +14,9 @@ import CostCalculator from "./pages/CostCalculator";
 import RequirementsChecklist from "./pages/RequirementsChecklist";
 import EcommerceDevelopmentServices from './pages/EcommerceDevelopmentServices';
 import AspnetCoreDevelopmentServices from './pages/asp-net-core-development-services';
-import OutsourceWebDevelopmentPakistan from "./pages/OutsourceWebDevelopmentPakistan";
 
 
 import WordPressDevelopmentServices from "./pages/WordPressDevelopmentServices";
-import CustomSchoolManagementSoftwareDevelopment from "./pages/CustomSchoolManagementSoftwareDevelopment";
 import CustomBusinessAutomationSolutions from "./pages/CustomBusinessAutomationSolutions";
 
 import AuthorPage from "./pages/AuthorPage";
@@ -245,11 +243,6 @@ function App() {
 							<Route path="/write-for-us" element={<GuestPostPage />} />
 							<Route path="/payroll-software-development-pakistan" element={<PakistanWorkflowSoftware />} />
 							<Route path="/inventory-management-software-pakistan" element={<PakistanWorkflowSoftware />} />
-							<Route path="/clinic-management-software-pakistan" element={<PakistanWorkflowSoftware />} />
-							<Route
-								path="/outsource-web-development-to-pakistan"
-								element={<OutsourceWebDevelopmentPakistan />}
-							/>
 							<Route
 								path="/software-development-cost-calculator"
 								element={<CostCalculator />}
@@ -271,15 +264,11 @@ function App() {
 								element={<WordPressDevelopmentServices />}
 							/>
 							<Route
-								path="/custom-school-management-software-development"
-								element={<CustomSchoolManagementSoftwareDevelopment />}
-							/>
-							<Route
 								path="/custom-business-automation-solutions"
 								element={<CustomBusinessAutomationSolutions />}
 							/>
 							<Route path="/outsource-mobile-app-development-to-pakistan"
-  element={<Navigate to="/blog/outsource-mobile-app-development-to-pakistan" replace />} />
+  element={<Navigate to="/outsource-software-development-to-pakistan" replace />} />
 							<Route
 	path="/mobile-app-development-cost-in-pakistan"
 	element={<Navigate to="/blog/mobile-app-development-cost-in-pakistan" replace />}

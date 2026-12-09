@@ -419,3 +419,8 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* "In short" answer box: a quotable, answer-first summary for readers, search snippets and AI assistants */
+.gp-summary { margin: 0 0 32px; padding: 20px 24px; border-left: 4px solid #1455a0; border-radius: 10px; background: #f3f7fd; }
+.gp-summary__label { margin: 0 0 6px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #1455a0; }
+.gp-summary p:last-child { margin: 0; line-height: 1.7; }

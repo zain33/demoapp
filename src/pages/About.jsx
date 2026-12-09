@@ -59,7 +59,8 @@ import {
 
 import { aboutContent } from "../data/mock";
 import "./About.css";
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
+import { COMPANY_PROFILE_PDF, COMPANY_PROFILE_SIZE } from "../data/leadConfig";
 
 /* ─── JSON-LD: Organization ────────────────────────────────────── */
 const orgSchema = schemaOrganization;
@@ -72,7 +73,7 @@ const schemaAboutPage = {
   url: "https://qllmsoft.com/about",
   name: "About QllmSoft, a Software Development Company Serving Clients Worldwide",
   description:
-    "Learn about QllmSoft, a software development company that has delivered 50+ projects for clients across North America, Europe, and the Middle East since 2015. 100% Upwork Job Success Score, 100% on-time delivery.",
+    `Learn about QllmSoft, a software development company that has delivered ${FACTS.projectsDelivered} projects for clients across North America, Europe, and the Middle East since 2015. 100% Upwork Job Success Score, 100% on-time delivery.`,
   isPartOf: { "@id": "https://qllmsoft.com/#website" },
   about: { "@id": "https://qllmsoft.com/#organization" },
   breadcrumb: {
@@ -193,7 +194,7 @@ const About = () => {
         {/* Description, E-E-A-T + commercial intent, global framing */}
         <meta
           name="description"
-          content="QllmSoft has built custom software since 2015: 50+ projects for clients in North America, Europe and the Middle East, with a 100% Upwork Job Success Score."
+          content={`QllmSoft has built custom software since 2015: ${FACTS.projectsDelivered} projects for clients in North America, Europe and the Middle East, with a 100% Upwork Job Success Score.`}
         />
 
         {/* Keywords */}
@@ -219,7 +220,7 @@ const About = () => {
         />
         <meta
           property="og:description"
-          content="10+ years building software for businesses worldwide. 50+ projects delivered, 100% Upwork Job Success Score. Custom web apps, mobile apps, and AI-powered solutions."
+          content={`10+ years building software for businesses worldwide. ${FACTS.projectsDelivered} projects delivered, 100% Upwork Job Success Score. Custom web apps, mobile apps, and AI-powered solutions.`}
         />
         <meta
           property="og:image"
@@ -241,7 +242,7 @@ const About = () => {
         />
         <meta
           name="twitter:description"
-          content="Custom software development for businesses worldwide since 2015. 50+ projects delivered for clients across North America, Europe, and the Middle East."
+          content={`Custom software development for businesses worldwide since 2015. ${FACTS.projectsDelivered} projects delivered for clients across North America, Europe, and the Middle East.`}
         />
         <meta
           name="twitter:image"
@@ -271,7 +272,7 @@ const About = () => {
               Businesses Worldwide Since 2015
             </h1>
             <p style={{ color: "white" }}>
-              10+ years. 50+ projects shipped for clients across North
+              10+ years. {FACTS.projectsDelivered} projects shipped for clients across North
               America, Europe, and the Middle East.
             </p>
             <a href="#company" className="btn btn-primary">
@@ -293,7 +294,7 @@ const About = () => {
 
     <div className="story-card">
       <p>
-      In 2015, QllmSoft started as a small team of engineers tired of seeing great ideas ruined by bad software. Ten years later, we are a full service software company that has delivered over 50 production systems across four continents for both startups building new products and established companies replacing outdated software
+      In 2015, QllmSoft started as a small team of engineers tired of seeing great ideas ruined by bad software. More than a decade later, we are a full service software company that has delivered {FACTS.projectsDelivered} production systems for clients in the US, UK, Middle East and Pakistan, for both startups building new products and established companies replacing outdated software
       </p>
 
       <p>
@@ -385,19 +386,19 @@ const About = () => {
           <div className="container">
             <div className="about-stats-grid">
               <div className="about-stat reveal delay-1">
-                <span className="about-stat-value">10+</span>
+                <span className="about-stat-value">{FACTS.yearsExperience}</span>
                 <span className="about-stat-label">Years in Operation</span>
                 <span className="about-stat-note">Founded 2015</span>
               </div>
               <div className="about-stat reveal delay-2">
-                <span className="about-stat-value">50+</span>
+                <span className="about-stat-value">{FACTS.projectsDelivered}</span>
                 <span className="about-stat-label">Projects Delivered</span>
                 <span className="about-stat-note">Across 6 Industries</span>
               </div>
               <div className="about-stat reveal delay-3">
-                <span className="about-stat-value">4</span>
-                <span className="about-stat-label">Continents Served</span>
-                <span className="about-stat-note">Clients Worldwide</span>
+                <span className="about-stat-value">{FACTS.countriesServed}</span>
+                <span className="about-stat-label">Client Countries</span>
+                <span className="about-stat-note">US, UK and the Middle East</span>
               </div>
               <div className="about-stat reveal delay-4">
                 <span className="about-stat-value">100%</span>
@@ -425,7 +426,7 @@ const About = () => {
               <FeatureCard
                 icon={Users}
                 title="10+ Years of Proven Delivery"
-                description=" We have shipped more than 50 software systems across four continents since 2015 and delivered every single one on schedule."
+                description={`We have shipped ${FACTS.projectsDelivered} software systems for clients in five countries since 2015 and delivered every single one on schedule.`}
               />
               <FeatureCard
                 icon={Shield}
@@ -626,7 +627,7 @@ const About = () => {
                 <h2 id="ceo-heading">Message from the CEO</h2>
 
                 <p>
-                 I launched QllmSoft in 2015 with a small team and a clear goal: deliver working software on a predictable timeline. Ten years on, our team and project scope have grown, but that focus remains unchanged. A 100% on time delivery record and a verified 100% Upwork Job Success Score matter more to me than any award.
+                 I launched QllmSoft in 2015 with a small team and a clear goal: deliver working software on a predictable timeline. More than ten years on, our team and project scope have grown, but that focus remains unchanged. A 100% on time delivery record and a verified 100% Upwork Job Success Score matter more to me than any award.
                 </p>
 
                 <p>
@@ -702,6 +703,17 @@ const About = () => {
               <Link to="/contact" className="btn btn-primary">
                 Get a free estimate
               </Link>
+              <p style={{ color: "white", marginTop: "14px" }}>
+                Need something to show your team first?{" "}
+                <a
+                  href={COMPANY_PROFILE_PDF}
+                  target="_blank"
+                  rel="noopener"
+                  style={{ color: "white", textDecoration: "underline" }}
+                >
+                  View our company profile ({COMPANY_PROFILE_SIZE})
+                </a>
+              </p>
             </div>
           </div>
         </section>

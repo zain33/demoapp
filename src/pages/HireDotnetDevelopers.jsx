@@ -47,14 +47,14 @@ import { Helmet } from 'react-helmet-async';
 import { useInView } from 'react-intersection-observer';
 import './HireDotnetDevelopers.css';
 import 'animate.css';
-import { schemaOrganization } from "../data/schema";
+import { schemaOrganization, FACTS } from "../data/schema";
 
 /* ─── Constants ──────────────────────────────────────────── */
 const PAGE_URL = 'https://qllmsoft.com/hire-dotnet-developers-pakistan';
 const OG_IMAGE  = 'https://qllmsoft.com/images/qllmsoft-web-desktop-mobile-app-logo-hd.jpg';
 const PAGE_TITLE = 'Hire .NET Developers in Pakistan | QllmSoft';
 const PAGE_DESCRIPTION =
-  'Hire dedicated, remote, or offshore .NET developers in Pakistan. ASP.NET Core & .NET 8 experts, lower cost than US/UK agencies. Start in days.';
+  'Hire dedicated, remote, or offshore .NET developers in Pakistan. ASP.NET Core & .NET 10 experts, lower cost than US/UK agencies. Start in days.';
 
 const DATE_PUBLISHED = '2025-09-09';
 const DATE_MODIFIED  = '2026-08-15';
@@ -85,7 +85,7 @@ const schemaService = {
   serviceType: '.NET Development',
   name: 'Hire .NET Developers in Pakistan',
   description:
-    'QllmSoft provides dedicated, remote, and offshore .NET developers in Pakistan. Our ASP.NET Core and .NET 8 developers build web applications, APIs, desktop software, and enterprise solutions for global businesses.',
+    'QllmSoft provides dedicated, remote, and offshore .NET developers in Pakistan. Our ASP.NET Core and .NET 10 developers build web applications, APIs, desktop software, and enterprise solutions for global businesses.',
   provider: { '@id': 'https://qllmsoft.com/#organization' },
   areaServed: ['Pakistan', 'United States', 'United Kingdom', 'UAE', 'Saudi Arabia'],
   url: PAGE_URL,
@@ -129,7 +129,7 @@ const FAQ_DATA = [
   },
   {
     q: 'What .NET technologies does QllmSoft specialise in?',
-    a: 'ASP.NET Core, .NET 8, ASP.NET MVC, Web API, Entity Framework Core, Blazor, SignalR, Azure deployment, SQL Server, and microservices architecture.',
+    a: 'ASP.NET Core, .NET 10, ASP.NET MVC, Web API, Entity Framework Core, Blazor, SignalR, Azure deployment, SQL Server, and microservices architecture.',
   },
   {
     q: 'Can I hire a remote .NET developer from Pakistan?',
@@ -282,7 +282,7 @@ const HireDotnetDevelopers = () => {
 
               <p className="dotnet-hero__direct-answer">
                 QllmSoft connects you with dedicated, remote, or offshore .NET developers
-                based in Pakistan, specializing in ASP.NET Core and .NET 8. Engagements
+                based in Pakistan, specializing in ASP.NET Core and .NET 10. Engagements
                 start with a free scoping call, matched developers are available for
                 interview within days, and rates typically run well below US or UK agency
                 pricing for the same seniority.
@@ -290,7 +290,7 @@ const HireDotnetDevelopers = () => {
 
               <p className="dotnet-hero__sub">
                 Remote, dedicated, and offshore .NET development for global businesses —
-                built on ASP.NET Core and .NET 8, without the overhead of an in-house team.
+                built on ASP.NET Core and .NET 10, without the overhead of an in-house team.
               </p>
 
               <div className="dotnet-hero__buttons">
@@ -316,7 +316,7 @@ const HireDotnetDevelopers = () => {
                 {[
                   { num: '10+',  label: 'Years .NET Experience' },
                   { num: '100%', label: 'Upwork Job Success'    },
-                  { num: '50+',  label: 'Projects Delivered'    },
+                  { num: FACTS.projectsDelivered,  label: 'Projects Delivered'    },
                   { num: '2-3 Days',   label: 'Typical Onboarding'         },
                 ].map(s => (
                   <div key={s.label} className="dotnet-hero__stat">
@@ -373,7 +373,7 @@ const HireDotnetDevelopers = () => {
               ))}
 
               <div className="dotnet-hero__tech-pills" aria-label="Technologies our .NET developers use">
-                {['ASP.NET Core', '.NET 8', 'Web API', 'EF Core', 'Blazor', 'Azure', 'SQL Server', 'SignalR'].map(t => (
+                {['ASP.NET Core', '.NET 10', 'Web API', 'EF Core', 'Blazor', 'Azure', 'SQL Server', 'SignalR'].map(t => (
                   <span key={t} className="dotnet-tech-pill">{t}</span>
                 ))}
               </div>
@@ -406,7 +406,7 @@ const HireDotnetDevelopers = () => {
                 </p>
                 <p>
                   Whether you need a short-term project or a long-term engineering partner,
-                  QllmSoft's <strong>ASP.NET Core and .NET 8 developers</strong> deliver
+                  QllmSoft's <strong>ASP.NET Core and .NET 10 developers</strong> deliver
                   production-grade applications at a fraction of what the same seniority would
                   cost in the US or UK, with no change in code quality, security practice,
                   or delivery discipline.
@@ -604,8 +604,8 @@ const HireDotnetDevelopers = () => {
                 {
                   num: '01', icon: '🏗️',
                   title: 'Custom ASP.NET Core Applications',
-                  desc: 'Web applications built with ASP.NET Core MVC and .NET 8, architected around your business logic rather than a generic template.',
-                  tags: ['ASP.NET Core', '.NET 8', 'MVC', 'Clean Architecture'],
+                  desc: 'Web applications built with ASP.NET Core MVC and .NET 10, architected around your business logic rather than a generic template.',
+                  tags: ['ASP.NET Core', '.NET 10', 'MVC', 'Clean Architecture'],
                 },
                 {
                   num: '02', icon: '🔒',
@@ -624,7 +624,7 @@ const HireDotnetDevelopers = () => {
                   title: 'Legacy System Migration',
                   desc: (
                     <>
-                      Upgrade outdated .NET Framework, WebForms, or SOAP systems to modern .NET 8
+                      Upgrade outdated .NET Framework, WebForms, or SOAP systems to modern .NET 10
                       while preserving business logic. See our full{' '}
                       <Link to="/legacy-system-modernization-services">legacy system modernization services</Link>{' '}
                       for the phased migration process.
@@ -681,7 +681,7 @@ const HireDotnetDevelopers = () => {
                 .NET Core Developers for Hire — Cross-Platform Development
               </h2>
               <p>
-                .NET Core (now .NET 8) is the standard choice for modern, cloud-ready
+                .NET Core (now .NET 10) is the standard choice for modern, cloud-ready
                 applications. Our developers build for its full capability rather than
                 treating it as a drop-in replacement for older .NET Framework code.
               </p>
@@ -697,7 +697,7 @@ const HireDotnetDevelopers = () => {
                 {
                   icon: '⚡',
                   title: 'High-Performance Architecture',
-                  desc: '.NET 8 consistently ranks among the fastest web frameworks in independent benchmarks such as TechEmpower.',
+                  desc: 'ASP.NET Core consistently ranks among the fastest web frameworks in independent benchmarks such as TechEmpower.',
                   stat: 'Top TechEmpower Rankings',
                 },
                 {
@@ -805,7 +805,7 @@ const HireDotnetDevelopers = () => {
                 {
                   category: 'Frameworks & Runtime',
                   color: '#2B6CB0',
-                  items: ['ASP.NET Core 8', 'ASP.NET MVC', '.NET 8 / 7 / 6', 'Blazor', 'SignalR', 'Minimal APIs'],
+                  items: ['ASP.NET Core 10', 'ASP.NET MVC', 'Upgrades from .NET 10, 7 and 6', 'Blazor', 'SignalR', 'Minimal APIs'],
                 },
                 {
                   category: 'API & Integration',

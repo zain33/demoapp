@@ -631,7 +631,7 @@ const EducationSoftware = () => {
                   },
                   {
                     Icon: IconUsers,
-                    num: "50+",
+                    num: FACTS.projectsDelivered,
                     label:
                       "Software projects delivered by QllmSoft since 2015",
                   },
@@ -1056,10 +1056,10 @@ const EducationSoftware = () => {
               <div className="ip-cta__contact">
                 <h3>Quick Contact</h3>
                 <a
-                  href="mailto:qllmsoft@gmail.com"
+                  href="mailto:info@qllmsoft.com"
                   className="ip-cta__contact-row"
                 >
-                  📧 qllmsoft@gmail.com
+                  📧 info@qllmsoft.com
                 </a>
                 <a
                   href="https://wa.me/923348229288"
