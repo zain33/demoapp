@@ -78,6 +78,7 @@ export default function QuoteForm({
   heading = "Get a free estimate for your project",
   intro = "Tell us what you need. A real person replies within 1 business day with questions or a rough cost and timeline. No sales call needed.",
   showTrust = true,
+  borderless = false,
 }) {
   const [status, setStatus] = useState("idle"); // idle | sending | done | error
   const formRef = useRef(null);
@@ -129,7 +130,11 @@ export default function QuoteForm({
   }
 
   return (
-    <section id="quote" className="qs-quote" aria-labelledby="qs-quote-heading">
+    <section
+      id="quote"
+      className={`qs-quote${borderless ? " qs-quote--borderless" : ""}`}
+      aria-labelledby="qs-quote-heading"
+    >
       <div className="qs-quote__inner">
         <div className="qs-quote__pitch">
           <p className="qs-quote__eyebrow">Free project estimate</p>

@@ -35,12 +35,51 @@ const LeadMagnetBanner = ({ variant = "calculator" }) => {
     <section className="lead-magnet-banner reveal" aria-label={magnet.title}>
       <div className="container">
         <div className="lmb-card">
-          <span className="lmb-eyebrow">{magnet.eyebrow}</span>
-          <h3>{magnet.title}</h3>
-          <p>{magnet.desc}</p>
-          <Link to={magnet.to} className="btn btn-primary">
-            {magnet.cta}
-          </Link>
+          <div className="lmb-content">
+            <span className="lmb-eyebrow">{magnet.eyebrow}</span>
+            <h3>{magnet.title}</h3>
+            <p>{magnet.desc}</p>
+            <Link to={magnet.to} className="lmb-cta">
+              {magnet.cta}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                className="lmb-cta-arrow"
+              >
+                <path d="M4.5 10h11m-4.5-4.5L15.5 10 11 14.5" />
+              </svg>
+            </Link>
+          </div>
+          <div className={`lmb-visual lmb-visual-${variant}`} aria-hidden="true">
+            <span className="lmb-orbit lmb-orbit-one" />
+            <span className="lmb-orbit lmb-orbit-two" />
+            <div className="lmb-glass-panel">
+              <div className="lmb-panel-top">
+                <span className="lmb-panel-mark" />
+                <span className="lmb-panel-label">
+                  {variant === "calculator" ? "Project snapshot" : "Project brief"}
+                </span>
+                <span className="lmb-panel-dots">•••</span>
+              </div>
+              <div className="lmb-panel-content">
+                <span className="lmb-panel-caption">
+                  {variant === "calculator" ? "A clearer starting point" : "Start with the right questions"}
+                </span>
+                <div className="lmb-panel-line lmb-panel-line-long" />
+                <div className="lmb-panel-line lmb-panel-line-short" />
+                <div className="lmb-panel-stats">
+                  <span><i /> Scope</span>
+                  <span><i /> Timeline</span>
+                  <span><i /> Budget</span>
+                </div>
+              </div>
+            </div>
+            <span className="lmb-float-chip">
+              <span className="lmb-chip-check">✓</span>
+              {variant === "calculator" ? "Instant estimate" : "15 useful prompts"}
+            </span>
+          </div>
         </div>
       </div>
     </section>

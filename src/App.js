@@ -81,11 +81,29 @@ import { HelmetProvider } from "react-helmet-async";
 const activeMerges = redirects.merges.filter((m) => m.enabled);
 const mergedPaths = new Set(activeMerges.map((m) => m.from));
 
+const BORDERLESS_SERVICE_PATHS = new Set([
+	"/custom-software-development-services",
+	"/dotnet-upgrade-services",
+	"/dotnet-maintenance-support-services",
+	"/web-application-development-services",
+	"/website-development-services",
+	"/mobile-app-development",
+	"/api-development-services",
+	"/fbr-digital-invoicing-integration",
+	"/software-house-in-gujrat",
+]);
+
 /* Inline quote form above the footer on every page except the excluded ones. */
 function SiteQuoteForm() {
 	const { pathname } = useLocation();
 	if (QUOTE_FORM_EXCLUDED.includes(pathname) || mergedPaths.has(pathname)) return null;
-	return <QuoteForm key={pathname} service={serviceForPath(pathname)} />;
+	return (
+		<QuoteForm
+			key={pathname}
+			service={serviceForPath(pathname)}
+			borderless={BORDERLESS_SERVICE_PATHS.has(pathname)}
+		/>
+	);
 }
 
 function App() {

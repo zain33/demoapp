@@ -21,7 +21,9 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { useInView } from "react-intersection-observer";
+import { motion, useReducedMotion } from "framer-motion";
 import "./ApiDevelopmentServices.css";
+import "../styles/CoreServicePageBorders.css";
 import "animate.css";
 import TestimonialSection from "../components/TestimonialSection";
 import RelatedSolutions from "../components/RelatedSolutions";
@@ -218,6 +220,7 @@ const FAQItem = ({ faq, index }) => {
    MAIN PAGE
 ═══════════════════════════════════════════════════════════ */
 const ApiDevelopmentServices = () => {
+  const reduceMotion = useReducedMotion();
   const { ref: aboutRef, inView: aboutInView } = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -500,7 +503,12 @@ const ApiDevelopmentServices = () => {
                   desc: "CRM, ERP, payment gateways, logistics & more",
                 },
               ].map((c) => (
-                <div key={c.label} className="api-hero__card">
+                <motion.div
+                  key={c.label}
+                  className="api-hero__card"
+                  whileHover={reduceMotion ? undefined : { y: -5 }}
+                  transition={{ duration: 0.2, ease: "easeOut" }}
+                >
                   <span className="api-hero__card-icon" aria-hidden="true">
                     <i
                       className={`bi ${c.icon} api-hero__card-icon`}
@@ -511,7 +519,7 @@ const ApiDevelopmentServices = () => {
                     <strong>{c.label}</strong>
                     <p>{c.desc}</p>
                   </div>
-                </div>
+                </motion.div>
               ))}
             </aside>
           </div>

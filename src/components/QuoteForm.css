@@ -2,145 +2,220 @@
    blog posts and /contact. Prefixed qs- so it never collides with page CSS. */
 
 .qs-quote {
+  --qs-navy: #0f2d5e;
+  --qs-navy-light: #16407f;
+  --qs-gold: #e9bf37;
+  --qs-gold-light: #f8d701;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   scroll-margin-top: 110px;
-  background: linear-gradient(160deg, #0f2744 0%, #0d3a6e 60%, #1e5aa8 100%);
+  padding: clamp(64px, 8vw, 104px) 24px;
+  background:
+    radial-gradient(ellipse at 75% 15%, rgba(233, 191, 55, 0.19), transparent 30%),
+    radial-gradient(ellipse at 8% 95%, rgba(27, 86, 119, 0.46), transparent 38%),
+    linear-gradient(132deg, #0f2d5e 0%, #0a2048 58%, #081a3a 100%);
   color: #fff;
-  padding: 72px 20px;
+}
+
+.qs-quote::before,
+.qs-quote::after {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.qs-quote::before {
+  top: -350px;
+  right: -120px;
+  width: 760px;
+  height: 760px;
+  box-shadow: 0 0 0 42px rgba(255, 255, 255, 0.018), 0 0 0 92px rgba(255, 255, 255, 0.015);
+}
+
+.qs-quote::after {
+  bottom: -450px;
+  left: 18%;
+  width: 650px;
+  height: 650px;
+  border-color: rgba(233, 191, 55, 0.13);
 }
 
 .qs-quote__inner {
-  max-width: 1180px;
-  margin: 0 auto;
+  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  gap: 48px;
+  max-width: 1240px;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(36px, 6vw, 80px);
   align-items: start;
+  margin: 0 auto;
+}
+
+.qs-quote__pitch {
+  padding: 8px 0;
 }
 
 .qs-quote__eyebrow {
-  display: inline-block;
-  margin: 0 0 12px;
-  padding: 4px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 18px;
+  padding: 8px 13px;
+  border: 1px solid rgba(248, 215, 1, 0.24);
   border-radius: 999px;
-  background: rgba(237, 183, 2, 0.16);
-  color: #f6cf4a;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  background: rgba(233, 191, 55, 0.13);
+  color: var(--qs-gold-light);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
+.qs-quote__eyebrow::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--qs-gold-light);
+  box-shadow: 0 0 12px rgba(248, 215, 1, 0.65);
+  content: "";
+}
+
 .qs-quote h2 {
-  margin: 0 0 14px;
+  max-width: 610px;
+  margin: 0 0 18px;
   color: #fff;
-  font-size: clamp(1.7rem, 3vw, 2.3rem);
-  line-height: 1.2;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
 }
 
 .qs-quote__intro {
+  max-width: 610px;
   margin: 0 0 24px;
-  color: rgba(255, 255, 255, 0.86);
+  color: rgba(255, 255, 255, 0.78);
   font-size: 1.05rem;
-  line-height: 1.65;
+  line-height: 1.75;
 }
 
 .qs-quote__trust {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 24px;
+  gap: 9px;
+  margin: 0 0 28px;
   padding: 0;
   list-style: none;
 }
 
 .qs-quote__trust li {
-  padding: 6px 12px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 8px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.82rem;
+  backdrop-filter: blur(12px);
 }
 
 .qs-quote__risks {
   display: grid;
-  gap: 14px;
-  margin: 0 0 22px;
+  gap: 19px;
+  margin: 0 0 24px;
   padding: 0;
   list-style: none;
 }
 
 .qs-quote__risks li {
-  display: grid;
-  gap: 3px;
-  padding-left: 30px;
   position: relative;
-  line-height: 1.5;
+  display: grid;
+  gap: 4px;
+  padding-left: 32px;
+  line-height: 1.55;
 }
 
 .qs-quote__risks li::before {
-  content: "";
   position: absolute;
+  top: 2px;
   left: 0;
-  top: 3px;
-  width: 18px;
-  height: 18px;
+  width: 19px;
+  height: 19px;
   border-radius: 50%;
-  background: #edb702 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f2744' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / 12px no-repeat;
+  background: var(--qs-gold-light) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23022038' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / 12px no-repeat;
+  box-shadow: 0 0 16px rgba(248, 215, 1, 0.22);
+  content: "";
 }
 
 .qs-quote__risks strong {
   color: #fff;
+  font-size: 0.98rem;
 }
 
 .qs-quote__risks span {
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.92rem;
 }
 
 .qs-quote__hours {
   margin: 0;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.61);
+  font-size: 0.84rem;
 }
 
 .qs-quote__magnets {
-  margin: 14px 0 0;
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 0.92rem;
+  margin: 15px 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  line-height: 1.7;
 }
 
 .qs-quote__magnets a {
-  color: #edb702;
+  color: var(--qs-gold-light);
   text-decoration: underline;
+  text-decoration-color: rgba(248, 215, 1, 0.5);
   text-underline-offset: 3px;
 }
 
+.qs-quote__magnets a:hover {
+  color: #fff;
+  text-decoration-color: #fff;
+}
+
 .qs-quote__card {
-  background: #fff;
+  position: relative;
+  padding: clamp(24px, 3.2vw, 38px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.97), rgba(247, 249, 252, 0.92));
+  box-shadow:
+    0 30px 80px rgba(0, 12, 27, 0.32),
+    0 8px 24px rgba(0, 12, 27, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
   color: #2d3748;
-  border-radius: 16px;
-  padding: 30px;
-  box-shadow: 0 24px 60px rgba(4, 16, 34, 0.35);
+  backdrop-filter: blur(22px);
 }
 
 .qs-quote__form {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 18px 20px;
 }
 
 .qs-quote__form label {
   display: grid;
-  gap: 6px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #1a365d;
+  gap: 7px;
+  color: var(--qs-navy);
+  font-size: 0.88rem;
+  font-weight: 700;
 }
 
 .qs-quote__form label span {
+  color: #8a93a3;
   font-weight: 400;
-  color: #718096;
 }
 
 .qs-quote__wide,
@@ -154,26 +229,36 @@
 .qs-quote__form select,
 .qs-quote__form textarea {
   width: 100%;
-  padding: 11px 13px;
-  border: 1px solid #cbd5e0;
-  border-radius: 8px;
-  background: #fff;
-  color: #2d3748;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid #d5dce5;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #24364b;
   font: inherit;
+  font-size: 0.94rem;
   font-weight: 400;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
 }
 
 .qs-quote__form textarea {
+  min-height: 132px;
   resize: vertical;
-  min-height: 110px;
+}
+
+.qs-quote__form input::placeholder,
+.qs-quote__form textarea::placeholder {
+  color: #9aa5b4;
+  opacity: 1;
 }
 
 .qs-quote__form input:focus,
 .qs-quote__form select:focus,
 .qs-quote__form textarea:focus {
   outline: none;
-  border-color: #1e5aa8;
-  box-shadow: 0 0 0 3px rgba(30, 90, 168, 0.18);
+  border-color: var(--qs-gold);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(233, 191, 55, 0.15);
 }
 
 .qs-quote__hp {
@@ -185,37 +270,55 @@
 }
 
 .qs-quote__submit {
+  min-height: 56px;
   padding: 14px 20px;
-  border: 0;
-  border-radius: 10px;
-  background: #edb702;
-  color: #0f2744;
+  border: 1px solid rgba(255, 225, 106, 0.72);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffe779 0%, #edb702 52%, #e9bf37 100%);
+  box-shadow: 0 10px 24px rgba(233, 191, 55, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.62);
+  color: var(--qs-navy);
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 800;
   cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: box-shadow 180ms ease, transform 180ms ease;
 }
 
 .qs-quote__submit:hover:not(:disabled) {
-  background: #f6cf4a;
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(233, 191, 55, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.68);
+}
+
+.qs-quote__submit:focus-visible,
+.qs-quote__wa:focus-visible,
+.qs-quote__note a:focus-visible,
+.qs-quote__error a:focus-visible {
+  outline: 3px solid var(--qs-gold);
+  outline-offset: 3px;
 }
 
 .qs-quote__submit:disabled {
-  opacity: 0.7;
+  opacity: 0.72;
   cursor: wait;
 }
 
 .qs-quote__note,
 .qs-quote__error {
   margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  color: #4a5568;
+  color: #68778a;
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+.qs-quote__note a,
+.qs-quote__error a {
+  color: var(--qs-navy-light);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .qs-quote__error {
-  color: #c53030;
+  color: #b42318;
 }
 
 .qs-quote__done {
@@ -226,35 +329,94 @@
 
 .qs-quote__done p {
   margin: 0;
+  color: var(--qs-navy);
 }
 
 .qs-quote__wa {
   justify-self: start;
   padding: 12px 20px;
-  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
   background: #25d366;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.2);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
 }
 
+.qs-quote__wa:hover {
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.qs-quote--borderless,
+.qs-quote--borderless *,
+.qs-quote--borderless *::before,
+.qs-quote--borderless *::after {
+  border: 0 !important;
+}
+
+.qs-quote--borderless .qs-quote__form input,
+.qs-quote--borderless .qs-quote__form select,
+.qs-quote--borderless .qs-quote__form textarea {
+  background: #f0f3f8;
+}
+
+.qs-quote--borderless .qs-quote__form input:focus,
+.qs-quote--borderless .qs-quote__form select:focus,
+.qs-quote--borderless .qs-quote__form textarea:focus {
+  background: #fff;
+}
+
 @media (max-width: 900px) {
   .qs-quote {
-    padding: 56px 16px;
+    padding: 64px 20px;
   }
 
   .qs-quote__inner {
+    max-width: 720px;
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 34px;
+  }
+
+  .qs-quote__pitch {
+    max-width: 680px;
   }
 }
 
 @media (max-width: 520px) {
+  .qs-quote {
+    padding: 48px 16px;
+  }
+
+  .qs-quote__inner {
+    gap: 26px;
+  }
+
   .qs-quote__card {
-    padding: 22px 18px;
+    padding: 23px 18px;
+    border-radius: 20px;
   }
 
   .qs-quote__form {
     grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .qs-quote__form label,
+  .qs-quote__submit,
+  .qs-quote__note,
+  .qs-quote__error {
+    grid-column: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qs-quote__form input,
+  .qs-quote__form select,
+  .qs-quote__form textarea,
+  .qs-quote__submit,
+  .qs-quote__wa {
+    transition: none;
   }
 }

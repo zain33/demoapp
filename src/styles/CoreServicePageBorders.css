@@ -1,0 +1,55 @@
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+),
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+) *,
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+) *::before,
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+) *::after,
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+)::before,
+#main-content:is(
+  .wds-page,
+  .csd-page,
+  .api-page,
+  .mob-page,
+  .ip-page,
+  .gp-page--core-service
+)::after {
+  border: 0 !important;
+}
+
+.gp-page--core-service .gp-hero::before,
+.gp-page--core-service .gp-hero::after {
+  display: none;
+}
