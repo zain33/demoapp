@@ -14,6 +14,8 @@ const FOOTER_SERVICE_PATHS = new Set([
   "/dotnet-maintenance-support-services",
   "/fbr-digital-invoicing-integration",
   "/software-house-in-gujrat",
+  "/whatsapp-marketing-services-pakistan",
+  "/real-estate-lead-generation-pakistan",
 ]);
 
 /**

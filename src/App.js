@@ -91,6 +91,8 @@ const BORDERLESS_SERVICE_PATHS = new Set([
 	"/api-development-services",
 	"/fbr-digital-invoicing-integration",
 	"/software-house-in-gujrat",
+	"/whatsapp-marketing-services-pakistan",
+	"/real-estate-lead-generation-pakistan",
 ]);
 
 /* Inline quote form above the footer on every page except the excluded ones. */

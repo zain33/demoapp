@@ -103,6 +103,8 @@ const SERVICE_LABELS = {
   "/dotnet-maintenance-support-services": ".NET maintenance and support",
   "/software-house-in-gujrat": "Local project (Gujrat / Lalamusa)",
   "/fbr-digital-invoicing-integration": "FBR digital invoicing integration",
+  "/whatsapp-marketing-services-pakistan": "WhatsApp marketing",
+  "/real-estate-lead-generation-pakistan": "Real estate lead generation",
   "/pricing": "Pricing page",
   "/is-it-safe-to-outsource-software-development-to-pakistan": "Outsourcing safety guide",
   "/pakistan-software-team-for-european-companies": "Europe engagement",

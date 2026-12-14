@@ -538,6 +538,9 @@ const RealEstateSoftware = () => {
                 The real estate industry is one of the world's largest asset classes — yet many agencies
                 still rely on spreadsheets, WhatsApp groups, and disconnected tools that lose leads,
                 miss renewals, and obscure portfolio performance. QllmSoft exists to change that.
+                Need the buyers as well as the system? Our{' '}
+                <Link to="/real-estate-lead-generation-pakistan">real estate lead generation</Link>{' '}
+                service runs the ads and the WhatsApp follow-up that feed this CRM.
               </p>
               <p>
                 Since 2015, our engineers have built{' '}

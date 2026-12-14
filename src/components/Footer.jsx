@@ -107,6 +107,8 @@ const services = [
   ['/api-development-services', 'API Development'],
   ['/fbr-digital-invoicing-integration', 'FBR Digital Invoicing'],
   ['/software-house-in-gujrat', 'Software House in Gujrat'],
+  ['/whatsapp-marketing-services-pakistan', 'WhatsApp Marketing'],
+  ['/real-estate-lead-generation-pakistan', 'Real Estate Lead Generation'],
 ];
 
 /* Lead magnets and buyer guides (SEO plan P3: promote the calculator and

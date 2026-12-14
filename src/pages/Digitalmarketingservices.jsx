@@ -68,8 +68,8 @@ const PROCESS = [
 const AUDIENCE = [
   { icon: "layers", title: "SaaS & Tech Companies", desc: "Demo requests, trials and content that explains complex products." },
   { icon: "shield", title: "Healthcare & Insurance", desc: "Trust-led, compliant marketing for regulated services." },
-  { icon: "chart", title: "Finance & Real Estate", desc: "Lead generation for high-value enquiries and local markets." },
-  { icon: "globe", title: "E-commerce & Local Business", desc: "Product visibility, store traffic and repeat customers." },
+  { icon: "chart", title: "Finance & Real Estate", desc: "Lead generation for high-value enquiries and local markets.", link: { to: "/real-estate-lead-generation-pakistan", label: "Real estate lead generation" } },
+  { icon: "globe", title: "E-commerce & Local Business", desc: "Product visibility, store traffic and repeat customers.", link: { to: "/whatsapp-marketing-services-pakistan", label: "WhatsApp marketing" } },
 ];
 
 const WHY = [
@@ -351,6 +351,7 @@ const DigitalMarketingServices = () => {
                 <article key={a.title} className={`dm-card ${aIn ? "dm-reveal" : ""}`} style={{ animationDelay: `${i * 0.06}s` }}>
                   <span className="dm-icon-well"><I n={a.icon} /></span>
                   <h3>{a.title}</h3><p>{a.desc}</p>
+                  {a.link && <Link to={a.link.to} className="dm-card__link">{a.link.label} &rarr;</Link>}
                 </article>
               ))}
             </div>

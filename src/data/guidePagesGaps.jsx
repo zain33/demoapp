@@ -8,6 +8,11 @@
  * dedicated developer rate and the .NET upgrade starting price). Regulatory
  * facts on the FBR page come from FBR's own FAQ and legal pages; anything
  * taken from a secondary source says so in the text.
+ *
+ * The two marketing pages (WhatsApp marketing, real estate lead generation)
+ * quote third-party costs only (Meta, ProPakistani, published API provider
+ * plans, December 2026). QllmSoft's marketing fees are not published, so the
+ * pages say they are fixed in writing after a free audit.
  */
 import React from "react";
 import { Link } from "react-router-dom";
@@ -752,4 +757,518 @@ const fbrInvoicing = {
   ],
 };
 
-export const gapPages = [accessMigration, vb6Migration, desktopToWeb, excelToWeb, dotnetSupport, gujratLocal, fbrInvoicing];
+/* ───────────────────────────────────────────────────────────── */
+/* Marketing pages that bring WhatsApp enquiries (December 2026)  */
+const MARKETING_REVIEWED = { updated: "2026-12-14", updatedLabel: "December 14, 2026", published: "2026-12-14" };
+
+const whatsappMarketing = {
+  ...MARKETING_REVIEWED,
+  path: "/whatsapp-marketing-services-pakistan",
+  kind: "service",
+  service: "WhatsApp Marketing Services",
+  breadcrumb: "WhatsApp marketing",
+  parent: { name: "Digital marketing", path: "/digital-marketing-services" },
+  title: "WhatsApp Marketing Services in Pakistan | QllmSoft",
+  description:
+    "Click-to-WhatsApp ads, WhatsApp Business API set-up, Urdu chatbots and CRM follow-up for Pakistani businesses, so every chat is answered and tracked.",
+  eyebrow: "WhatsApp marketing",
+  h1: "WhatsApp marketing services in Pakistan that turn chats into sales",
+  lede:
+    "Picture a furniture showroom in Lahore running Facebook ads with a \"Send message\" button. By Friday night a few hundred chats have landed on one phone. The salesman answers the first fifty, the rest wait until Monday, and by then most of those buyers have ordered from the shop that replied first. The owner decides the ads do not work. The ads worked. Everything after the click did not: no instant reply, no record of who asked what, no follow-up, and no way to tell which ad produced which sale.",
+  summary:
+    "WhatsApp marketing works best as one system with three parts. Click-to-WhatsApp ads on Facebook and Instagram start conversations with buyers. The WhatsApp Business app or API answers them fast, with quick replies, a catalogue and a chatbot for common questions in Urdu and English. A CRM records every lead, reminds your team to follow up and shows which ad produced each sale. QllmSoft sets up and runs all three, using only Meta's official tools, never bulk-message software that gets numbers banned.",
+  heroPoints: ["Click-to-WhatsApp ads", "WhatsApp Business API set-up", "Chatbots in Urdu and English", "Every chat tracked to a sale"],
+  cta: "Chat with us on WhatsApp",
+  ctaHref: whatsappLink("Hi QllmSoft, I want more customers through WhatsApp. My business: "),
+  secondaryCta: { to: "/contact", label: "Request a free WhatsApp audit" },
+  sections: [
+    {
+      id: "what-it-includes",
+      short: "What it includes",
+      heading: "What WhatsApp marketing includes",
+      body: [
+        "Most businesses in Pakistan already sell on WhatsApp. The difference between a busy number and a profitable one is how the chats arrive, how fast they are answered and whether anyone follows up. These are the five parts we set up and run.",
+      ],
+      cards: [
+        {
+          tag: "Start chats",
+          title: "Click-to-WhatsApp ads",
+          body: "Facebook and Instagram ads whose button opens a WhatsApp chat with your business, with the first message already typed for the buyer.",
+          points: ["Targeting by city, area and interest", "Ad copy in Urdu, Roman Urdu or English", "Budgets you set and can pause any day"],
+        },
+        {
+          tag: "Answer fast",
+          title: "WhatsApp Business set-up",
+          body: "A complete business profile, catalogue, quick replies and labels on the free app, or the WhatsApp Business API when several people need to answer one number.",
+          points: ["Business details buyers trust", "Product catalogue and price lists", "Shared inbox for your team (API)"],
+        },
+        {
+          tag: "Never miss one",
+          title: "Chatbots and automation",
+          body: "A chatbot answers what buyers ask most, such as price, location, timings and delivery, collects their details, then hands the chat to a person.",
+          points: ["Replies at night and on holidays", "Urdu, Roman Urdu and English", "Hand-over to a salesperson"],
+        },
+        {
+          tag: "Follow up",
+          title: "CRM and lead tracking",
+          body: "Every chat becomes a lead with its source ad, stage and owner, so nobody is forgotten and you can see which ads produce sales.",
+          points: ["Follow-up reminders", "Cost per lead and per sale", "Connects to your existing software"],
+        },
+        {
+          tag: "Bring them back",
+          title: "Broadcasts to opted-in customers",
+          body: "Approved message templates for offers, new stock, appointment reminders and order updates, sent only to customers who agreed to hear from you.",
+          points: ["Segments, not everyone at once", "Opt-outs handled automatically", "Quality rating checked weekly"],
+        },
+      ],
+    },
+    {
+      id: "app-or-api",
+      short: "App or API",
+      heading: "WhatsApp Business app or API: which one you need",
+      table: {
+        headers: ["", "WhatsApp Business app", "WhatsApp Business API"],
+        rows: [
+          ["Cost", "Free", "A provider's monthly fee plus Meta's charge per message"],
+          ["Who answers", "One phone, plus a few linked devices", "Many agents in a shared inbox, each with assigned chats"],
+          ["Automation", "Greeting, away message and quick replies", "Full chatbot, routing and follow-up sequences"],
+          ["Broadcasts", "Reach only contacts who have saved your number", "Approved templates to opted-in customers; sending limits rise as your number keeps a good record"],
+          ["Connects to your software", "No", "Yes: CRM, online store, POS, clinic or school system"],
+          ["Best for", "One or two people handling a few dozen chats a day", "Teams, ad campaigns and anything that should run automatically"],
+        ],
+        caption:
+          "Start with the free app if it covers you. Move to the API when chats are being missed, more than two people answer, or you want a chatbot and CRM.",
+      },
+    },
+    {
+      id: "costs",
+      short: "Costs in 2026",
+      heading: "What WhatsApp marketing costs in Pakistan in 2026",
+      body: ["There are up to five separate costs, and it helps to know who you pay for each. Only the last two are ours."],
+      table: {
+        headers: ["Cost", "What to expect", "Paid to"],
+        rows: [
+          ["Ad budget for Click-to-WhatsApp ads", "You set the daily budget and can start small while testing.", "Meta"],
+          [
+            "WhatsApp message charges (API only)",
+            "Charged per delivered message since July 2025. ProPakistani reported about $0.047 per marketing message to Pakistani numbers, and $0.015 per utility or service message from October 2026. Replies to customers who message you first are free for the first 1,000 a month on each number. Chats that start from a Click-to-WhatsApp ad are free for up to 7 days if you reply within 24 hours.",
+            "Meta, through your provider",
+          ],
+          ["WhatsApp API platform", "Published plans from Pakistani and international providers run from about PKR 5,500 to 25,000, or $19 to $99, a month.", "API provider"],
+          ["Set-up and integration", "Business profile, API connection, chatbot and CRM. One fixed quote after the audit.", "QllmSoft"],
+          ["Monthly management", "Ads, chatbot updates, broadcasts and the monthly report, for a fixed monthly fee agreed in writing.", "QllmSoft"],
+        ],
+        caption:
+          "Meta and provider prices are third-party figures published in 2026 and change often; check Meta's current rate card before budgeting.",
+      },
+      note: "A worked example: 2,000 marketing messages a month to Pakistani numbers at about $0.047 each comes to roughly $95 in Meta charges, before the provider's fee. If the same 2,000 people start chatting from a Click-to-WhatsApp ad and you reply in time, you pay for the ads but not for the messages inside the free window.",
+    },
+    {
+      id: "first-month",
+      short: "The first month",
+      heading: "How a typical first month runs",
+      steps: [
+        {
+          title: "Audit and tracking (week 1)",
+          body: "We look at your WhatsApp number, ads, reply times and what happens to a lead after the first message, then set up the CRM so every new chat is recorded with its source.",
+        },
+        {
+          title: "WhatsApp set-up (weeks 1 and 2)",
+          body: "Business profile, catalogue, quick replies and labels, or the API with a shared inbox. We write the chatbot's questions and answers with your sales team, in the words your customers use.",
+        },
+        {
+          title: "Launch the ads (week 2)",
+          body: "Three to five ads with different offers and creative, aimed at the cities and audiences that buy from you, and scheduled around the hours your team can answer.",
+        },
+        {
+          title: "Review and adjust (week 4)",
+          body: "We compare cost per chat, cost per qualified lead and sales by ad, stop what is not working and move the budget to what is. The same review then happens every month.",
+        },
+      ],
+    },
+    {
+      id: "report",
+      short: "What we report",
+      heading: "The numbers we report every month",
+      table: {
+        headers: ["Measure", "What it tells you"],
+        rows: [
+          ["Cost per chat started", "Whether the ads attract people at a sensible price"],
+          ["Median first-reply time", "How long buyers wait; slow replies lose sales to faster competitors"],
+          ["Qualified lead rate", "How many chats are real buyers, using the questions you agree with us"],
+          ["Cost per qualified lead and per sale", "What a customer really costs, ad by ad"],
+          ["Sales and revenue by ad", "Which ads to scale and which to stop"],
+          ["Blocks, opt-outs and quality rating", "Whether your messages are welcome, before Meta limits the number"],
+        ],
+      },
+    },
+    {
+      id: "mistakes",
+      short: "Mistakes to avoid",
+      heading: "Five mistakes that waste WhatsApp budgets",
+      list: [
+        <>
+          <strong>Bulk-message software and bought number lists.</strong> Unofficial tools break WhatsApp's terms and get numbers
+          restricted or banned, and people on bought lists never asked to hear from you. Marketing messages through the official API
+          need the customer's opt-in.
+        </>,
+        <>
+          <strong>Ads running when nobody answers.</strong> An ad that opens a chat at 11 PM needs a chatbot, or at least an away
+          message that says when you will reply, or the click is wasted.
+        </>,
+        <>
+          <strong>Making buyers ask for the price twice.</strong> The first message is usually "price?". Answer it in the first reply,
+          with the catalogue or a price range, then ask what they need.
+        </>,
+        <>
+          <strong>No record of which ad brought which sale.</strong> Without lead sources in a CRM, or at least labels, budgets get
+          cut from the ads that are actually selling.
+        </>,
+        <>
+          <strong>Sending the same offer to everyone, every day.</strong> Blocks rise, the number's quality rating falls and sending
+          limits shrink. Send fewer, more relevant messages to the right group.
+        </>,
+      ],
+    },
+    {
+      id: "evidence",
+      short: "Does it work here?",
+      heading: "Does WhatsApp marketing work for Pakistani brands?",
+      body: [
+        "Meta has published a case study on Alkaram Studio, the Pakistani fashion brand. In an A/B test run in Ads Manager in November 2025, adding WhatsApp marketing messages to its usual campaign, sent to opted-in customers who had interacted with the brand before, improved its cost per link click by 6%.",
+        "It is one brand and one test, but the logic holds for most businesses: a WhatsApp message is read by people who already know you, so bringing them back costs less than finding someone new.",
+      ],
+    },
+    {
+      id: "who-it-suits",
+      short: "Who it suits",
+      heading: "Businesses where WhatsApp marketing pays off fastest",
+      cards: [
+        {
+          title: "Online stores and retailers",
+          body: "Confirm cash-on-delivery orders on WhatsApp before dispatch, send order updates and bring customers back with new-stock alerts.",
+          points: ["COD confirmation before dispatch", "Order and delivery updates", "Catalogue inside the chat"],
+        },
+        {
+          title: "Clinics, labs and salons",
+          body: "Bookings, reminders and reports on WhatsApp, with a chatbot answering timings and fees.",
+          points: ["Booking and reminders", "Timings and fees answered at any hour", "Reports on request"],
+        },
+        {
+          title: "Schools, academies and colleges",
+          body: "Admission enquiries during intake season, fee reminders and parent updates, from one number the whole office can use.",
+          points: ["Admission season campaigns", "Fee reminders", "Shared inbox for the office"],
+        },
+        {
+          title: "Real estate",
+          body: (
+            <>
+              Property buyers start on WhatsApp and decide over weeks. Our{" "}
+              <Link to="/real-estate-lead-generation-pakistan">real estate lead generation</Link> service covers the full pipeline.
+            </>
+          ),
+          points: ["Qualifying questions in the chat", "Agent assignment", "Overseas buyer follow-up"],
+        },
+        {
+          title: "Exporters and B2B suppliers",
+          body: "Buyers in the Gulf, the UK and Europe use WhatsApp for quick quotes and samples. A proper business profile and catalogue earn their trust.",
+          points: ["Catalogue for overseas buyers", "Quotes in the chat", "Follow-up across time zones"],
+        },
+        {
+          title: "Restaurants and home businesses",
+          body: "Menus in the chat, order taking and delivery updates, without a commission on every order.",
+          points: ["Menu and order taking", "Delivery updates", "Repeat-order offers"],
+        },
+      ],
+    },
+    {
+      id: "why-us",
+      short: "Why QllmSoft",
+      heading: "Why a software house should run your WhatsApp marketing",
+      body: [
+        "Most marketing agencies stop at the ad. The expensive problems start after the click: chats arriving on one phone, no shared inbox, no CRM and no link to the system where you record sales. We are a software company, so we build that part as well.",
+        <>
+          Our developers connect the WhatsApp Business API to your online store, POS, clinic or school system through our{" "}
+          <Link to="/api-development-services">API development</Link> team, build the follow-up logic with our{" "}
+          <Link to="/custom-business-automation-solutions">business automation</Link> service, and fix the pages your ads send
+          people to. You keep ownership of the ad account, the WhatsApp number and the customer data.
+        </>,
+      ],
+      callout: (
+        <>
+          Send us your Facebook page or WhatsApp business number{" "}
+          <a
+            href={whatsappLink("Hi QllmSoft, please review my WhatsApp marketing. My page or number: ")}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta-location="guide_callout"
+          >
+            on WhatsApp
+          </a>
+          . Within one business day we will reply with the three changes we would make first, free.
+        </>
+      ),
+    },
+  ],
+  faqs: [
+    {
+      q: "What is WhatsApp marketing?",
+      a: "WhatsApp marketing means using WhatsApp to win and keep customers: ads that open a chat with your business, fast replies and a chatbot for common questions, follow-up of every lead, and messages to customers who have agreed to receive them.",
+    },
+    {
+      q: "Is sending bulk WhatsApp messages allowed in Pakistan?",
+      a: "Bulk-message software and bought number lists break WhatsApp's terms and get numbers restricted or banned. The safe route is the official WhatsApp Business API, which only allows marketing messages to people who have opted in.",
+    },
+    {
+      q: "How much does the WhatsApp Business API cost in Pakistan?",
+      a: "You pay a provider's platform fee, typically about PKR 5,500 to 25,000 a month, plus Meta's charge per delivered message. ProPakistani reported marketing messages to Pakistani numbers at about $0.047 each in 2026. Chats that start from a Click-to-WhatsApp ad are free for up to 7 days if you reply within 24 hours.",
+    },
+    {
+      q: "What are Click-to-WhatsApp ads?",
+      a: "They are Facebook and Instagram ads whose button opens a WhatsApp chat with your business instead of a website or a form. Buyers can ask questions straight away, and your team or chatbot answers in the same chat.",
+    },
+    {
+      q: "Do I need the WhatsApp Business API, or is the free app enough?",
+      a: "The free app is enough for one or two people handling a few dozen chats a day. Move to the API when chats are being missed, several people need to answer one number, or you want a chatbot and CRM.",
+    },
+    {
+      q: "Can the chatbot reply in Urdu?",
+      a: "Yes. We write chatbot replies in Urdu, Roman Urdu and English, based on how your customers actually write, and the chatbot hands the chat to a person for anything it cannot answer.",
+    },
+    {
+      q: "How quickly will we get leads?",
+      a: "Click-to-WhatsApp ads usually start bringing chats within days of launch. Treat the first month as a test, then judge on cost per qualified lead and sales, not on the number of chats.",
+    },
+  ],
+  related: [
+    ["/digital-marketing-services", "Digital marketing services"],
+    ["/real-estate-lead-generation-pakistan", "Real estate lead generation in Pakistan"],
+    ["/api-development-services", "API development and integration"],
+    ["/custom-business-automation-solutions", "Business automation"],
+    ["/ecommerce-development-services", "Ecommerce development"],
+  ],
+  sources: [
+    ["https://developers.facebook.com/docs/whatsapp/pricing", "Meta: Pricing on the WhatsApp Business Platform"],
+    [
+      "https://propakistani.pk/2026/09/15/meta-charges-pakistan-11x-more-than-india-for-whatsapp-business-messages/",
+      "ProPakistani: WhatsApp business message rates for Pakistan (September 2026)",
+    ],
+    ["https://whatsappbusiness.com/resources/success-stories/alkaram-studio/", "WhatsApp Business: Alkaram Studio case study"],
+  ],
+};
+
+/* ───────────────────────────────────────────────────────────── */
+const realEstateLeads = {
+  ...MARKETING_REVIEWED,
+  path: "/real-estate-lead-generation-pakistan",
+  kind: "service",
+  service: "Real Estate Lead Generation",
+  breadcrumb: "Real estate lead generation",
+  parent: { name: "Digital marketing", path: "/digital-marketing-services" },
+  title: "Real Estate Lead Generation in Pakistan | QllmSoft",
+  description:
+    "Property leads for Pakistani developers and agencies: Meta and Google ads, WhatsApp qualification and a lead CRM, reported as cost per site visit and booking.",
+  eyebrow: "Real estate marketing",
+  h1: "Real estate lead generation in Pakistan, measured in site visits and bookings",
+  lede:
+    "Ask a property dealer in Lahore or Islamabad about Facebook leads and you will hear the same story: hundreds of form leads, a handful of answered calls, and very few people who knew what they wanted. Lead forms are cheap because they take one tap. The phone number fills itself in, many people were only curious about a plot picture, and by the time an agent calls the next morning the buyer has spoken to three other agencies. More leads will not fix that. Better ones, answered in minutes, will.",
+  summary:
+    "Real estate lead generation in Pakistan works when ads, conversations and follow-up form one pipeline. Click-to-WhatsApp and Google Search ads bring buyers who start a conversation instead of tapping a form. A few qualifying questions on WhatsApp sort them by budget, size, location and timeline. A CRM assigns each lead to an agent, reminds them to follow up and reports cost per site visit and per booking, not just per lead. QllmSoft runs the ads, builds the pipeline and promotes only projects that can show their approvals.",
+  heroPoints: ["Leads that start on WhatsApp", "Qualified by budget and timeline", "Campaigns for overseas Pakistanis", "Reported per site visit and booking"],
+  cta: "Discuss your project on WhatsApp",
+  ctaHref: whatsappLink("Hi QllmSoft, I need real estate leads. Project or agency, and city: "),
+  secondaryCta: { to: "/real-estate-software-development", label: "See our real estate CRM work" },
+  sections: [
+    {
+      id: "lead-sources",
+      short: "Lead sources compared",
+      heading: "Not all property leads are equal",
+      body: ["Where a lead comes from largely decides how likely it is to buy. Before spending on ads, it helps to see what each source asks of the buyer."],
+      table: {
+        headers: ["Lead source", "What the buyer did", "Usual intent", "Works best for"],
+        rows: [
+          ["Facebook or Instagram lead form", "Tapped submit on a pre-filled form", "Low to mixed", "Large launches with a call team that rings within minutes"],
+          ["Click-to-WhatsApp ad", "Started a chat and asked a question", "Medium to high", "Most projects and agencies"],
+          ["Google Search ad", "Searched for a society, area or plot size", "High", "Known societies and ready properties"],
+          ["Property portals such as Zameen and Graana", "Enquired about a specific listing", "High, but shared with other agencies", "Resale, rentals and listed inventory"],
+          ["Your website and Google Business Profile", "Found you while searching", "High", "The long term; lowest cost per lead over time"],
+        ],
+        caption: "Intent levels are general patterns, not guarantees. We test the sources that fit your project and keep the ones that produce site visits.",
+      },
+    },
+    {
+      id: "pipeline",
+      short: "How it works",
+      heading: "How the lead pipeline works",
+      steps: [
+        {
+          title: "One project, one clear offer",
+          body: "Each campaign sells one thing clearly: the location, plot or unit sizes, payment plan and possession date. Vague \"invest now\" ads attract vague buyers.",
+        },
+        {
+          title: "Ads that start conversations",
+          body: "Click-to-WhatsApp ads on Facebook and Instagram, and Google Search ads on project, society and area searches. We use real site photos and video alongside renders, because buyers want to see the ground as it is today.",
+        },
+        {
+          title: "Qualify in the first reply",
+          body: "A short set of questions on WhatsApp: budget, size, cash or instalments, when they plan to buy, and whether they live in Pakistan or abroad. The chatbot asks; an agent takes over.",
+        },
+        {
+          title: "Route and follow up",
+          body: "The CRM assigns each lead to an agent by area or language, schedules reminders and keeps the brochure, payment plan and location pin one tap away. Overseas buyers get a video walk-through instead of a site visit.",
+        },
+        {
+          title: "Measure to the booking",
+          body: "We report cost per qualified lead, per site visit and per booking, ad by ad, and move the budget to the ads that produce visits, not just leads.",
+        },
+      ],
+    },
+    {
+      id: "overseas",
+      short: "Overseas buyers",
+      heading: "Reaching overseas Pakistanis",
+      body: [
+        "Overseas Pakistanis in the Gulf, the UK, Europe and North America buy property at home for family, retirement and investment. They buy from a distance, so trust and timing matter more than with local buyers.",
+        "Paying from abroad is easier than many assume: the State Bank of Pakistan's Roshan Apna Ghar scheme lets them buy property from a Roshan Digital Account with their own funds or with bank financing. Ads and replies that explain how to pay remove one of the biggest doubts.",
+      ],
+      list: [
+        "Answer in their hours: the UAE is one hour behind Pakistan, Saudi Arabia two, and the UK five in winter and four in summer.",
+        "Send video walk-throughs, location pins and documents on WhatsApp in place of a site visit.",
+        "Ads aimed at the UK, Europe, Canada or the US must be declared to Meta as housing ads, which removes targeting by age, gender and postcode, so the creative and language have to find the buyer.",
+        "Show approval details and the developer's track record up front; overseas buyers ask for them first.",
+      ],
+    },
+    {
+      id: "approvals",
+      short: "Approved projects only",
+      heading: "We only promote projects that can show their approvals",
+      body: [
+        "Pakistani buyers have lost money to housing schemes that were never approved, and development authorities act on it: the Lahore Development Authority, for example, lists illegal schemes on its website and takes action against them.",
+        "Before a campaign starts, we ask for the approval or NOC from the relevant development authority and the payment plan buyers will sign. We put the approval reference in the ads and on the landing page, because informed buyers ask fewer anxious questions and are more likely to book.",
+      ],
+      note: "If a project cannot show its approval, we do not run ads for it. That protects buyers, and it protects the name of everyone involved in the sale.",
+    },
+    {
+      id: "costs",
+      short: "Costs",
+      heading: "What property lead generation costs",
+      body: [
+        <>
+          For WhatsApp charges in detail, see{" "}
+          <Link to="/whatsapp-marketing-services-pakistan">what WhatsApp marketing costs in Pakistan</Link>.
+        </>,
+      ],
+      table: {
+        headers: ["Cost", "What to expect", "Paid to"],
+        rows: [
+          ["Ad budget", "Set by you. New launches and overseas campaigns need more than an agency testing one area.", "Meta and Google"],
+          ["Landing page or project page", "Only if you do not already have a fast, mobile-friendly page. Our websites start from $500.", "QllmSoft"],
+          ["WhatsApp API and CRM", "A provider's monthly fee plus Meta's message charges. Use your existing CRM, or we build one.", "API provider and QllmSoft"],
+          ["Campaign management", "Ads, chatbot, CRM set-up and the monthly report, for a fixed monthly fee agreed in writing after a free audit.", "QllmSoft"],
+        ],
+        caption: "We report cost per site visit and per booking, because cost per lead hides the difference between a curious tap and a buyer.",
+      },
+    },
+    {
+      id: "who-it-suits",
+      short: "Who it suits",
+      heading: "Who we run lead generation for",
+      cards: [
+        {
+          title: "Developers and housing societies",
+          body: "Launch and phase campaigns for local and overseas buyers, with bookings and token payments traced back to the ad.",
+          points: ["Pre-launch registrations", "Overseas campaigns", "Booking-level reporting"],
+        },
+        {
+          title: "Estate agencies",
+          body: "Steady buyer and seller leads for the areas you cover, alongside your portal listings, with every lead assigned to an agent.",
+          points: ["Area-focused campaigns", "Agent assignment", "Follow-up reminders"],
+        },
+        {
+          title: "Builders and apartment projects",
+          body: "Apartment, commercial and mixed-use projects sold on payment plans, where buyers compare carefully over weeks.",
+          points: ["Payment plan offers", "Video walk-throughs", "Longer follow-up sequences"],
+        },
+      ],
+    },
+    {
+      id: "why-us",
+      short: "Why QllmSoft",
+      heading: "Marketing and software from one team",
+      body: [
+        <>
+          We build real estate software as well as running ads, so the pipeline does not stop at the lead. Our{" "}
+          <Link to="/real-estate-software-development">real estate software</Link> work covers listings, CRM and payment tracking,
+          and our <Link to="/whatsapp-marketing-services-pakistan">WhatsApp marketing</Link> service sets up the chatbot and shared
+          inbox your agents work from.
+        </>,
+        "You keep ownership of the ad accounts, the WhatsApp number and the lead data. If you ever move to another agency, everything stays with you.",
+      ],
+      callout: (
+        <>
+          Send us the project name and city{" "}
+          <a
+            href={whatsappLink("Hi QllmSoft, I need real estate leads for this project and city: ")}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta-location="guide_callout"
+          >
+            on WhatsApp
+          </a>
+          . Within one business day we will reply with how we would launch it and what the first month's ad budget should be.
+        </>
+      ),
+    },
+  ],
+  faqs: [
+    {
+      q: "How much does real estate lead generation cost in Pakistan?",
+      a: "It depends mostly on your ad budget, the city and whether you target overseas buyers. QllmSoft charges a fixed monthly management fee agreed after a free audit, and reports cost per site visit and per booking so you can judge the return.",
+    },
+    {
+      q: "Are Facebook lead forms or WhatsApp ads better for property?",
+      a: "Lead forms are cheaper per lead, but many come from people who only tapped submit. Click-to-WhatsApp ads usually cost more per lead but bring buyers who have already asked a question, which makes them easier to qualify and convert.",
+    },
+    {
+      q: "How do you reach overseas Pakistani buyers?",
+      a: "With ads in the Gulf, the UK, Europe and North America, answered in their time zones, with video walk-throughs and clear information on approvals and payment, including the State Bank's Roshan Apna Ghar route through a Roshan Digital Account.",
+    },
+    {
+      q: "Do you guarantee a number of leads or sales?",
+      a: "No. Guaranteed lead counts usually mean low-quality leads. We commit to the work, to honest reporting and to improving cost per site visit and per booking month by month.",
+    },
+    {
+      q: "Do you advertise unapproved housing schemes?",
+      a: "No. We ask for the approval or NOC from the relevant development authority before any campaign starts.",
+    },
+    {
+      q: "Can leads go straight into our CRM?",
+      a: "Yes. We connect the ads and WhatsApp to your existing CRM through its API, or build a simple real estate CRM if you do not have one.",
+    },
+  ],
+  related: [
+    ["/digital-marketing-services", "Digital marketing services"],
+    ["/whatsapp-marketing-services-pakistan", "WhatsApp marketing services in Pakistan"],
+    ["/real-estate-software-development", "Real estate software development"],
+    ["/website-development-services", "Website development"],
+    ["/api-development-services", "API development and integration"],
+  ],
+  sources: [
+    ["https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category", "Meta: Special ad categories"],
+    ["https://www.sbp.org.pk/our-operations/roshan-digital-accounts/roshan-apna-ghar", "State Bank of Pakistan: Roshan Apna Ghar"],
+    ["https://www.sbp.org.pk/faqs/faqs-roshan-digital-account", "State Bank of Pakistan: Roshan Digital Account FAQs"],
+    ["https://www.dawn.com/news/1960171", "Dawn: LDA action against illegal housing schemes"],
+  ],
+};
+
+export const gapPages = [
+  accessMigration,
+  vb6Migration,
+  desktopToWeb,
+  excelToWeb,
+  dotnetSupport,
+  gujratLocal,
+  fbrInvoicing,
+  whatsappMarketing,
+  realEstateLeads,
+];
