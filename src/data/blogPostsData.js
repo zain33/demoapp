@@ -63,6 +63,9 @@ import dotnet8EosHero from '../assets/Blog_Imgs/dotnet-8-end-of-support-hero.web
 import dotnet8EosTimeline from '../assets/Blog_Imgs/dotnet-support-timeline.webp';
 import dotnetUpgradeHero from '../assets/Blog_Imgs/upgrade-dotnet-8-to-10-checklist-hero.webp';
 import dotnetUpgradePhases from '../assets/Blog_Imgs/dotnet-upgrade-five-phases.webp';
+import advisoryPlatformImg from '../assets/FinancialManagement.jpg';
+import reportsMatchHero from '../assets/Blog_Imgs/financial-reports-dont-match-hero.webp';
+import reportsGapWaterfall from '../assets/Blog_Imgs/financial-reports-gap-waterfall.webp';
 
 
  
@@ -1560,7 +1563,7 @@ export const blogPostsData = {
     internalLinks: [
       int("/blog/role-based-access-problems-why-teams-break-systems", "Role-Based Access Control Problems"),
       int("/blog/legacy-system-modernization-without-downtime-or-data-loss", "Legacy System Modernization"),
-     
+      int("/blog/investment-advisory-platform-development-guide", "How to Build an Investment Advisory Platform"),
       int("/api-development-services", "Secure API Development"),
       int("/services", "All QllmSoft Services")
     ],
@@ -5915,6 +5918,451 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
             <p><strong>Contact:</strong> <a class="u-url" href="/contact">qllmsoft.com/contact</a></p>
           </div>
         `
+      }
+    ]
+  },
+
+
+  // ══════════════════════════════════════════════════════════
+  // INVESTMENT ADVISORY PLATFORM DEVELOPMENT GUIDE
+  // Built from QllmSoft's live advisory platform for a Canadian client.
+  // The client owns the product: describe features, never the brand name.
+  // ══════════════════════════════════════════════════════════
+  "investment-advisory-platform-development-guide": {
+    author: "zain-ul-abedin",
+    title: "How to Build an Investment Advisory Platform: Portfolio, Retirement and Compliance Features",
+    seoTitle: "Investment Advisory Platform Development: Features & Compliance",
+    description: "What an investment advisory platform needs: portfolio analysis, retirement forecasts, USD/CAD calculators, staff access and audit-ready records, from a live build.",
+    canonicalUrl: `${BLOG_BASE}/investment-advisory-platform-development-guide`,
+    category: "Financial Services & Compliance",
+    date: "December 20, 2026",
+    dateModified: "December 20, 2026",
+    updatedISO: "2026-12-20T10:00:00+05:00",
+    readTime: "13 min read",
+    image: advisoryPlatformImg,
+    imageMeta: {
+      alt: "Investment advisory platform dashboard with portfolio performance charts, account summaries and financial reports",
+      caption: "One platform for portfolio analysis, retirement forecasts, currency conversion, staff access and audit records.",
+      width: 1080,
+      height: 1026
+    },
+    schemas: [
+      breadcrumb("investment-advisory-platform-development-guide", "Investment Advisory Platform Development"),
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "How to Build an Investment Advisory Platform: Portfolio, Retirement and Compliance Features",
+        "description": "What an integrated investment advisory platform needs, module by module, with the Canadian rules that shape its design and lessons from a live build.",
+        "image": [advisoryPlatformImg],
+        "datePublished": "2026-12-20T10:00:00+05:00",
+        "dateModified": "2026-12-20T10:00:00+05:00",
+        "author": articleAuthorSchema("zain-ul-abedin"),
+        "publisher": publisherSchema,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": `${BLOG_BASE}/investment-advisory-platform-development-guide` }
+      }
+    ],
+    internalLinks: [
+      int("/projects/financial-management-system", "Investment Advisory Platform Case Study"),
+      int("/finance-management-system", "Finance Management Software"),
+      int("/custom-software-development-services", "Custom Software Development"),
+      int("/asp-net-core-development-services", "ASP.NET Core Development"),
+      int("/blog/custom-software-for-financial-services-compliance-and-growth", "Custom Software for Financial Services"),
+      int("/blog/role-based-access-problems-why-teams-break-systems", "Role-Based Access Control Problems"),
+      int("/blog/is-aes-256-encryption-safe-enough-for-storing-sensitive-financial-documents", "AES-256 for Financial Documents"),
+      int("/blog/why-dont-financial-reports-match", "Why Don't Our Financial Reports Match?")
+    ],
+    externalLinks: [
+      { href: "https://alfafinancialsolutions.ca/", label: "The live advisory platform QllmSoft built (client website)" },
+      { href: "https://www.osc.ca/sites/default/files/2023-12/ni_20230913_31-103_unofficial-consolidation.pdf", label: "OSC: NI 31-103 Registration Requirements (consolidation)" },
+      { href: "https://www.securities-administrators.ca/wp-content/uploads/2024/04/CRM2-Performance.pdf", label: "CSA: CRM2 performance reporting" },
+      { href: "https://www.ciro.ca/", label: "Canadian Investment Regulatory Organization (CIRO)" },
+      { href: "https://institutpf.org/en/projection-assumption-guidelines", label: "FP Canada and Institute of Financial Planning: Projection Assumption Guidelines" },
+      { href: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/when-start.html", label: "Government of Canada: When to start your CPP pension" },
+      { href: "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html", label: "Government of Canada: When to start your OAS pension" },
+      { href: "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/", label: "Bank of Canada: Daily exchange rates" }
+    ],
+    summary: "An investment advisory platform does five jobs on one set of records: it measures the return each client actually earned, projects retirement income from visible assumptions, converts holdings at a recorded exchange rate, controls what every employee can see and change, and keeps the evidence an auditor will ask for. In Canada, design it around NI 31-103: review KYC at least every 12 or 36 months, keep records for seven years and report returns money-weighted and net of charges. QllmSoft built such a platform for a Canadian advisory client; it is live and sold on subscription.",
+    keyTakeaways: [
+      "Store every transaction with its date: portfolio returns, retirement projections and audit answers all depend on that history, not on month-end balances.",
+      "Canadian clients receive money-weighted, net-of-charges returns in their annual performance report, so the portfolio analyser should be able to calculate the same way.",
+      "Keep retirement assumptions (inflation, returns, fees, CPP and OAS start ages) visible and versioned beside every forecast.",
+      "Record the exchange rate, its source and its date with every currency conversion and every Excel export.",
+      "Treat employee management as access and supervision: who can see, change and approve each client file."
+    ],
+    faqs: [
+      {
+        "q": "What features does an investment advisory platform need?",
+        "a": "At minimum: portfolio analysis with money-weighted and time-weighted returns, retirement forecasting with visible assumptions, currency conversion with a recorded rate, employee roles and client assignments, KYC review tracking and an append-only audit trail. Every module should read from one set of client and transaction records."
+      },
+      {
+        "q": "What is the difference between time-weighted and money-weighted returns?",
+        "a": "Time-weighted return measures how the investments performed regardless of when money moved in or out, which suits comparing managers. Money-weighted return measures what the client's own dollars earned, including the timing of deposits and withdrawals. Canadian annual performance reports use a money-weighted return, net of charges."
+      },
+      {
+        "q": "How often must advisers review client KYC information in Canada?",
+        "a": "Under NI 31-103, firms must update KYC information within a reasonable time of becoming aware of a significant change, and review it at least every 12 months for managed accounts and at least every 36 months in most other cases. Exempt market dealers review it within the 12 months before a trade or recommendation."
+      },
+      {
+        "q": "How long must Canadian registered firms keep records?",
+        "a": "Seven years from the date the record is created, under section 11.6 of NI 31-103. Records must also be kept in a safe location and a durable form, and be capable of being provided to the regulator within a reasonable time."
+      },
+      {
+        "q": "Which exchange rate should a USD-to-CAD portfolio calculator use?",
+        "a": "For reports and records, the Bank of Canada daily rate, published each business day by 16:30 ET, stored with its date. For executed trades, the rate the broker or custodian actually applied. Keep both, label them, and never mix them in one total without saying so."
+      },
+      {
+        "q": "Has QllmSoft built an investment advisory platform?",
+        "a": "Yes. QllmSoft designed and built an integrated advisory platform for a Canadian client with a Portfolio Analyser, a retirement forecast, a stocks calculator with USD-to-CAD conversion and Excel export, employee management and audit trails. It is live and sold to advisory practices on subscription. The client owns the product, so we describe its features rather than its name."
+      }
+    ],
+    sections: [
+      {
+        heading: "What an integrated advisory platform has to do",
+        html: `<p>Most advisory firms do not lack software. They have a portfolio tool, a retirement calculator, a spreadsheet for currency conversions, a shared drive for client files and somewhere else again for staff. The trouble starts in the gaps. The balance in the portfolio tool disagrees with the figure in the retirement plan, an adviser who left in March still has a login in one of the five systems, and nobody can say which exchange rate produced last quarter's report.</p>
+<p>An integrated investment advisory platform puts those jobs on one set of records. QllmSoft designed and built one for a Canadian financial advisory client: a Portfolio Analyser, a retirement forecast, a stocks calculator with USD-to-CAD conversion and Excel export, employee management and audit trails, sold to advisory practices as subscription plans. The client owns the product, so we describe its features rather than its name. You can <a href="https://alfafinancialsolutions.ca/" target="_blank" rel="noopener noreferrer">see the live platform on the client's website</a> and read the <a href="/projects/financial-management-system">project case study</a>.</p>
+<p>This guide explains what each module has to get right, with the Canadian rules that shape the design. It is written for advisory firms deciding whether to build, and for product owners planning a build.</p>
+<table class="blog-table"><thead><tr><th>Module</th><th>The question it answers</th><th>The record it must keep</th></tr></thead><tbody>
+<tr><td>Portfolio analysis</td><td>What did this client actually earn, and where is the risk?</td><td>Every transaction, price and fee, with its date</td></tr>
+<tr><td>Retirement forecast</td><td>Will this plan fund the retirement the client wants?</td><td>The assumption set behind each projection</td></tr>
+<tr><td>Stock and currency calculator</td><td>What are these holdings worth in Canadian dollars?</td><td>The rate, its source and its date</td></tr>
+<tr><td>Employee management</td><td>Who can see, change and approve this client's file?</td><td>Roles, client assignments and every change of access</td></tr>
+<tr><td>Compliance and audit</td><td>Can we prove what we knew and did, and when?</td><td>KYC reviews, approvals and an append-only history</td></tr>
+</tbody></table>`
+      },
+      {
+        heading: "Portfolio analysis: measure the return the client actually earned",
+        html: `<p>There are two honest ways to state a portfolio's return, and they answer different questions.</p>
+<table class="blog-table"><thead><tr><th></th><th>Time-weighted return</th><th>Money-weighted return</th></tr></thead><tbody>
+<tr><td>What it measures</td><td>How the investments performed, ignoring when money went in or out</td><td>What the client's own dollars earned, including the timing of deposits and withdrawals</td></tr>
+<tr><td>Best for</td><td>Judging a strategy or comparing it with a benchmark</td><td>Answering the client's question: how did I do?</td></tr>
+<tr><td>Weak spot</td><td>Can look healthy while a client who added money just before a fall is down</td><td>Mixes the client's timing decisions into the manager's result</td></tr>
+</tbody></table>
+<p>In Canada the choice is partly made for you. Under NI 31-103, registered firms send clients an annual investment performance report showing the account's annualised total percentage return, net of charges, calculated with a money-weighted method generally accepted in the securities industry. These are the CRM2 reporting rules. An analyser that shows only time-weighted figures will disagree with the report the client receives, and the adviser ends up explaining the gap instead of the portfolio.</p>
+<p>What that means for the build:</p>
+<ul>
+<li><strong>Store transactions, not snapshots.</strong> Money-weighted returns need the date and amount of every deposit, withdrawal, dividend and fee. Month-end balances are not enough.</li>
+<li><strong>Show both measures, labelled.</strong> Time-weighted return for judging the strategy, money-weighted for the client conversation, each with a one-line explanation on screen.</li>
+<li><strong>Measure drift against the agreed allocation.</strong> Today's allocation matters less than how far it has moved from the one the client signed off.</li>
+<li><strong>Flag concentration early.</strong> A single holding or sector above the firm's own threshold should be visible before the client meeting, not after it.</li>
+<li><strong>Recalculate, do not overwrite.</strong> When a late price or a corrected trade arrives, rerun the figures and keep the earlier version, so a report sent in January can still be explained in June.</li>
+</ul>`
+      },
+      {
+        heading: "Retirement forecasting: make every assumption visible",
+        html: `<p>A retirement forecast is a chain of assumptions: inflation, investment returns, fees, the age the client stops working, when government benefits start and how quickly savings are drawn down. Change any link and the answer moves. The forecast a client trusts is the one where they can see the links.</p>
+<p>For Canadian clients, the rules that matter most are set by government and change rarely, which makes them worth building in rather than typing in each time:</p>
+<table class="blog-table"><thead><tr><th>Rule</th><th>What it means for the forecast</th></tr></thead><tbody>
+<tr><td>The Canada Pension Plan (CPP) retirement pension can start at any age from 60 to 70</td><td>Starting before 65 cuts the payment by 0.6% for each month early (up to 36% at 60); waiting past 65 adds 0.7% a month (up to 42% at 70)</td></tr>
+<tr><td>Old Age Security (OAS) starts at 65 and can be deferred to 70</td><td>Each month of deferral adds 0.6%, up to 36% at 70; there is no early start</td></tr>
+<tr><td>An RRSP must be converted by 31 December of the year the holder turns 71</td><td>Converting to a RRIF is the common route, and a RRIF has a minimum yearly withdrawal set by an age-based factor (5.28% at 71) that rises each year</td></tr>
+<tr><td>Long-range planning assumptions</td><td>FP Canada and the Institute of Financial Planning publish Projection Assumption Guidelines each year; the 2026 edition uses 2.1% inflation, 3.2% for fixed income and 6.4% for Canadian equities, before fees</td></tr>
+</tbody></table>
+<p>Four design choices separate a forecast advisers rely on from one they apologise for:</p>
+<ol>
+<li><strong>Version the assumption set.</strong> Save which inflation and return assumptions produced each projection. When the guidelines change next year, last year's forecast should still reproduce exactly.</li>
+<li><strong>Show scenarios side by side.</strong> CPP at 60, 65 and 70; retirement at 62 or 65; a lower-return case. Clients decide by comparing options, not by reading one number.</li>
+<li><strong>Model the order of returns, not only the average.</strong> Two portfolios with the same average return can last very different lengths of time if the bad years arrive early in retirement. A stress case with weak early returns makes that risk visible.</li>
+<li><strong>Deduct fees explicitly.</strong> The published guideline returns are before fees. A forecast that forgets the client's own fees overstates the outcome in every year it runs.</li>
+</ol>
+<p>A forecast is a planning tool, not a promise. Label projections as estimates, print the assumptions with them and keep the version the client saw.</p>`
+      },
+      {
+        heading: "Stock and currency calculators: one rate, one source, one date",
+        html: `<p>Canadian clients with US holdings ask the same question at every review: what is this worth in Canadian dollars? The same holdings converted on two different days give two different answers, so a calculator needs three things stored with every result: the rate, where it came from and the date it applied.</p>
+<p>The Bank of Canada publishes one indicative exchange rate per currency each business day, by 16:30 ET. It is a common reference for reports and records, but the Bank describes these as indicative rates, not the rates at which trades are actually done. That gives a simple rule for the design:</p>
+<ul>
+<li>Use the Bank of Canada daily rate for summaries, reports and anything that must be reproducible later.</li>
+<li>Use the broker's or custodian's actual rate for executed trades, and keep it on the trade record.</li>
+<li>Never mix the two in one total without saying so.</li>
+</ul>
+<p><strong>A worked example, at illustrative rates.</strong> An account summary shows three accounts holding a combined US$120,000. At 1.3700 Canadian dollars per US dollar, that is C$164,400. Regenerate the report a month later at 1.3500 and the same holdings show C$162,000. Both figures are right for their dates. Without the stored rate and date, the C$2,400 difference looks like an error.</p>
+<p>The export matters as much as the calculation. The platform we built gives advisers a one-click Excel export of the account summary, because that is where review packs and client files are put together. Whatever you export should carry the rate, its date and its source inside the file, so the spreadsheet still makes sense once it leaves the system.</p>`
+      },
+      {
+        heading: "Employee management: access, assignments and supervision",
+        html: `<p>Employee management in an advisory platform is not payroll or leave tracking. It answers three questions a compliance officer or regulator will eventually ask: who could see this client's file, who changed it, and who signed it off?</p>
+<p>In Canada, individuals who trade or advise on behalf of a registered firm must themselves be registered, and the firm must run a compliance system that supervises them. Software cannot do the supervising, but it can make supervision possible. A starting point for roles:</p>
+<table class="blog-table"><thead><tr><th>Role</th><th>Typically can</th><th>Typically cannot</th></tr></thead><tbody>
+<tr><td>Adviser</td><td>View and update assigned clients; prepare recommendations</td><td>Open other advisers' clients without a reason; approve their own exceptions</td></tr>
+<tr><td>Assistant</td><td>Update contact details; prepare documents; book reviews</td><td>Change risk profiles or investment objectives</td></tr>
+<tr><td>Compliance officer</td><td>Read every file and the full activity log; raise and close issues</td><td>Edit client records directly</td></tr>
+<tr><td>Firm administrator</td><td>Create users and assign roles</td><td>Approve recommendations or trades</td></tr>
+</tbody></table>
+<ul>
+<li><strong>Assign clients to people, not only people to roles.</strong> A role decides what kind of action someone can take; an assignment decides whose files they can take it on. Without assignments, every adviser can open every client.</li>
+<li><strong>Remove access the day someone leaves.</strong> Make leaving a workflow with a checklist, not an email to IT.</li>
+<li><strong>Use maker-checker for sensitive changes.</strong> A change to a client's risk tolerance or objectives should need a second person, with both names on the record.</li>
+<li><strong>Log reads as well as writes for sensitive records.</strong> Who opened a file is often the first question in a complaint review.</li>
+</ul>
+<p>We cover the patterns that break access control in practice in <a href="/blog/role-based-access-problems-why-teams-break-systems">role-based access problems and why teams break systems</a>.</p>`
+      },
+      {
+        heading: "Audit-ready means answering questions fast",
+        html: `<p>"Audit ready" is easy to promise and hard to build. In practice it means that when a reviewer asks a question, the answer comes out of the system in minutes, with names and dates, rather than from memory and a weekend of reconstruction. In Canada, most of those questions trace back to a handful of rules in NI 31-103:</p>
+<table class="blog-table"><thead><tr><th>Requirement</th><th>Where it comes from</th><th>What the platform needs</th></tr></thead><tbody>
+<tr><td>Keep required records for 7 years from the date they are created, in a safe location and durable form, able to be provided to the regulator in a reasonable time</td><td>NI 31-103, s. 11.6</td><td>An append-only history, no hard deletes, and exports a reviewer can read</td></tr>
+<tr><td>Update KYC information within a reasonable time of a significant change; review it at least every 12 months for managed accounts and every 36 months in most other cases</td><td>NI 31-103, s. 13.2</td><td>Review due dates, reminders and a record of each review</td></tr>
+<tr><td>Take reasonable steps to obtain a trusted contact person, and consent to contact them, for individual clients</td><td>NI 31-103, s. 13.2.01</td><td>A field, a consent record and a prompt to keep both current</td></tr>
+<tr><td>Send clients an annual performance report with money-weighted returns, net of charges</td><td>NI 31-103 (CRM2 rules)</td><td>Transaction-level data and a calculation that can be repeated</td></tr>
+</tbody></table>
+<p>A note on who oversees whom. The Canadian Investment Regulatory Organization (CIRO) oversees investment dealers and mutual fund dealers. It began operating on 1 January 2023, when IIROC and the MFDA combined, and took the CIRO name in June 2023. Portfolio managers are registered with and overseen by the provincial securities commissions. Design for NI 31-103 first, then add the rules of whichever body oversees your firm.</p>
+<p>Three design rules carry most of the weight:</p>
+<ol>
+<li><strong>Never delete; correct with a new entry.</strong> A correction that records what changed, who changed it and why is evidence. An overwrite is a gap in the evidence.</li>
+<li><strong>Stamp every change with a person, not only a time.</strong> "Updated on 14 March" is half an answer. "Updated on 14 March by the assigned adviser and approved by the compliance officer" is the whole one.</li>
+<li><strong>Protect the evidence.</strong> Encrypt records in transit and at rest, keep keys outside the database and test that backups restore. Our article on <a href="/blog/is-aes-256-encryption-safe-enough-for-storing-sensitive-financial-documents">AES-256 encryption for financial documents</a> covers the details.</li>
+</ol>`
+      },
+      {
+        heading: "What building a live advisory platform taught us",
+        html: `<p>QllmSoft has delivered more than 100 software projects since 2015. The advisory platform for our Canadian client brought every module above into one ASP.NET MVC application on C# and SQL Server, with Telerik UI controls and Azure in the stack. Five lessons we would pass on to any firm planning one:</p>
+<ol>
+<li><strong>Agree the calculations in writing before the screens.</strong> Which return method, which exchange rate, how rounding works, what counts as a fee. These details decide whether two reports agree, and changing a formula after launch means explaining every old report it produced.</li>
+<li><strong>Build the shared records first.</strong> Clients, accounts, transactions, staff and the activity log come before any module. Modules that read from the same records agree with each other by default.</li>
+<li><strong>Design exports as features.</strong> Excel files, PDF reports and review packs are where the platform meets the rest of the firm. They deserve the same care as the screens.</li>
+<li><strong>If the software will be sold, package it early.</strong> Our client offers the platform as Basic, Standard, Premium and CRM plans, each with a 14-day free trial. Plan-based access is far easier to design in than to bolt on later.</li>
+<li><strong>Treat compliance as a user.</strong> A compliance officer uses the system differently from an adviser: read everything, edit nothing, search across all clients. Give that role its own screens.</li>
+</ol>
+<p>The full feature list is in the <a href="/projects/financial-management-system">investment advisory platform case study</a>.</p>`
+      },
+      {
+        heading: "Build, buy or extend?",
+        html: `<table class="blog-table"><thead><tr><th>Your situation</th><th>Usually the better choice</th></tr></thead><tbody>
+<tr><td>A small practice using standard products and happy with a vendor's workflow</td><td>An established off-the-shelf advisory or portfolio platform</td></tr>
+<tr><td>A platform that works but lacks one module, such as a retirement forecast or a currency report</td><td>Extend it through its API or with a small companion application</td></tr>
+<tr><td>Firm-specific workflows, several modules that must share records, or a plan to sell the software to other firms</td><td>A custom-built platform</td></tr>
+<tr><td>Client data trapped in spreadsheets</td><td>Migrate first, then decide; see <a href="/excel-to-web-app-development">Excel to web app development</a></td></tr>
+</tbody></table>
+<p>Custom software is not automatically better. It is worth it when your rules, products or business model do not fit a package, the same test we apply in <a href="/blog/custom-software-for-financial-services-compliance-and-growth">custom software for financial services</a>.</p>`
+      },
+      {
+        heading: "How we would plan a build like this",
+        html: `<ol>
+<li><strong>Discovery: rules and records.</strong> List the calculations, the regulatory records and the roles. The output is a written specification for each calculation and a data model.</li>
+<li><strong>Core records and access.</strong> Clients, accounts, transactions, staff, roles and the activity log, with sign-in and encryption in place before any feature work.</li>
+<li><strong>Modules in order of dependency.</strong> Usually portfolio analysis first, because other modules read its numbers, then currency and exports, then retirement forecasting.</li>
+<li><strong>Compliance walkthrough.</strong> Take the firm's compliance officer through the audit questions above and fix anything that cannot be answered in minutes.</li>
+<li><strong>Pilot with real accounts.</strong> Run alongside the old tools for one reporting cycle and reconcile the two before switching over.</li>
+</ol>
+<p>Cost depends on the modules, integrations and data you bring, so we scope first and price second. To plan your own platform, see our <a href="/finance-management-system">finance management software</a>, <a href="/custom-software-development-services">custom software development</a> and <a href="/asp-net-core-development-services">ASP.NET Core development</a> pages, or <a href="/contact">ask for a free estimate</a>.</p>`
+      }
+    ]
+  },
+
+
+  // ══════════════════════════════════════════════════════════
+  // WHY DON'T OUR FINANCIAL REPORTS MATCH? (pain-question post)
+  // Rounding facts were checked by running .NET 10 and Node, and
+  // against Microsoft Learn, Microsoft Support and MDN.
+  // ══════════════════════════════════════════════════════════
+  "why-dont-financial-reports-match": {
+    author: "mahnoor-fatima",
+    title: "Why Don't Our Financial Reports Match? 9 Causes and a One-Hour Way to Find the Gap",
+    seoTitle: "Why Don't Our Financial Reports Match? 9 Causes and Fixes",
+    description: "Two reports, two totals for the same month? The nine usual causes, a one-hour method to find the gap, and how to build finance software that stops it recurring.",
+    canonicalUrl: `${BLOG_BASE}/why-dont-financial-reports-match`,
+    category: "Financial Services & Compliance",
+    date: "December 21, 2026",
+    dateModified: "December 21, 2026",
+    updatedISO: "2026-12-21T10:00:00+05:00",
+    readTime: "10 min read",
+    image: reportsMatchHero,
+    imageMeta: {
+      alt: "A sales dashboard showing November revenue of $4,812,300.00 next to a general ledger showing $4,796,149.62",
+      caption: "Same month, same company, two totals: the gap is almost always explainable cause by cause.",
+      width: 1200,
+      height: 675
+    },
+    secondaryImage: reportsGapWaterfall,
+    secondaryImageMeta: {
+      alt: "Waterfall chart explaining a $16,150.38 revenue gap: $12,600 from date basis, $3,500 from a credit note, $47 from exchange rates and $3.38 from rounding",
+      caption: "Worked example: dates and scope explained 99.7% of the gap; currency and rounding explained the last $50.38."
+    },
+    schemas: [
+      breadcrumb("why-dont-financial-reports-match", "Why Don't Our Financial Reports Match?"),
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Why Don't Our Financial Reports Match? 9 Causes and a One-Hour Way to Find the Gap",
+        "description": "The nine usual reasons two financial reports show different totals, a step-by-step method to find the gap, and design rules that stop it recurring.",
+        "image": [reportsMatchHero, reportsGapWaterfall],
+        "datePublished": "2026-12-21T10:00:00+05:00",
+        "dateModified": "2026-12-21T10:00:00+05:00",
+        "author": articleAuthorSchema("mahnoor-fatima"),
+        "publisher": publisherSchema,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": `${BLOG_BASE}/why-dont-financial-reports-match` }
+      }
+    ],
+    internalLinks: [
+      int("/finance-management-system", "Finance Management Software"),
+      int("/excel-to-web-app-development", "Excel to Web App Development"),
+      int("/projects/financial-management-system", "Investment Advisory Platform Case Study"),
+      int("/custom-software-development-services", "Custom Software Development"),
+      int("/blog/investment-advisory-platform-development-guide", "How to Build an Investment Advisory Platform"),
+      int("/blog/custom-software-for-financial-services-compliance-and-growth", "Custom Software for Financial Services"),
+      int("/blog/how-to-avoid-technical-debt-in-custom-web-software", "How to Avoid Technical Debt")
+    ],
+    externalLinks: [
+      { href: "https://support.microsoft.com/en-us/office/round-function-c018c5d8-40fb-4053-90b1-b3e7f61a213c", label: "Microsoft Support: Excel ROUND function" },
+      { href: "https://learn.microsoft.com/en-us/dotnet/api/system.math.round", label: "Microsoft Learn: Math.Round and MidpointRounding" },
+      { href: "https://learn.microsoft.com/en-us/dotnet/api/system.decimal", label: "Microsoft Learn: the .NET decimal type" },
+      { href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed", label: "MDN: Number.prototype.toFixed()" },
+      { href: "https://learn.microsoft.com/en-us/sql/t-sql/data-types/float-and-real-transact-sql", label: "Microsoft Learn: SQL Server float and real" },
+      { href: "https://learn.microsoft.com/en-us/sql/t-sql/data-types/decimal-and-numeric-transact-sql", label: "Microsoft Learn: SQL Server decimal and numeric" }
+    ],
+    summary: "Two financial reports usually disagree for one of nine reasons: different date fields, different definitions, different cut-off times, a failed or late sync, duplicated or deleted records, rounding, exchange rates, filters, or a manual spreadsheet step. Find the gap by aligning the date basis and scope first, comparing record counts before totals, then matching records on a unique ID. Stop it recurring with one ledger of record, locked periods, a written definition for every figure, one rounding policy in code, stamped exchange rates and reports that print when and how they were run.",
+    keyTakeaways: [
+      "Most report gaps are not calculation errors: the reports use different dates, definitions or filters. Align those first and most of the gap usually disappears.",
+      "Compare record counts before totals. Different counts point to syncs, duplicates or filters; equal counts with different totals point to rounding, currency or definitions.",
+      "A residual smaller than half a cent times the number of lines (for example $6.02 across 1,204 lines) is almost certainly rounding.",
+      "Excel, .NET and JavaScript treat halves differently by default, so choose one rounding policy and enforce it in code.",
+      "The permanent fix is design: one ledger of record, period locks, a definition for every figure, stamped exchange rates and self-describing reports."
+    ],
+    faqs: [
+      {
+        "q": "Why do two financial reports show different totals for the same month?",
+        "a": "Usually because they use different date fields, definitions, cut-off times or filters, not because one is miscalculated. Failed syncs, duplicate imports, rounding, exchange rates and manual spreadsheet steps explain most of the rest. Align dates and scope first, then compare record counts."
+      },
+      {
+        "q": "Why is my report total off by a few cents?",
+        "a": "Almost always rounding. One report rounds each line and adds the results; the other adds unrounded amounts and rounds once. If the gap is smaller than half a cent times the number of lines, rounding explains it. Fix it with one rounding policy used by every report and export."
+      },
+      {
+        "q": "Why does Excel round differently from our software?",
+        "a": "Excel's ROUND function rounds halves away from zero, so 2.5 becomes 3. The .NET Math.Round method rounds halves to the nearest even number by default, so 2.5 becomes 2. JavaScript's Math.round rounds halves upwards, so -2.5 becomes -2. State the rule explicitly in code so every tool agrees."
+      },
+      {
+        "q": "How do I find which transactions cause the difference?",
+        "a": "Export both reports with a unique ID such as the invoice number and join them, with XLOOKUP in Excel or a full outer join in SQL. Rows that appear on only one side, or twice, are your list. Compare record counts first so you know whether to look for missing records or different values."
+      },
+      {
+        "q": "Should we lock accounting periods after month-end?",
+        "a": "Yes. Once a month is signed off, corrections should go into the next open period with a reason. That way a report already sent to management, a lender or an auditor cannot change underneath them."
+      },
+      {
+        "q": "When should we replace spreadsheets with a financial web application?",
+        "a": "When the close waits on someone reconciling reports by hand, when two systems hold the same transactions with no clear master, or when nobody can trace who changed a figure. A web application with one ledger of record, period locks and an audit trail removes those causes instead of reconciling them every month."
+      }
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        html: `<p>When two financial reports show different totals for the same period, both are often calculated correctly. They are answering slightly different questions: revenue by order date or by posting date, gross or net of credit notes, every branch or only the branches one user can see. Real mistakes such as a failed sync, a duplicated import or a pasted range that stopped short do happen, and the method below finds those too.</p>
+<p>So the job is not to decide which report is "right". It is to explain the difference cause by cause until nothing is left. This guide gives you the nine usual causes, a one-hour method for finding the gap, a worked example explained to the cent, and the design rules that stop the same gap appearing next month. It is written for finance managers and controllers, and for the people who build their systems.</p>`
+      },
+      {
+        heading: "The nine usual causes, and a quick test for each",
+        html: `<table class="blog-table"><thead><tr><th>Cause</th><th>What you usually see</th><th>Quick test</th></tr></thead><tbody>
+<tr><td>1. Different date fields</td><td>The gap grows or shrinks near month-end and almost vanishes over a full year</td><td>Rerun both reports on the same date: order, invoice, delivery, posting or payment</td></tr>
+<tr><td>2. Different definitions</td><td>A steady gap of a similar share every month</td><td>Write each figure's definition in one sentence: gross or net, with or without tax, discounts, returns and credit notes</td></tr>
+<tr><td>3. Cut-off and late entries</td><td>The earlier report is lower, or a closed month has changed</td><td>Compare run times; list entries created or back-dated after the first report ran</td></tr>
+<tr><td>4. A sync that failed or lagged</td><td>One system holds fewer records than the other</td><td>Count records per day on both sides; check the integration's failed-job log</td></tr>
+<tr><td>5. Duplicates and deletions</td><td>One side has extra records, often in batches</td><td>Match on a unique ID and list records that appear twice or on one side only</td></tr>
+<tr><td>6. Rounding</td><td>Differences of cents that grow with the number of lines</td><td>Is the gap smaller than half a cent times the number of lines?</td></tr>
+<tr><td>7. Exchange rates</td><td>Only foreign-currency transactions differ, and the gap moves with the rate</td><td>Recalculate those lines with one rate and one rate date</td></tr>
+<tr><td>8. Filters and scope</td><td>Whole branches, entities, document types or statuses missing</td><td>Compare filter lists; check drafts, cancelled and intercompany documents; run the report as a user who can see everything</td></tr>
+<tr><td>9. Manual spreadsheet steps</td><td>A figure that does not trace back to any system</td><td>Trace each number to an export; look for pasted values, typed-in totals and ranges that stop short</td></tr>
+</tbody></table>
+<p>Causes 1, 2, 3 and 8 are choices rather than errors, and they usually account for the largest amounts. Causes 4, 5 and 9 are genuine faults. Causes 6 and 7 are small in money but large in lost trust, so each has its own section below.</p>`
+      },
+      {
+        heading: "Find the gap in an hour: the reconciliation ladder",
+        html: `<p>Work down the ladder in order. The early steps are quick and tend to explain the largest amounts, so you are not hunting cents while thousands are still unexplained.</p>
+<ol>
+<li><strong>Freeze the evidence (5 minutes).</strong> Note both totals, the report names, who ran them, when, and every filter shown. If a report cannot tell you when it ran or which filters it used, write that down too: it is the first thing to fix later.</li>
+<li><strong>Align the date basis (10 minutes).</strong> Pick one date field and rerun both reports. Order, invoice, delivery, posting and payment dates can all fall in different months for the same sale.</li>
+<li><strong>Align the scope (10 minutes).</strong> Use the same entities, branches, currencies, document types and statuses. Check drafts, cancelled documents, credit notes and intercompany entries one by one.</li>
+<li><strong>Compare counts before totals (10 minutes).</strong> If the number of records differs, look for missing, duplicated or filtered records. If the counts match but the totals do not, the cause is in the values: rounding, exchange rates or definitions.</li>
+<li><strong>Match on IDs (15 minutes).</strong> Export both sides with a unique ID such as the invoice or transaction number and join them, with XLOOKUP in Excel or a full outer join in SQL. The unmatched and duplicated rows are your list.</li>
+<li><strong>Explain the remainder (10 minutes).</strong> If what is left is smaller than half a cent times the number of lines, it is rounding. If it sits only on foreign-currency lines, it is the exchange rate.</li>
+<li><strong>Write it down.</strong> Record each reconciling item with its amount and cause. Next month starts from this list instead of from zero.</li>
+</ol>`
+      },
+      {
+        heading: "A worked example: $16,150.38, explained to the cent",
+        html: `<p>A company's sales dashboard shows November revenue of $4,812,300.00. The general ledger shows $4,796,149.62. The gap is $16,150.38, and the monthly meeting has already spent twenty minutes arguing about it. Here is the ladder applied:</p>
+<table class="blog-table"><thead><tr><th>Step</th><th>Finding</th><th>Explains</th><th>Gap left</th></tr></thead><tbody>
+<tr><td>Start</td><td>Dashboard total minus ledger total</td><td></td><td>$16,150.38</td></tr>
+<tr><td>Date basis</td><td>The dashboard counts orders by order date. Three orders placed on 30 November were invoiced and posted on 1 December.</td><td>$12,600.00</td><td>$3,550.38</td></tr>
+<tr><td>Scope</td><td>The dashboard ignores credit notes. The ledger includes a $3,500.00 credit note issued in November.</td><td>$3,500.00</td><td>$50.38</td></tr>
+<tr><td>Exchange rate</td><td>One invoice for &euro;9,400. The dashboard converted it at the order-date rate of 1.0900 ($10,246.00); the ledger used the invoice-date rate of 1.0850 ($10,199.00).</td><td>$47.00</td><td>$3.38</td></tr>
+<tr><td>Rounding</td><td>The dashboard adds unrounded line amounts and rounds once; the ledger rounds each of 1,204 invoice lines. The most rounding can explain is 1,204 &times; $0.005 = $6.02.</td><td>$3.38</td><td>$0.00</td></tr>
+</tbody></table>
+<p>Two things stand out. First, dates and scope explained 99.7% of the gap in two steps. A team that started with rounding would have spent the hour on the last $3.38. Second, only one of the four causes was arguably a mistake: the dashboard leaving out credit notes. The others were reasonable choices that nobody had written down.</p>`
+      },
+      {
+        heading: "Rounding: why totals are off by a few cents",
+        html: `<p>Rounding differences are tiny, but they do outsized damage to trust, because a total that is "out by three cents" looks careless. They come from three places.</p>
+<h3>Rounding each line or rounding the total</h3>
+<p>Take three invoice lines, each carrying $0.155 of tax. Round each line and add: $0.16 + $0.16 + $0.16 = $0.48. Add first and round once, with halves rounded up: $0.465 becomes $0.47. Both methods are in common use. The problem starts when the invoice uses one and the report uses the other.</p>
+<h3>Different tools treat halves differently</h3>
+<table class="blog-table"><thead><tr><th>Tool and function</th><th>2.5 becomes</th><th>Default rule for halves</th></tr></thead><tbody>
+<tr><td>Excel ROUND(2.5, 0)</td><td>3</td><td>Away from zero, so ROUND(-2.5, 0) gives -3</td></tr>
+<tr><td>.NET Math.Round(2.5m)</td><td>2</td><td>To the nearest even number, often called banker's rounding</td></tr>
+<tr><td>JavaScript Math.round(2.5)</td><td>3</td><td>Upwards, so Math.round(-2.5) gives -2</td></tr>
+</tbody></table>
+<p>A spreadsheet and a .NET application can therefore disagree on the same numbers without anyone making a mistake. In .NET, pass MidpointRounding.AwayFromZero or MidpointRounding.ToEven explicitly, whichever your policy says, and use the same rule in exports and reports.</p>
+<h3>Binary floating point</h3>
+<p>JavaScript's number type and C#'s double store values in binary floating point, which cannot hold many decimal fractions exactly. In JavaScript, 0.1 + 0.2 gives 0.30000000000000004, and (1.005).toFixed(2) gives "1.00" rather than "1.01", because 1.005 is stored as slightly less than 1.005. Keep money in a decimal type: decimal in C#, DECIMAL or NUMERIC in SQL Server, and whole cents or a decimal library in JavaScript. Microsoft's documentation describes the .NET decimal type as appropriate for financial calculations, and SQL Server's float and real as approximate types.</p>
+<p>Then write the rounding policy as one paragraph (where to round, to how many places and how halves are treated), implement it once in code, and make every report and export call that code.</p>`
+      },
+      {
+        heading: "Exchange rates: one invoice, two values",
+        html: `<p>A foreign-currency transaction has several candidate rates: the rate on the order date, on the invoice or posting date, and at month-end when balances are revalued. Each is legitimate for its purpose, and each gives a different home-currency figure.</p>
+<ul>
+<li>Store the rate, its source and its date with every converted amount, not only the converted result.</li>
+<li>Decide which rate each report uses and print that on the report.</li>
+<li>Keep the amount recorded at the transaction date separate from month-end revaluation of balances, so revaluation gains and losses appear on their own line instead of quietly changing sales figures.</li>
+</ul>
+<p>We cover rate sources and rate stamping in more depth in our guide to <a href="/blog/investment-advisory-platform-development-guide">building an investment advisory platform</a>, where USD-to-CAD conversion is part of daily work.</p>`
+      },
+      {
+        heading: "Why it keeps happening: the design faults behind mismatched reports",
+        html: `<p>If your team reconciles the same kinds of gaps every month, the problem is not the people running the reports. It is how the system is built. These are the design rules we apply when we build financial web applications:</p>
+<table class="blog-table"><thead><tr><th>Design rule</th><th>What it prevents</th></tr></thead><tbody>
+<tr><td>One ledger of record; every report reads from it, not from copies</td><td>Totals that drift because each copy was refreshed at a different time</td></tr>
+<tr><td>Every transaction carries named dates (document, posting, created), and every report states which one it uses</td><td>Date-basis gaps like the $12,600 in the example</td></tr>
+<tr><td>Closed periods are locked; corrections go into the next open period with a reason</td><td>Last month's figures changing after the report was sent</td></tr>
+<tr><td>Each figure has one written definition, held in code and shown on the report</td><td>"Revenue" meaning three different things in three meetings</td></tr>
+<tr><td>One rounding policy implemented once; money stored as decimals</td><td>Cent differences and floating-point drift</td></tr>
+<tr><td>Exchange rate, source and date stored with each conversion</td><td>Currency gaps nobody can reproduce</td></tr>
+<tr><td>Integrations keyed on a unique external ID that refuse duplicates and show failed records to finance</td><td>Silent gaps and double counting from syncs</td></tr>
+<tr><td>Every report prints its run time, data cut-off and filters</td><td>Arguments about which version of a report someone was reading</td></tr>
+<tr><td>A daily automated check of counts and totals between source systems and the ledger</td><td>Gaps found at month-end instead of on the day they appear</td></tr>
+</tbody></table>
+<p>None of these is exotic. They are cheap at design time and expensive to retrofit, which is the theme of our article on <a href="/blog/how-to-avoid-technical-debt-in-custom-web-software">avoiding technical debt in custom web software</a>. An audit trail ties them together: when a figure changes, the system should show who changed it, when and why. We cover those controls in <a href="/blog/custom-software-for-financial-services-compliance-and-growth">custom software for financial services</a>.</p>`
+      },
+      {
+        heading: "A five-minute month-end check",
+        html: `<ul>
+<li>Every report in the management pack shows its run time, data cut-off and filters.</li>
+<li>Record counts match on both sides of every integration for the month.</li>
+<li>No drafts, unposted documents or failed sync records are left for the period.</li>
+<li>Last month's reconciling items are cleared, or carried forward with a reason.</li>
+<li>The period is locked once the figures are signed off.</li>
+</ul>`
+      },
+      {
+        heading: "Fix the process or replace the software?",
+        html: `<table class="blog-table"><thead><tr><th>If the gaps come mainly from</th><th>Start with</th></tr></thead><tbody>
+<tr><td>Date fields, definitions and filters</td><td>A one-page glossary of figures and a header on every report; no new software needed</td></tr>
+<tr><td>Copying and pasting between spreadsheets</td><td>Automating the exports and imports, or moving the workbook into a web application; see <a href="/excel-to-web-app-development">Excel to web app development</a></td></tr>
+<tr><td>Failed or late integrations</td><td>Fixing the integration: unique IDs, retries and a visible error queue</td></tr>
+<tr><td>Several systems holding the same transactions, an ageing desktop system, or no audit trail</td><td>A financial web application built around one ledger of record</td></tr>
+</tbody></table>
+<p>Signs that you need software rather than a tidier process:</p>
+<ul>
+<li>The month-end close waits on someone reconciling reports by hand.</li>
+<li>Two or more systems hold the same transactions and neither is clearly the master.</li>
+<li>Nobody can say what a report showed on the day it was sent.</li>
+<li>Figures pass through several workbooks before they reach management.</li>
+<li>A changed figure cannot be traced to a person and a reason.</li>
+</ul>`
+      },
+      {
+        heading: "How QllmSoft builds finance software that reconciles",
+        html: `<p>QllmSoft has delivered more than 100 software projects since 2015, including finance and audit systems built on ASP.NET, C# and SQL Server. One example is an integrated investment advisory platform for a Canadian client, with a portfolio analyser, retirement forecasts, a USD-to-CAD stocks calculator with Excel export, employee management and audit trails; the <a href="/projects/financial-management-system">case study</a> lists its features. The design rules above are where we start on every finance build.</p>
+<p>If your reports disagree every month and the ladder keeps finding the same causes, that is a design problem, and design problems can be fixed. See our <a href="/finance-management-system">finance management software</a> and <a href="/custom-software-development-services">custom software development</a> pages, or <a href="/contact">ask for a free estimate</a>.</p>`
       }
     ]
   },

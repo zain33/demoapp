@@ -16,7 +16,7 @@ const SERVICE_FOR_PROJECT = {
   "biometric-attendance-management-system": { to: "/payroll-software-development-pakistan", label: "payroll software development", text: "Need attendance data that flows straight into payroll without a spreadsheet in between?" },
   "human-resource-management-system": { to: "/custom-software-development-services", label: "custom software development", text: "Need an HR platform built around your own positions, grades and approval chain?" },
   "payroll-management-system": { to: "/payroll-software-development-pakistan", label: "payroll software development", text: "Running payroll across branches, grades and deductions that off-the-shelf tools get wrong?" },
-  "financial-management-system": { to: "/finance-management-system", label: "finance management software development", text: "Need budgets, approvals and reports in one finance system instead of five spreadsheets?" },
+  "financial-management-system": { to: "/finance-management-system", label: "finance management software development", text: "Need portfolio, retirement, staff and audit records in one advisory or finance system instead of five spreadsheets?" },
   "logistics-fleet-management-system": { to: "/web-application-development-services", label: "web application development", text: "Need shipments, stock and carrier data in one web application your whole team can use?" },
   "inventory-management-system": { to: "/inventory-management-software-pakistan", label: "inventory management software", text: "Need stock you can trace by location, unit and batch instead of a sheet nobody trusts?" },
 };
@@ -116,6 +116,15 @@ const ProjectDetails = () => {
                   <p className="paragraph">
                     When planning a new carrier integration, consult Microsoft's <a href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/http-requests" target="_blank" rel="noopener noreferrer">ASP.NET Core HTTP client guidance</a> alongside the carrier's API documentation. Authentication, timeouts and duplicate-request handling need agreement for each integration; this is planning guidance rather than a claim about this project's implementation.
                   </p>
+                )}
+                {project.liveSite && (
+                  <>
+                    <h3>See it live</h3>
+                    <p className="paragraph">
+                      {project.liveSite.text}{" "}
+                      <a href={project.liveSite.url} target="_blank" rel="noopener noreferrer">{project.liveSite.label}</a>.
+                    </p>
+                  </>
                 )}
                 {project.productUrl && (
                   <>

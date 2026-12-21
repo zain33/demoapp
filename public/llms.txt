@@ -82,6 +82,7 @@
 - [Biometric attendance management system](https://qllmsoft.com/projects/biometric-attendance-management-system)
 - [Payroll management system](https://qllmsoft.com/projects/payroll-management-system)
 - [Inventory management system](https://qllmsoft.com/projects/inventory-management-system)
+- [Investment advisory and financial management platform](https://qllmsoft.com/projects/financial-management-system): live, subscription-based platform built for a Canadian advisory client, with portfolio analyser, retirement forecast, stocks calculator (USD to CAD, Excel export), employee management and audit trails. Guide: https://qllmsoft.com/blog/investment-advisory-platform-development-guide
 - [All projects](https://qllmsoft.com/projects)
 
 ## Optional
