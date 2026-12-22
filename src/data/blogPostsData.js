@@ -68,6 +68,8 @@ import reportsMatchHero from '../assets/Blog_Imgs/financial-reports-dont-match-h
 import reportsGapWaterfall from '../assets/Blog_Imgs/financial-reports-gap-waterfall.webp';
 import twaMarketingCover from '../assets/Blog_Imgs/how-to-market-a-construction-company-online-cover.webp';
 import twaChannelsPin from '../assets/Blog_Imgs/how-to-market-a-construction-company-online-channels.webp';
+import cpcxMainHall from '../assets/Blog_Imgs/cpcx-2026-main-hall.webp';
+import cpcxPanelSession from '../assets/Blog_Imgs/cpcx-2026-panel-session.webp';
 
 
  
@@ -6519,6 +6521,155 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
       {
         heading: "Plan yours with us",
         html: `<p>QllmSoft looks after the website, social media, local search and advertising side of TWA’s business as one plan. If you would like the same view of yours, see our <a href="/digital-marketing-services">digital marketing services</a> or <a href="/contact#quote">get a free estimate</a>.</p>`
+      }
+    ]
+  },
+
+  "qllmsoft-at-cpcx-2026-connected-pakistan-conference": {
+    author: "ali-ilyas",
+    title: "QllmSoft Founder Zain Ul Abedin at CPCX 2026, the 10th Connected Pakistan Conference",
+    seoTitle: "QllmSoft at CPCX 2026: Connected Pakistan Conference Recap",
+    description: "QllmSoft founder Zain Ul Abedin at CPCX 2026 in Islamabad, 18 to 20 December: the speakers he heard, the themes he followed and why we step away to learn.",
+    canonicalUrl: `${BLOG_BASE}/qllmsoft-at-cpcx-2026-connected-pakistan-conference`,
+    category: "Company News",
+    date: "December 22, 2026",
+    dateModified: "December 22, 2026",
+    updatedISO: "2026-12-22T12:00:00+05:00",
+    readTime: "4 min read",
+    image: cpcxMainHall,
+    imageMeta: {
+      alt: "The main hall at CPCX 2026 in Islamabad, with a speaker on stage in front of a large screen",
+      caption: "The main hall at CPCX 2026, Pak-China Friendship Centre, Islamabad.",
+      width: 1040,
+      height: 585
+    },
+    secondaryImage: cpcxPanelSession,
+    secondaryImageMeta: {
+      alt: "A panel session at CPCX 2026, with a speaker addressing the audience and panellists seated beside him",
+      caption: "One of the panel sessions at CPCX 2026."
+    },
+    schemas: [
+      breadcrumb("qllmsoft-at-cpcx-2026-connected-pakistan-conference", "QllmSoft at CPCX 2026"),
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "QllmSoft Founder Zain Ul Abedin at CPCX 2026, the 10th Connected Pakistan Conference",
+        "description": "QllmSoft founder and CEO Zain Ul Abedin attended CPCX 2026, the 10th Connected Pakistan Conference & Expo in Islamabad, 18 to 20 December 2026.",
+        "image": [cpcxMainHall, cpcxPanelSession, `${SITE_URL}/blog-images/cpcx-2026-expo.webp`],
+        "datePublished": "2026-12-22T12:00:00+05:00",
+        "dateModified": "2026-12-22T12:00:00+05:00",
+        "author": articleAuthorSchema("ali-ilyas"),
+        "publisher": publisherSchema,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": `${BLOG_BASE}/qllmsoft-at-cpcx-2026-connected-pakistan-conference` },
+        "about": {
+          "@type": "Event",
+          "name": "CPCX 2026: 10th Connected Pakistan Conference & Expo",
+          "startDate": "2026-12-18",
+          "endDate": "2026-12-20",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@type": "Place",
+            "name": "Pak-China Friendship Centre",
+            "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" }
+          },
+          "url": "https://cpc.com.pk/"
+        },
+        "mentions": [
+          { "@type": "Person", "name": "Zain Ul Abedin", "jobTitle": "Founder & CEO", "url": `${SITE_URL}/author/zain-ul-abedin`, "worksFor": { "@type": "Organization", "name": SITE_NAME, "url": SITE_URL } },
+          { "@type": "Person", "name": "Hisham Sarwar", "jobTitle": "CEO, Innovista Pakistan" },
+          { "@type": "Person", "name": "Saqib Azhar", "jobTitle": "CEO, Enablers" },
+          { "@type": "Person", "name": "Tanveer Nandla", "jobTitle": "CEO, iSkills" },
+          { "@type": "Person", "name": "Irfan Malik", "jobTitle": "Founder & CEO, Xeven Solutions & Covis AI" }
+        ]
+      }
+    ],
+    internalLinks: [
+      int("/about", "About QllmSoft"),
+      int("/author/zain-ul-abedin", "Zain Ul Abedin, Founder & CEO"),
+      int("/ai-document-management-software", "QllmDocs: AI Document Management"),
+      int("/ecommerce-development-services", "E-commerce Development Services"),
+      int("/digital-marketing-services", "Digital Marketing Services"),
+      int("/blog/how-to-market-a-construction-company-online", "How to Market a Construction Company Online")
+    ],
+    externalLinks: [
+      { href: "https://cpc.com.pk/", label: "CPCX 2026: official website" },
+      { href: "https://cpc.com.pk/speakers/", label: "CPCX 2026: speakers" },
+      { href: "https://connectedpakistan.pk/connected-pakistan-conference/", label: "Connected Pakistan Conference: past editions" },
+      { href: "https://www.facebook.com/share/p/1GgvxCceT2/", label: "Zain Ul Abedin's CPCX 2026 post on Facebook" }
+    ],
+    summary: "QllmSoft founder and CEO Zain Ul Abedin attended CPCX 2026, the 10th Connected Pakistan Conference & Expo, held from 18 to 20 December 2026 at the Pak-China Friendship Centre in Islamabad. He caught up with Hisham Sarwar, heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik, and followed three themes most closely: AI, e-commerce and agency growth.",
+    keyTakeaways: [
+      "CPCX 2026 was the 10th edition of the Connected Pakistan Conference & Expo: three days in Islamabad, 18 to 20 December 2026.",
+      "Zain heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik, and caught up with Hisham Sarwar.",
+      "The themes he followed most closely were AI, e-commerce and agency growth, the same three areas QllmSoft works in for clients.",
+      "His view: for an IT agency owner, stepping out of daily delivery to listen, learn and connect is always worth it."
+    ],
+    faqs: [
+      {
+        "q": "What is CPCX?",
+        "a": "CPCX is the Connected Pakistan Conference & Expo, a technology conference and expo in Pakistan. Its 10th edition, CPCX 2026, ran for three days with conference sessions, workshops, awards and an expo. The organiser reports more than 70,000 attendees across its nine earlier editions."
+      },
+      {
+        "q": "When and where was CPCX 2026 held?",
+        "a": "From 18 to 20 December 2026, 11 AM to 8 PM each day, at the Pak-China Friendship Centre in Islamabad."
+      },
+      {
+        "q": "Who from QllmSoft attended CPCX 2026?",
+        "a": "QllmSoft founder and CEO Zain Ul Abedin. He caught up with Hisham Sarwar and heard sessions from speakers including Saqib Azhar, Tanveer Nandla and Irfan Malik."
+      },
+      {
+        "q": "What does QllmSoft do?",
+        "a": "QllmSoft is a software development company founded in 2015 and based in Lalamusa, Gujrat district, Pakistan. It builds business software, web applications, websites, mobile apps, APIs and AI features, runs digital marketing for businesses, and has delivered more than 100 projects for clients in the US, UK, UAE, Saudi Arabia and Jordan."
+      }
+    ],
+    sections: [
+      {
+        heading: "Three days at the Connected Pakistan Conference",
+        html: `<p>On the weekend of 18 to 20 December 2026, QllmSoft founder and CEO Zain Ul Abedin was in Islamabad for CPCX 2026, the 10th Connected Pakistan Conference &amp; Expo. The event brought founders, CEOs, investors, freelancers, professionals and creators together at the Pak-China Friendship Centre.</p>
+<p>His own summary, posted after the weekend, was short: “great energy and even better conversations.”</p>`
+      },
+      {
+        heading: "CPCX 2026 at a glance",
+        html: `<table class="blog-table"><thead><tr><th>Detail</th><th>CPCX 2026</th></tr></thead><tbody>
+<tr><td>Full name</td><td>10th Connected Pakistan Conference &amp; Expo</td></tr>
+<tr><td>Dates</td><td>18 to 20 December 2026, 11 AM to 8 PM each day</td></tr>
+<tr><td>Venue</td><td>Pak-China Friendship Centre, Islamabad</td></tr>
+<tr><td>Format</td><td>Conference sessions, workshops, awards and an expo, plus a family food festival, qawwali and music nights and networking dinners</td></tr>
+<tr><td>Reach so far</td><td>More than 70,000 attendees across nine earlier editions, according to the organiser</td></tr>
+</tbody></table>
+<p>Details are from the <a href="https://cpc.com.pk/" target="_blank" rel="noopener noreferrer">official CPCX website</a> and the organiser's <a href="https://connectedpakistan.pk/connected-pakistan-conference/" target="_blank" rel="noopener noreferrer">Connected Pakistan Conference page</a>.</p>`
+      },
+      {
+        heading: "Who Zain heard and met",
+        html: `<p>Zain caught up with Hisham Sarwar and heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik.</p>
+<table class="blog-table"><thead><tr><th>Speaker</th><th>Role, as listed by CPCX</th><th>At CPCX 2026</th></tr></thead><tbody>
+<tr><td>Hisham Sarwar</td><td>CEO, Innovista Pakistan</td><td>Caught up in person</td></tr>
+<tr><td>Saqib Azhar</td><td>CEO, Enablers</td><td>Heard his session</td></tr>
+<tr><td>Tanveer Nandla</td><td>CEO, iSkills</td><td>Heard his session</td></tr>
+<tr><td>Irfan Malik</td><td>Founder &amp; CEO, Xeven Solutions &amp; Covis AI</td><td>Heard his session</td></tr>
+</tbody></table>
+<p>Roles are taken from the <a href="https://cpc.com.pk/speakers/" target="_blank" rel="noopener noreferrer">CPCX 2026 speakers page</a>.</p>
+<figure style="margin:24px auto;max-width:480px;"><img src="/blog-images/cpcx-2026-expo.webp" alt="Two attendees in front of exhibitor stands at the CPCX 2026 expo in Islamabad" width="480" height="636" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /><figcaption style="font-size:0.9rem;color:#555;text-align:center;margin-top:8px;">Between sessions at the CPCX 2026 expo.</figcaption></figure>`
+      },
+      {
+        heading: "Three themes: AI, e-commerce and agency growth",
+        html: `<p>Zain came away with practical insights on where three areas are heading next: AI, e-commerce and agency growth. They are also the three areas QllmSoft works in every day, so here is how each one connects to our work.</p>
+<h3>AI</h3>
+<p>We add AI features to business software where they remove repetitive work, and we build and run our own AI document management product, <a href="/ai-document-management-software">QllmDocs</a>. For more on client projects, see our <a href="/ai-powered-software-solutions">AI-powered software solutions</a>.</p>
+<h3>E-commerce</h3>
+<p>We build online stores for businesses that sell directly to customers, from standard shops to custom builds. E-commerce websites start from $1,200; our <a href="/ecommerce-development-services">e-commerce development services</a> page explains what is included.</p>
+<h3>Agency growth</h3>
+<p>QllmSoft runs digital marketing alongside development. For local businesses we look after the website, social media, local search and ads as one plan. Our <a href="/blog/how-to-market-a-construction-company-online">construction company example</a> shows how that works for a builder in Lalamusa and Gujrat.</p>`
+      },
+      {
+        heading: "Why an agency owner steps away from delivery",
+        html: `<blockquote><p>“As an IT agency owner, stepping out of daily delivery to listen, learn, and connect with people building in Pakistan's tech space is always worth it.”</p><p>Zain Ul Abedin, Founder &amp; CEO, QllmSoft</p></blockquote>
+<p>QllmSoft has built software from Lalamusa since 2015 and has delivered more than 100 projects for clients in the US, UK, UAE, Saudi Arabia and Jordan. Events like CPCX are where we meet the rest of Pakistan's tech community in person. In October 2026, a member of our digital marketing team volunteered as a trainer at the <a href="/blog/qllmsoft-at-banoqabil-graduation">BanoQabil graduation</a>.</p>`
+      },
+      {
+        heading: "Met Zain at CPCX?",
+        html: `<p>If you met Zain at CPCX, or want to talk about software, AI features, an online store or marketing, <a href="https://calendly.com/qllmsoft/30min" target="_blank" rel="noopener noreferrer">book a 30-minute call</a> or message us on <a href="https://wa.me/923348229288" target="_blank" rel="noopener noreferrer">WhatsApp at +92 334 8229288</a>. You can also browse <a href="/services">all our services</a>.</p>`
       }
     ]
   },

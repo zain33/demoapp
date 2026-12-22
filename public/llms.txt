@@ -86,6 +86,10 @@
 - [Investment advisory and financial management platform](https://qllmsoft.com/projects/financial-management-system): live, subscription-based platform built for a Canadian advisory client, with portfolio analyser, retirement forecast, stocks calculator (USD to CAD, Excel export), employee management and audit trails. Guide: https://qllmsoft.com/blog/investment-advisory-platform-development-guide
 - [All projects](https://qllmsoft.com/projects)
 
+## Industry activity
+
+- [QllmSoft at CPCX 2026](https://qllmsoft.com/blog/qllmsoft-at-cpcx-2026-connected-pakistan-conference): founder and CEO Zain Ul Abedin attended the 10th Connected Pakistan Conference & Expo, Pak-China Friendship Centre, Islamabad, 18 to 20 December 2026.
+
 ## Optional
 
 - [Blog](https://qllmsoft.com/blog)
