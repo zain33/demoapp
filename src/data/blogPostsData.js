@@ -66,6 +66,8 @@ import dotnetUpgradePhases from '../assets/Blog_Imgs/dotnet-upgrade-five-phases.
 import advisoryPlatformImg from '../assets/FinancialManagement.jpg';
 import reportsMatchHero from '../assets/Blog_Imgs/financial-reports-dont-match-hero.webp';
 import reportsGapWaterfall from '../assets/Blog_Imgs/financial-reports-gap-waterfall.webp';
+import twaMarketingCover from '../assets/Blog_Imgs/how-to-market-a-construction-company-online-cover.webp';
+import twaChannelsPin from '../assets/Blog_Imgs/how-to-market-a-construction-company-online-channels.webp';
 
 
  
@@ -6367,6 +6369,159 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
     ]
   },
 
+  "how-to-market-a-construction-company-online": {
+    author: "ali-ilyas",
+    title: "How to Market a Construction Company Online: What We Do for a Real Builder",
+    seoTitle: "How to Market a Construction Company Online: Real Example",
+    description: "A 90-day plan for builders, with the job each channel should do and lessons from a construction company we work with.",
+    canonicalUrl: `${BLOG_BASE}/how-to-market-a-construction-company-online`,
+    category: "Digital Marketing",
+    date: "December 22, 2026",
+    dateModified: "December 22, 2026",
+    updatedISO: "2026-12-22T10:00:00+05:00",
+    readTime: "6 min read",
+    image: twaMarketingCover,
+    imageMeta: {
+      alt: "Give every marketing channel one job: search gets you found, social proves the work, ads create bursts and WhatsApp takes the conversation",
+      caption: "Client work: The Walls Architect & Builders, Pakistan.",
+      width: 1200,
+      height: 675
+    },
+    secondaryImage: twaChannelsPin,
+    secondaryImageMeta: {
+      alt: "QllmSoft client work for The Walls Architect & Builders: give every marketing channel one job",
+      caption: "One channel, one job: how we organise the marketing for The Walls Architect & Builders."
+    },
+    schemas: [
+      breadcrumb("how-to-market-a-construction-company-online", "How to Market a Construction Company Online"),
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "How to Market a Construction Company Online: What We Do for a Real Builder",
+        "description": "A 90-day marketing plan for builders, the one job each channel should do, and lessons from QllmSoft's work for The Walls Architect & Builders in Pakistan.",
+        "image": [twaMarketingCover, twaChannelsPin],
+        "datePublished": "2026-12-22T10:00:00+05:00",
+        "dateModified": "2026-12-22T10:00:00+05:00",
+        "author": articleAuthorSchema("ali-ilyas"),
+        "publisher": publisherSchema,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": `${BLOG_BASE}/how-to-market-a-construction-company-online` }
+      }
+    ],
+    internalLinks: [
+      int("/digital-marketing-services", "Digital Marketing Services"),
+      int("/whatsapp-marketing-services-pakistan", "WhatsApp Marketing Services in Pakistan"),
+      int("/real-estate-lead-generation-pakistan", "Real Estate Lead Generation in Pakistan"),
+      int("/website-development-services", "Website Development Services")
+    ],
+    externalLinks: [
+      { href: "https://support.google.com/business/answer/2911778?hl=en", label: "Google Business Profile Help: Add or claim your Business Profile" },
+      { href: "https://support.google.com/business/answer/3038177?hl=en", label: "Google: Guidelines for representing your business on Google" },
+      { href: "https://business.whatsapp.com/products/ads-that-click-to-whatsapp", label: "WhatsApp Business: Ads that click to WhatsApp" }
+    ],
+    summary: "Give each channel one job and connect them. Your website and Google listing catch people who are already looking for a builder. Social media lets them check your work. Paid ads create short bursts of attention. A phone call or WhatsApp chat turns that attention into a site visit. Most construction marketing goes wrong when one channel is asked to do all four jobs.",
+    keyTakeaways: [
+      "Website and Google catch people already looking for a builder, social media proves you finish what you start, ads create short bursts and WhatsApp or a call turns interest into a site visit.",
+      "If you can only afford two channels, start with the Google listing and a simple website.",
+      "Paid reach is rented. Use campaign weeks to build what stays: your website, Google reviews, project photos and list of past inquiries.",
+      "TWA's WhatsApp campaign, started on 21 December 2026, showed 49 conversations at Rs14.01 each by the next day, 47 of them with new contacts.",
+      "A slow reply wastes more money than a poor advert. Judge results by inquiries, site visits, quotes and jobs won, not views."
+    ],
+    faqs: [
+      {
+        "q": "How much should a small construction company spend on marketing?",
+        "a": "Start from the value of a job. Work out the profit on a typical project, then decide how much of it you would pay to win one more. Test with an amount you can afford to lose, and increase it only when you can trace inquiries back to it."
+      },
+      {
+        "q": "Should I start with SEO or ads?",
+        "a": "Do the free foundations first: your Google listing, reviews and clear website pages. Use ads when you need work soon and someone is ready to answer. SEO takes longer, but it does not stop the day you pause spending."
+      },
+      {
+        "q": "Which social platform is best for builders?",
+        "a": "Use the one your clients already use, and the one you can keep up. For homeowners that is often Facebook or Instagram. Commercial builders usually have more reason to be on LinkedIn."
+      },
+      {
+        "q": "Can I do this without an agency?",
+        "a": "Yes. Site photos, reviews and quick replies are best done by you anyway. An agency helps with website work, ad management, design and the discipline of posting when you are busy."
+      }
+    ],
+    sections: [
+      {
+        heading: "The example: The Walls Architect & Builders",
+        html: `<p>This is how we organise the work for The Walls Architect &amp; Builders (TWA), an architecture, construction and real estate business serving Lalamusa and Gujrat in Pakistan. The client is local, but the problem is the same in Leeds, Houston or Dubai: people are about to spend a very large sum with a company they have never met.</p>`
+      },
+      {
+        heading: "Why builders need a different plan",
+        html: `<p>Nobody buys a house extension on impulse. A homeowner may save your page in March, ask a relative in May and call in September. Three things follow from that.</p>
+<ul>
+<li><strong>Trust comes before price.</strong> Clients want to see finished work, work in progress and a real person who answers.</li>
+<li><strong>The area is small.</strong> Most builders work within a drive of their office, so ten thousand views from another region are worth nothing.</li>
+<li><strong>Few jobs matter a lot.</strong> You do not need hundreds of leads. You need a handful of good conversations with people who have land, a budget and a date.</li>
+</ul>
+<p>Judge every tactic below against those three facts.</p>`
+      },
+      {
+        heading: "What each channel is for",
+        html: `<table class="blog-table"><thead><tr><th>Channel</th><th>Its one job</th><th>What we handle for TWA</th><th>What to measure</th></tr></thead><tbody>
+<tr><td>Website</td><td>Answer questions and prove you are real</td><td>Upgrades, content updates and improvements</td><td>Calls, forms and chats started</td></tr>
+<tr><td>Local SEO and Google Business Profile</td><td>Appear when someone nearby searches</td><td>Visibility work for architect, builder and construction searches in Lalamusa and Gujrat</td><td>Calls, direction requests, search terms</td></tr>
+<tr><td>Facebook and Instagram</td><td>Show the work regularly</td><td>Content creation, design and regular posting</td><td>Saves, comments and messages</td></tr>
+<tr><td>Meta ads</td><td>Reach local people quickly</td><td>Campaigns designed to start WhatsApp inquiries</td><td>Cost per real conversation</td></tr>
+</tbody></table>
+<p>If you can only afford two of these, start with the Google listing and a simple website. They serve people who already want a builder. Social media and ads then have somewhere useful to send people.</p>`
+      },
+      {
+        heading: "What running TWA’s channels has taught us",
+        html: `<p>TWA’s ads have run in short campaigns, with quieter stretches between them. The pattern is easy to see. While a campaign is live, the page is busy. When it pauses, most of that attention goes with it.</p>
+<p>That is not a fault in the ads. It is how advertising works, and it is the most useful lesson we can pass on: <strong>paid reach is rented</strong>. What stays with you is your website, your Google reviews, your project photos and your list of past inquiries. Use the busy weeks to build up those things.</p>
+<p>The regular posts do a slower job. For TWA we have designed plot-for-sale posts, 3D front elevation carousels and an Urdu site guide on three common roof slab mistakes. A post like that guide does not shout “hire us”. It shows a homeowner that the company knows what goes wrong on site and how to prevent it.</p>
+<p>Ads still have a clear job. On 21 December 2026 we started a new WhatsApp campaign for TWA. By the next day, its early results showed 49 conversations at Rs14.01 each (Pakistani rupees), 47 of them with new contacts. Those are conversations, not signed projects, but they are far closer to a site visit than a view is.</p>`
+      },
+      {
+        heading: "A 90-day plan for a small construction company",
+        html: `<h3>Days 1 to 30: fix the foundations</h3>
+<ol>
+<li>Write down your services in the words clients use. “House construction with materials” is clearer than “turnkey solutions”.</li>
+<li>Claim and complete your Google Business Profile.</li>
+<li>Make sure your website shows what you build, where you work, real projects and one clear way to get in touch.</li>
+<li>Photograph every active site. Take the same angle each week so you can show progress later.</li>
+</ol>
+<h3>Days 31 to 60: build the proof</h3>
+<ol>
+<li>Publish one project page per finished job: the brief, the plot size, the problem, the solution and the photos.</li>
+<li>Ask recent clients for an honest Google review while the job is still fresh.</li>
+<li>Post two or three times a week. Mix finished work, site progress and answers to common questions.</li>
+<li>Create one page for each main service and area.</li>
+</ol>
+<h3>Days 61 to 90: add paid reach</h3>
+<ol>
+<li>Advertise one offer to one area. A free plot visit is easier to respond to than “quality construction”.</li>
+<li>Send people to a chat or a form that somebody checks all day.</li>
+<li>Write down every inquiry: name, area, job type, budget range and outcome.</li>
+<li>At the end of the month, compare the cost with the number of real conversations.</li>
+</ol>`
+      },
+      {
+        heading: "The mistake that wastes the most money",
+        html: `<p>It is not a poor advert. It is a slow reply. Before you raise your budget, ask a friend to message your business on a busy afternoon and time the answer. If it takes until the next day, you are paying to introduce clients to a competitor who replies faster.</p>
+<p>Decide who answers, what they ask first and what happens when they are on site. That costs nothing, and it improves the return on everything else.</p>`
+      },
+      {
+        heading: "How to know whether it is working",
+        html: `<p>Views and followers tell you whether you are visible. They do not tell you whether you are winning work. Each month, count:</p>
+<ul>
+<li>new inquiries, by channel</li>
+<li>inquiries that fit your area and job size</li>
+<li>site visits or meetings booked</li>
+<li>quotes sent and jobs won</li>
+</ul>
+<p>A notebook is enough at first. Ask every caller, “How did you find us?” and write the answer down.</p>`
+      },
+      {
+        heading: "Plan yours with us",
+        html: `<p>QllmSoft looks after the website, social media, local search and advertising side of TWA’s business as one plan. If you would like the same view of yours, see our <a href="/digital-marketing-services">digital marketing services</a> or <a href="/contact#quote">get a free estimate</a>.</p>`
+      }
+    ]
+  },
 
 };
 
