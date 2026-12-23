@@ -1,5 +1,6 @@
 /**
- * Upload only what changed, in a safe order.
+ * Plan B: upload only what changed, by hand in FileZilla.
+ * Normally use npm run deploy, which uploads by itself and uses this file's functions.
  *
  *   npm run build
  *   npm run deploy:package     -> deploy-upload/ holds only new or changed files
@@ -24,7 +25,8 @@ const https = require("https");
 const root = path.resolve(__dirname, "..");
 const build = path.join(root, "build");
 const outDir = path.join(root, "deploy-upload");
-const recordFile = path.join(root, ".deploy", "last-deployed.json");
+const stateDir = process.env.DEPLOY_STATE_DIR || path.join(root, ".deploy");
+const recordFile = path.join(stateDir, "last-deployed.json");
 const SITE = "https://qllmsoft.com";
 const args = new Set(process.argv.slice(2));
 
@@ -100,55 +102,73 @@ async function mapLimit(items, limit, fn) {
   return out;
 }
 
-async function main() {
+// Record the current build as what is live on the server.
+function recordDeployed(files = listBuild()) {
+  const record = { deployedAt: new Date().toISOString(), files: {} };
+  for (const [rel, full] of Object.entries(files)) record.files[rel] = sha1(fs.readFileSync(full));
+  fs.mkdirSync(path.dirname(recordFile), { recursive: true });
+  fs.writeFileSync(recordFile, JSON.stringify(record, null, 1));
+  return Object.keys(record.files).length;
+}
+
+// Which build files differ from what is live?
+async function findChanges({ compareLive = false, onLiveCheck } = {}) {
   if (!fs.existsSync(build)) throw new Error("No build folder. Run npm run build first.");
   const files = listBuild();
-
-  if (args.has("--done")) {
-    const record = { deployedAt: new Date().toISOString(), files: {} };
-    for (const [rel, full] of Object.entries(files)) record.files[rel] = sha1(fs.readFileSync(full));
-    fs.mkdirSync(path.dirname(recordFile), { recursive: true });
-    fs.writeFileSync(recordFile, JSON.stringify(record, null, 1));
-    console.log(`Recorded ${Object.keys(record.files).length} files as live. Next time only changes are packaged.`);
-    return;
-  }
-
-  const useLive = args.has("--compare-live") || !fs.existsSync(recordFile);
+  const useLive = compareLive || !fs.existsSync(recordFile);
   const record = useLive ? null : JSON.parse(fs.readFileSync(recordFile, "utf8"));
   const rels = Object.keys(files).sort();
   let changed;
-
   if (useLive) {
-    console.log(`Comparing ${rels.length} files with ${SITE} (first run, takes a minute)...`);
+    if (onLiveCheck) onLiveCheck(rels.length);
     const live = await mapLimit(rels, 8, (rel) => isLive(rel, files[rel]));
     changed = rels.filter((rel, i) => !live[i]);
   } else {
     changed = rels.filter((rel) => record.files[rel] !== sha1(fs.readFileSync(files[rel])));
   }
+  const gone = record ? Object.keys(record.files).filter((rel) => !files[rel]) : [];
+  const bytes = changed.reduce((n, rel) => n + fs.statSync(files[rel]).size, 0);
+  return {
+    files,
+    total: rels.length,
+    changed,
+    first: changed.filter((r) => !isSecond(r)),
+    second: changed.filter(isSecond),
+    gonePages: gone.filter(isSecond),
+    goneAssets: gone.filter((rel) => !isSecond(rel)),
+    bytes,
+    lastDeployedAt: record ? record.deployedAt : null,
+  };
+}
+
+async function main() {
+  if (args.has("--done")) {
+    if (!fs.existsSync(build)) throw new Error("No build folder. Run npm run build first.");
+    console.log(`Recorded ${recordDeployed()} files as live. Next time only changes are packaged.`);
+    return;
+  }
+
+  const ch = await findChanges({
+    compareLive: args.has("--compare-live"),
+    onLiveCheck: (n) => console.log(`Comparing ${n} files with ${SITE} (first run, takes a minute)...`),
+  });
+  const { files, changed, gonePages, goneAssets, bytes } = ch;
 
   fs.rmSync(outDir, { recursive: true, force: true });
-  let bytes = 0;
   for (const rel of changed) {
     const dest = path.join(outDir, isSecond(rel) ? "2-upload-second" : "1-upload-first", ...rel.split("/"));
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     fs.copyFileSync(files[rel], dest);
-    bytes += fs.statSync(files[rel]).size;
   }
-
-  // Files that were live before but are not in this build.
-  const gone = record ? Object.keys(record.files).filter((rel) => !files[rel]) : [];
-  const gonePages = gone.filter(isSecond);
-  const goneAssets = gone.filter((rel) => !isSecond(rel));
-  const first = changed.filter((r) => !isSecond(r)).length;
-  const second = changed.length - first;
 
   const lines = [
     `Deploy package made ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC`,
-    `${changed.length} of ${rels.length} files changed (${(bytes / 1024 / 1024).toFixed(1)} MB).`,
+    `${changed.length} of ${ch.total} files changed (${(bytes / 1024 / 1024).toFixed(1)} MB).`,
     "",
+    "Easier: npm run deploy uploads all of this for you. To upload by hand instead:",
     "In FileZilla, open the site root on the server (the folder that holds index.html and web.config).",
-    `1. Upload everything INSIDE 1-upload-first (${first} files). Choose "Overwrite" if asked.`,
-    `2. Then upload everything INSIDE 2-upload-second (${second} files). Choose "Overwrite" if asked.`,
+    `1. Upload everything INSIDE 1-upload-first (${ch.first.length} files). Choose "Overwrite" if asked.`,
+    `2. Then upload everything INSIDE 2-upload-second (${ch.second.length} files). Choose "Overwrite" if asked.`,
     "3. Back in VS Code, run: npm run deploy:done",
     "",
   ];
@@ -163,8 +183,7 @@ async function main() {
     goneAssets.forEach((r) => lines.push(`   ${r}`));
     lines.push("");
   }
-  lines.push("Source maps (*.map) are no longer built. If static/js or static/css on the server still has");
-  lines.push(".map files, delete them: they expose the site's source code.");
+  lines.push("If static/js or static/css on the server has .map files, delete them: they expose the source code.");
 
   if (changed.length) {
     fs.mkdirSync(outDir, { recursive: true });
@@ -173,7 +192,11 @@ async function main() {
   console.log(changed.length ? lines.join("\n") : "Nothing changed since the last deploy. Nothing to upload.");
 }
 
-main().catch((e) => {
-  console.error(e.message);
-  process.exit(1);
-});
+module.exports = { SITE, build, outDir, listBuild, isSecond, liveUrl, request, sha1, findChanges, recordDeployed };
+
+if (require.main === module) {
+  main().catch((e) => {
+    console.error(e.message);
+    process.exit(1);
+  });
+}

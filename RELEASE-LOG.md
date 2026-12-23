@@ -1,6 +1,6 @@
 # Release log
 
-Newest first. One entry per upload. Give the date, what changed and the URLs it touched. See DEPLOY.md.
+Newest first. npm run deploy adds an entry for every upload. Write your own notes under "Next release" before you deploy.
 
 ## Next release (not uploaded yet)
 
@@ -8,7 +8,7 @@ Newest first. One entry per upload. Give the date, what changed and the URLs it 
 - /blog/qllmsoft-at-cpcx-2026-connected-pakistan-conference: added links to the LinkedIn post and to the LinkedIn profiles of Zain Ul Abedin and Hisham Sarwar.
 - Cost calculator and requirements checklist forms now send a `generate_lead` event to GA4.
 - /mobile-app-development: fixed the "cost guide" button. It linked to a "page not found" address instead of /blog/mobile-app-development-cost-in-pakistan.
-- Source maps (`.map` files) are no longer built. Delete any left on the server in `static/js` and `static/css`.
+- Source maps (`.map` files) are no longer built; they exposed the site's source code. npm run deploy removes the old ones from the server.
 
 ## 22 Dec 2026
 

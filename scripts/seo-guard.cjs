@@ -127,14 +127,8 @@ function redirectFor(route) {
   return merge ? merge.to : null;
 }
 
-if (!fs.existsSync(build)) {
-  console.log("SEO guard: no build folder, skipped.");
-  process.exit(0);
-}
-
-const current = collectPages();
-
-if (args.has("--accept") || !fs.existsSync(baselineFile)) {
+function accept() {
+  const current = collectPages();
   const saved = {};
   for (const [route, p] of Object.entries(current)) {
     const { text, ...rest } = p;
@@ -144,59 +138,89 @@ if (args.has("--accept") || !fs.existsSync(baselineFile)) {
     baselineFile,
     JSON.stringify({ acceptedAt: new Date().toISOString().slice(0, 10), pages: saved }, null, 1) + "\n"
   );
-  console.log(`SEO guard: baseline saved with ${Object.keys(saved).length} pages (seo-baseline.json). Commit it.`);
-  process.exit(0);
+  return Object.keys(saved).length;
 }
 
-const baseline = JSON.parse(fs.readFileSync(baselineFile, "utf8"));
-const before = baseline.pages;
-const attention = [];
-const info = [];
+// Compare the build with the baseline. Returns plain data; printing is up to the caller.
+function compare() {
+  const current = collectPages();
+  if (!fs.existsSync(baselineFile)) return { noBaseline: true, pageCount: Object.keys(current).length };
+  const baseline = JSON.parse(fs.readFileSync(baselineFile, "utf8"));
+  const before = baseline.pages;
+  const attention = [];
+  const info = [];
+  const textChanged = [];
 
-const added = Object.keys(current).filter((r) => !before[r]);
-const removed = Object.keys(before).filter((r) => !current[r]);
-let quietTextChanges = 0;
+  const added = Object.keys(current).filter((r) => !before[r]);
+  const removed = Object.keys(before)
+    .filter((r) => !current[r])
+    .map((route) => ({ route, target: redirectFor(route) }));
 
-for (const route of removed) {
-  const target = redirectFor(route);
-  if (target) info.push(`removed, redirected to ${target}: ${route}`);
-  else attention.push(`REMOVED with no redirect: ${route} (add a 301 in public/web.config or restore the page)`);
-}
+  for (const { route, target } of removed) {
+    if (target) info.push(`removed, redirected to ${target}: ${route}`);
+    else attention.push(`REMOVED with no redirect: ${route} (add a 301 in public/web.config or restore the page)`);
+  }
 
-for (const [route, now] of Object.entries(current)) {
-  const was = before[route];
-  if (!was) continue;
-  const isProtected = PROTECTED.has(route);
-  const tag = isProtected ? " [protected]" : "";
-  for (const field of ["title", "h1", "canonical", "robots"]) {
-    if ((was[field] || "") !== (now[field] || "")) {
-      attention.push(`${field} changed on ${route}${tag}\n      was: ${was[field] || "(none)"}\n      now: ${now[field] || "(none)"}`);
+  for (const [route, now] of Object.entries(current)) {
+    const was = before[route];
+    if (!was) continue;
+    const isProtected = PROTECTED.has(route);
+    const tag = isProtected ? " [protected]" : "";
+    for (const field of ["title", "h1", "canonical", "robots"]) {
+      if ((was[field] || "") !== (now[field] || "")) {
+        attention.push(`${field} changed on ${route}${tag}\n      was: ${was[field] || "(none)"}\n      now: ${now[field] || "(none)"}`);
+      }
+    }
+    if ((was.description || "") !== (now.description || "")) {
+      (isProtected ? attention : info).push(`description changed on ${route}${tag}`);
+    }
+    if (was.textHash !== now.textHash) {
+      textChanged.push(route);
+      if (isProtected && was.text) {
+        const sim = similarity(was.text, now.text);
+        const msg = `main text changed on ${route}${tag}: ${Math.round((1 - sim) * 100)}% different, ${was.words} -> ${now.words} words`;
+        (sim < 0.8 ? attention : info).push(msg);
+      }
     }
   }
-  if ((was.description || "") !== (now.description || "")) {
-    (isProtected ? attention : info).push(`description changed on ${route}${tag}`);
-  }
-  if (was.textHash !== now.textHash) {
-    if (isProtected && was.text) {
-      const sim = similarity(was.text, now.text);
-      const msg = `main text changed on ${route}${tag}: ${Math.round((1 - sim) * 100)}% different, ${was.words} -> ${now.words} words`;
-      (sim < 0.8 ? attention : info).push(msg);
-    } else {
-      quietTextChanges++;
-    }
-  }
+  return {
+    baselineDate: baseline.acceptedAt,
+    pageCount: Object.keys(current).length,
+    added,
+    removed,
+    textChanged,
+    attention,
+    info,
+    freezeUntil: protectedCfg.freezeUntil,
+  };
 }
 
-console.log(`\nSEO guard: ${Object.keys(current).length} pages compared with the baseline of ${baseline.acceptedAt}.`);
-if (added.length) console.log(`  New pages (${added.length}): ${added.join(", ")}`);
-for (const line of info) console.log(`  info: ${line}`);
-if (quietTextChanges) console.log(`  info: text changed on ${quietTextChanges} unprotected page(s) (normal after adding content)`);
-if (attention.length) {
-  console.log(`\n  ${attention.length} change(s) need a decision before you upload:`);
-  for (const line of attention) console.log(`  ! ${line}`);
-  console.log(`\n  Protected pages are frozen until ${protectedCfg.freezeUntil} (scripts/seo-protected.json).`);
-  console.log("  If every change above is intended, log it in RELEASE-LOG.md and run: npm run seo:accept\n");
-} else {
-  console.log("  No changes to existing titles, headings, URLs or protected pages. Safe to upload.\n");
+module.exports = { compare, accept, PROTECTED };
+
+if (require.main === module) {
+  if (process.env.SKIP_SEO_GUARD) process.exit(0);
+  if (!fs.existsSync(build)) {
+    console.log("SEO guard: no build folder, skipped.");
+    process.exit(0);
+  }
+  if (args.has("--accept") || !fs.existsSync(baselineFile)) {
+    const n = accept();
+    console.log(`SEO guard: baseline saved with ${n} pages (seo-baseline.json). Commit it.`);
+    process.exit(0);
+  }
+  const r = compare();
+  const quiet = r.textChanged.filter((route) => !PROTECTED.has(route)).length;
+  console.log(`\nSEO guard: ${r.pageCount} pages compared with the baseline of ${r.baselineDate}.`);
+  if (r.added.length) console.log(`  New pages (${r.added.length}): ${r.added.join(", ")}`);
+  for (const line of r.info) console.log(`  info: ${line}`);
+  if (quiet) console.log(`  info: text changed on ${quiet} page(s) (normal after adding content)`);
+  if (r.attention.length) {
+    console.log(`\n  ${r.attention.length} change(s) need a decision before you upload:`);
+    for (const line of r.attention) console.log(`  ! ${line}`);
+    console.log(`\n  Protected pages are frozen until ${r.freezeUntil} (scripts/seo-protected.json).`);
+    console.log("  npm run deploy will ask whether to publish them. Without it: npm run seo:accept\n");
+  } else {
+    console.log("  No changes to existing titles, headings, URLs or protected pages. Safe to upload.\n");
+  }
+  process.exit(args.has("--strict") && r.attention.length ? 1 : 0);
 }
-process.exit(args.has("--strict") && attention.length ? 1 : 0);
