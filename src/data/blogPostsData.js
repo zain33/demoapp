@@ -6576,8 +6576,8 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
           "url": "https://cpc.com.pk/"
         },
         "mentions": [
-          { "@type": "Person", "name": "Zain Ul Abedin", "jobTitle": "Founder & CEO", "url": `${SITE_URL}/author/zain-ul-abedin`, "worksFor": { "@type": "Organization", "name": SITE_NAME, "url": SITE_URL } },
-          { "@type": "Person", "name": "Hisham Sarwar", "jobTitle": "CEO, Innovista Pakistan" },
+          { "@type": "Person", "name": "Zain Ul Abedin", "jobTitle": "Founder & CEO", "url": `${SITE_URL}/author/zain-ul-abedin`, "sameAs": ["https://www.linkedin.com/in/zain-ul-abedin-b09a613b"], "worksFor": { "@type": "Organization", "name": SITE_NAME, "url": SITE_URL } },
+          { "@type": "Person", "name": "Hisham Sarwar", "jobTitle": "CEO, Innovista Pakistan", "sameAs": ["https://www.linkedin.com/in/hishamsarwar"] },
           { "@type": "Person", "name": "Saqib Azhar", "jobTitle": "CEO, Enablers" },
           { "@type": "Person", "name": "Tanveer Nandla", "jobTitle": "CEO, iSkills" },
           { "@type": "Person", "name": "Irfan Malik", "jobTitle": "Founder & CEO, Xeven Solutions & Covis AI" }
@@ -6596,7 +6596,10 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
       { href: "https://cpc.com.pk/", label: "CPCX 2026: official website" },
       { href: "https://cpc.com.pk/speakers/", label: "CPCX 2026: speakers" },
       { href: "https://connectedpakistan.pk/connected-pakistan-conference/", label: "Connected Pakistan Conference: past editions" },
-      { href: "https://www.facebook.com/share/p/1GgvxCceT2/", label: "Zain Ul Abedin's CPCX 2026 post on Facebook" }
+      { href: "https://www.linkedin.com/feed/update/urn:li:activity:7541104558002016259", label: "Zain Ul Abedin's CPCX 2026 post on LinkedIn" },
+      { href: "https://www.facebook.com/share/p/1GgvxCceT2/", label: "Zain Ul Abedin's CPCX 2026 post on Facebook" },
+      { href: "https://www.linkedin.com/in/zain-ul-abedin-b09a613b", label: "Zain Ul Abedin on LinkedIn" },
+      { href: "https://www.linkedin.com/in/hishamsarwar", label: "Hisham Sarwar on LinkedIn" }
     ],
     summary: "QllmSoft founder and CEO Zain Ul Abedin attended CPCX 2026, the 10th Connected Pakistan Conference & Expo, held from 18 to 20 December 2026 at the Pak-China Friendship Centre in Islamabad. He caught up with Hisham Sarwar, heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik, and followed three themes most closely: AI, e-commerce and agency growth.",
     keyTakeaways: [
@@ -6626,8 +6629,8 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
     sections: [
       {
         heading: "Three days at the Connected Pakistan Conference",
-        html: `<p>On the weekend of 18 to 20 December 2026, QllmSoft founder and CEO Zain Ul Abedin was in Islamabad for CPCX 2026, the 10th Connected Pakistan Conference &amp; Expo. The event brought founders, CEOs, investors, freelancers, professionals and creators together at the Pak-China Friendship Centre.</p>
-<p>His own summary, posted after the weekend, was short: “great energy and even better conversations.”</p>`
+        html: `<p>On the weekend of 18 to 20 December 2026, QllmSoft founder and CEO <a href="https://www.linkedin.com/in/zain-ul-abedin-b09a613b" target="_blank" rel="noopener noreferrer">Zain Ul Abedin</a> was in Islamabad for CPCX 2026, the 10th Connected Pakistan Conference &amp; Expo. The event brought founders, CEOs, investors, freelancers, professionals and creators together at the Pak-China Friendship Centre.</p>
+<p>His own summary, posted after the weekend on <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541104558002016259" target="_blank" rel="noopener noreferrer">LinkedIn</a> and <a href="https://www.facebook.com/share/p/1GgvxCceT2/" target="_blank" rel="noopener noreferrer">Facebook</a>, was short: “great energy and even better conversations.”</p>`
       },
       {
         heading: "CPCX 2026 at a glance",
@@ -6642,9 +6645,9 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
       },
       {
         heading: "Who Zain heard and met",
-        html: `<p>Zain caught up with Hisham Sarwar and heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik.</p>
+        html: `<p>Zain caught up with <a href="https://www.linkedin.com/in/hishamsarwar" target="_blank" rel="noopener noreferrer">Hisham Sarwar</a> and heard sessions from industry leaders including Saqib Azhar, Tanveer Nandla and Irfan Malik.</p>
 <table class="blog-table"><thead><tr><th>Speaker</th><th>Role, as listed by CPCX</th><th>At CPCX 2026</th></tr></thead><tbody>
-<tr><td>Hisham Sarwar</td><td>CEO, Innovista Pakistan</td><td>Caught up in person</td></tr>
+<tr><td><a href="https://www.linkedin.com/in/hishamsarwar" target="_blank" rel="noopener noreferrer">Hisham Sarwar</a></td><td>CEO, Innovista Pakistan</td><td>Caught up in person</td></tr>
 <tr><td>Saqib Azhar</td><td>CEO, Enablers</td><td>Heard his session</td></tr>
 <tr><td>Tanveer Nandla</td><td>CEO, iSkills</td><td>Heard his session</td></tr>
 <tr><td>Irfan Malik</td><td>Founder &amp; CEO, Xeven Solutions &amp; Covis AI</td><td>Heard his session</td></tr>
@@ -6664,7 +6667,7 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime</code></pre>
       },
       {
         heading: "Why an agency owner steps away from delivery",
-        html: `<blockquote><p>“As an IT agency owner, stepping out of daily delivery to listen, learn, and connect with people building in Pakistan's tech space is always worth it.”</p><p>Zain Ul Abedin, Founder &amp; CEO, QllmSoft</p></blockquote>
+        html: `<blockquote><p>“As an IT agency owner, stepping out of daily delivery to listen, learn, and connect with people building in Pakistan's tech space is always worth it.”</p><p>Zain Ul Abedin, Founder &amp; CEO, QllmSoft, in his <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541104558002016259" target="_blank" rel="noopener noreferrer">LinkedIn post about CPCX 2026</a></p></blockquote>
 <p>QllmSoft has built software from Lalamusa since 2015 and has delivered more than 100 projects for clients in the US, UK, UAE, Saudi Arabia and Jordan. Events like CPCX are where we meet the rest of Pakistan's tech community in person. In October 2026, a member of our digital marketing team volunteered as a trainer at the <a href="/blog/qllmsoft-at-banoqabil-graduation">BanoQabil graduation</a>.</p>`
       },
       {

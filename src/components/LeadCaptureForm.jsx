@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import emailjs from 'emailjs-com';
+import { trackEvent } from "../lib/analytics";
 import "./LeadCaptureForm.css";
 
 // Initialize EmailJS using your public key
@@ -64,7 +65,9 @@ if (result.status === 200) {
   setStatus("success");
   setName("");
   setEmail("");
-  
+  // Same lead event as the quote form, so tool and checklist leads show in GA4
+  trackEvent("generate_lead", { form_service: leadMagnet || "lead_magnet", form_type: "lead_magnet" });
+
   // FIX: Force a reliable native browser file download instead of opening a window tab
   if (downloadUrl) {
     const link = document.createElement("a");

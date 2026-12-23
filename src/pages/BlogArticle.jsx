@@ -18,6 +18,24 @@ const MERGED = Object.fromEntries(
   redirects.merges.filter((m) => m.enabled).map((m) => [m.from, m.to])
 );
 
+/* Keep people's names on one line in the hero, so a title such as
+   "QllmSoft Founder Zain Ul Abedin at ..." never breaks as "Zain Ul / Abedin"
+   on a phone. Covers every author name; add other names here if needed. */
+const UNBREAKABLE_NAMES = Object.values(authorsData).map((a) => a.name);
+const NAME_PATTERN = new RegExp(
+  `(${UNBREAKABLE_NAMES.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`
+);
+const keepNamesTogether = (text) =>
+  typeof text === "string"
+    ? text.split(NAME_PATTERN).map((part, i) =>
+        UNBREAKABLE_NAMES.includes(part) ? (
+          <span key={i} className="no-break">{part}</span>
+        ) : (
+          part
+        )
+      )
+    : text;
+
 const SectionListItem = ({ text }) => <li>{text}</li>;
 
 const SectionParagraph = ({ text }) => {
@@ -220,8 +238,8 @@ const BlogArticle = () => {
               </Link>
             </span>
           </div>
-          <h1>{post.title}</h1>
-          <p className="blog-article-description">{post.description}</p>
+          <h1>{keepNamesTogether(post.title)}</h1>
+          <p className="blog-article-description">{keepNamesTogether(post.description)}</p>
         </div>
       </section>
 

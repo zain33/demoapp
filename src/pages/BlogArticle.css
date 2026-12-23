@@ -100,6 +100,16 @@
   font-size: 0.9rem;
 }
 
+/* The author's name moves to the next line as a whole instead of splitting. */
+.blog-article-author {
+  white-space: nowrap;
+}
+
+/* Names in the hero title and description stay on one line (see keepNamesTogether). */
+.blog-article-hero .no-break {
+  white-space: nowrap;
+}
+
 .blog-article-hero h1 {
   font-size: 2.6rem;
   font-weight: 700;
