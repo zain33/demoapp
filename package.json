@@ -67,7 +67,11 @@
     "prebuild": "node scripts/generate-sitemap.js",
     "build": "craco build",
     "test": "craco test",
-    "postbuild": "react-snap"
+    "postbuild": "react-snap && node scripts/seo-guard.cjs",
+    "seo:check": "node scripts/seo-guard.cjs --strict",
+    "seo:accept": "node scripts/seo-guard.cjs --accept",
+    "deploy:package": "node scripts/deploy-package.cjs",
+    "deploy:done": "node scripts/deploy-package.cjs --done"
   },
   "browserslist": {
     "production": [

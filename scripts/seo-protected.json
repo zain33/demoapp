@@ -1,0 +1,14 @@
+{
+  "_note": "Pages that bring most of the site's Google impressions (Search Console and GA, December 2026). The SEO guard warns when their title, description, H1 or main text changes. Freeze them until 1 March 2027 unless a change is deliberate and logged in RELEASE-LOG.md.",
+  "freezeUntil": "2027-03-01",
+  "pages": [
+    "/",
+    "/website-development-services",
+    "/custom-software-development-services",
+    "/mobile-app-development",
+    "/healthcare-software-development-pakistan",
+    "/blog/how-to-choose-an-ai-healthcare",
+    "/blog/best-software-house-in-pakistan",
+    "/blog/website-development-cost-in-pakistan"
+  ]
+}
