@@ -572,7 +572,7 @@ async function verifyLive(files, added) {
     problems.forEach((p) => warn(p));
     return false;
   }
-  ok(`Live site checked: the homepage${pages.length > 1 ? ` and ${pages.length - 1} new page(s)` : ""} match the upload`);
+  ok(`Live site checked: ${pages.length > 1 ? `the homepage and ${pages.length - 1} new page(s) match` : "the homepage matches"} the upload`);
   return true;
 }
 
