@@ -4,11 +4,17 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 ## Next release (not uploaded yet)
 
+<!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
+
+## 26 Dec 2026, 11:52
+
 - Blog post hero: author names no longer break across two lines. Layout only, no text changed.
 - /blog/qllmsoft-at-cpcx-2026-connected-pakistan-conference: added links to the LinkedIn post and to the LinkedIn profiles of Zain Ul Abedin and Hisham Sarwar.
 - Cost calculator and requirements checklist forms now send a `generate_lead` event to GA4.
 - /mobile-app-development: fixed the "cost guide" button. It linked to a "page not found" address instead of /blog/mobile-app-development-cost-in-pakistan.
 - Source maps (`.map` files) are no longer built; they exposed the site's source code. npm run deploy removes the old ones from the server.
+- Published by Zain with npm run deploy: 180 file(s), 8.7 MB.
+- Removed 495 source map file(s) from the server.
 
 ## 22 Dec 2026
 
