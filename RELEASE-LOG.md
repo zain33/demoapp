@@ -6,6 +6,10 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+## 29 Dec 2026, 18:06
+
+- Published by Zain with npm run deploy: 113 file(s), 7.3 MB.
+
 ## 26 Dec 2026, 11:52
 
 - Blog post hero: author names no longer break across two lines. Layout only, no text changed.
