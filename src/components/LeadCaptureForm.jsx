@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import emailjs from 'emailjs-com';
 import { trackEvent } from "../lib/analytics";
 import "./LeadCaptureForm.css";
@@ -18,6 +18,14 @@ const LeadCaptureForm = ({
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState(""); // honeypot, real users never see this field
   const [status, setStatus] = useState("idle"); // idle | submitting | success | error
+  const successRef = useRef(null);
+
+  // Keep the thank-you message on screen after sending (the form above it shrinks on phones).
+  useEffect(() => {
+    if (status !== "success" || !successRef.current) return;
+    successRef.current.scrollIntoView({ behavior: "smooth", block: "center" });
+    successRef.current.focus({ preventScroll: true });
+  }, [status]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -89,7 +97,7 @@ if (result.status === 200) {
   return (
     <div className="lead-capture-wrapper">
       {status === "success" ? (
-        <div className="lead-form-success">
+        <div className="lead-form-success" role="status" ref={successRef} tabIndex={-1}>
           <p>{successMessage}</p>
           {downloadUrl && (
             <a href={downloadUrl} download className="btn btn-primary lead-form-download-btn" style={{ marginTop: '12px' }}>

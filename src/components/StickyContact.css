@@ -1,8 +1,10 @@
-/* Sits in the slot the old WhatsApp widget used, above the chatbot launcher. */
+/* Sits in one row with the chatbot launcher, to its left and centred on it, so the
+   two never overlap and cover as little of the page as possible.
+   Chatbot: 70px at bottom/right 30px (desktop), 50px at 20px (<=768px). */
 .qs-sticky {
   position: fixed;
-  right: 30px;
-  bottom: 120px;
+  right: 112px;
+  bottom: 41px;
   z-index: 999;
   display: flex;
   flex-direction: column;
@@ -83,8 +85,8 @@
 
 @media (max-width: 768px) {
   .qs-sticky {
-    right: 16px;
-    bottom: 90px;
+    right: 80px;
+    bottom: 23px;
   }
 
   .qs-sticky__btn {

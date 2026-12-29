@@ -420,3 +420,8 @@
     transition: none;
   }
 }
+
+/* Focus moves here after sending so screen readers announce it; no outline needed. */
+.qs-quote__done:focus {
+  outline: none;
+}

@@ -82,7 +82,16 @@ export default function QuoteForm({
 }) {
   const [status, setStatus] = useState("idle"); // idle | sending | done | error
   const formRef = useRef(null);
+  const doneRef = useRef(null);
   useContactLinksScrollHere();
+
+  // On phones the short thank-you box replaces the tall form, so the page shrinks and
+  // the message ends up above the screen. Bring it into view and move focus to it.
+  useEffect(() => {
+    if (status !== "done" || !doneRef.current) return;
+    doneRef.current.scrollIntoView({ behavior: "smooth", block: "center" });
+    doneRef.current.focus({ preventScroll: true });
+  }, [status]);
 
   async function onSubmit(event) {
     event.preventDefault();
@@ -175,7 +184,7 @@ export default function QuoteForm({
 
         <div className="qs-quote__card">
           {status === "done" ? (
-            <div className="qs-quote__done" role="status">
+            <div className="qs-quote__done" role="status" ref={doneRef} tabIndex={-1}>
               <p>Your project details are on their way to our inbox.</p>
               <a
                 className="qs-quote__wa"

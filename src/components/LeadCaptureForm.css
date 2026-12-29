@@ -73,3 +73,8 @@
   margin-top: 10px;
   text-align: center;
 }
+
+/* Focus moves here after sending so screen readers announce it; no outline needed. */
+.lead-form-success:focus {
+  outline: none;
+}
