@@ -79,6 +79,20 @@ export default function QuoteForm({
   intro = "Tell us what you need. A real person replies within 1 business day with questions or a rough cost and timeline. No sales call needed.",
   showTrust = true,
   borderless = false,
+  // Landing-page options. The defaults keep every other page unchanged.
+  eyebrow = "Free project estimate",
+  messageLabel = "What do you want to build?",
+  messagePlaceholder = "e.g. Move our .NET 8 API to .NET 10, or replace the spreadsheet we use to track stock",
+  submitLabel = "Send my project details",
+  defaultCountry = "",
+  hours,
+  risks = RISK_REDUCERS,
+  extraFields = [],
+  leadEvent,
+  sideLink, // replaces the calculator and checklist links
+  doneText = "Your project details are on their way to our inbox.",
+  doneWhatsApp,
+  doneEmail,
 }) {
   const [status, setStatus] = useState("idle"); // idle | sending | done | error
   const formRef = useRef(null);
@@ -107,6 +121,7 @@ export default function QuoteForm({
       `Page: ${window.location.href}`,
       `Budget: ${data.budget || "Not sure yet"}`,
       `Country: ${data.country || "Not given"}`,
+      ...extraFields.map((f) => `${f.label}: ${data[f.name] || "Not given"}`),
       "",
       data.message,
     ];
@@ -132,6 +147,9 @@ export default function QuoteForm({
         budget: data.budget || "not_sure",
         country: data.country || "",
       });
+      if (leadEvent) {
+        trackEvent(leadEvent, Object.fromEntries(extraFields.map((f) => [f.name, data[f.name] || "not_given"])));
+      }
     } catch (error) {
       console.error("Quote form error", error);
       setStatus("error");
@@ -146,7 +164,7 @@ export default function QuoteForm({
     >
       <div className="qs-quote__inner">
         <div className="qs-quote__pitch">
-          <p className="qs-quote__eyebrow">Free project estimate</p>
+          <p className="qs-quote__eyebrow">{eyebrow}</p>
           <h2 id="qs-quote-heading">{status === "done" ? "Thanks, we have your request" : heading}</h2>
           <p className="qs-quote__intro">
             {status === "done"
@@ -162,7 +180,7 @@ export default function QuoteForm({
                 ))}
               </ul>
               <ul className="qs-quote__risks">
-                {RISK_REDUCERS.map((item) => (
+                {risks.map((item) => (
                   <li key={item.title}>
                     <strong>{item.title}</strong>
                     <span>{item.body}</span>
@@ -173,28 +191,43 @@ export default function QuoteForm({
           )}
 
           <p className="qs-quote__hours">
-            {WORKING_HOURS.days}, {WORKING_HOURS.local}. {WORKING_HOURS.zones} {WORKING_HOURS.reply}.
+            {hours || `${WORKING_HOURS.days}, ${WORKING_HOURS.local}. ${WORKING_HOURS.zones} ${WORKING_HOURS.reply}.`}
           </p>
+          {sideLink ? (
+            <p className="qs-quote__magnets">
+              {sideLink.label}{" "}
+              <a href={sideLink.href} target="_blank" rel="noopener noreferrer" data-cta-location={sideLink.location}>
+                {sideLink.cta}
+              </a>
+              .
+            </p>
+          ) : (
           <p className="qs-quote__magnets">
             Not ready to talk yet? Price your idea with the{" "}
             <Link to="/software-development-cost-calculator">software cost calculator</Link> or plan it with the{" "}
             <Link to="/software-project-requirements-checklist">requirements checklist</Link>.
           </p>
+          )}
         </div>
 
         <div className="qs-quote__card">
           {status === "done" ? (
             <div className="qs-quote__done" role="status" ref={doneRef} tabIndex={-1}>
-              <p>Your project details are on their way to our inbox.</p>
+              <p>{doneText}</p>
               <a
                 className="qs-quote__wa"
-                href={whatsappLink(`Hi QllmSoft, I just sent a project request about ${service}.`)}
+                href={whatsappLink(doneWhatsApp || `Hi QllmSoft, I just sent a project request about ${service}.`)}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="quote_form_success"
               >
-                Continue on WhatsApp
+                {doneWhatsApp ? "Send it on WhatsApp" : "Continue on WhatsApp"}
               </a>
+              {doneEmail && (
+                <a className="qs-quote__mail" href={doneEmail} data-cta-location="quote_form_success">
+                  Send it by email
+                </a>
+              )}
             </div>
           ) : (
             <form ref={formRef} onSubmit={onSubmit} className="qs-quote__form">
@@ -215,14 +248,25 @@ export default function QuoteForm({
                 <input name="email" type="email" required autoComplete="email" />
               </label>
               <label className="qs-quote__wide">
-                What do you want to build?
+                {messageLabel}
                 <textarea
                   name="message"
                   rows={4}
                   required
-                  placeholder="e.g. Move our .NET 8 API to .NET 10, or replace the spreadsheet we use to track stock"
+                  placeholder={messagePlaceholder}
                 />
               </label>
+              {extraFields.map((f) => (
+                <label key={f.name}>
+                  {f.label} <span>(optional)</span>
+                  <select name={f.name} defaultValue="">
+                    <option value="">Choose one</option>
+                    {f.options.map((o) => (
+                      <option key={o}>{o}</option>
+                    ))}
+                  </select>
+                </label>
+              ))}
               <label>
                 Budget <span>(optional)</span>
                 <select name="budget" defaultValue="">
@@ -234,10 +278,10 @@ export default function QuoteForm({
               </label>
               <label>
                 Country <span>(optional)</span>
-                <input name="country" autoComplete="country-name" />
+                <input name="country" autoComplete="country-name" defaultValue={defaultCountry} />
               </label>
               <button type="submit" className="qs-quote__submit" disabled={status === "sending"}>
-                {status === "sending" ? "Sending..." : "Send my project details"}
+                {status === "sending" ? "Sending..." : submitLabel}
               </button>
               {status === "error" && (
                 <p role="alert" className="qs-quote__error">

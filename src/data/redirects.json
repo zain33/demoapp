@@ -18,5 +18,5 @@
     { "from": "/blog/education-software-development-pakistan", "to": "/education-software-development-pakistan", "enabled": true },
     { "from": "/blog/hire-angular-developers-pakistan", "to": "/hire-angular-developers-pakistan", "enabled": true }
   ],
-  "noindex": ["/write-for-us", "/blog/qllmsoft-at-banoqabil-graduation"]
+  "noindex": ["/write-for-us", "/inventory-management-software-uae", "/blog/qllmsoft-at-banoqabil-graduation"]
 }

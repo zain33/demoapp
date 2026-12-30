@@ -122,7 +122,7 @@ export const getSystemResponse = (questionId) => {
 - **Legacy System Modernization** - Transform outdated systems to modern ASP.NET Core cloud-ready architectures
 - **Cloud Development** - SaaS products and multi-tenant cloud-native applications
 - **AI-Powered Solutions** - Machine learning integration, predictive analytics, and intelligent automation
-- **Industry-Specific Solutions** - Fintech, Healthcare (HIPAA-compliant), Education, Real Estate, E-commerce
+- **Industry-Specific Solutions** - Fintech, Healthcare software, Education, Real Estate, E-commerce
 
 **Let's discuss your specific needs!**`,
 
@@ -159,33 +159,20 @@ export const getSystemResponse = (questionId) => {
 - **Technology Stack** - Specific frameworks and tools
 - **Post-Launch Support** - Maintenance and ongoing updates
 
-**Pricing Examples (PKR):**
-- Small Business Sites: PKR 40,000–75,000
-- Custom Web Applications: PKR 80,000–280,000+
-- Enterprise Solutions: PKR 300,000+
-- Full-Stack Custom Development: PKR 180,000–500,000+
-
-**Our Approach:**
-✓ Fixed transparent pricing  
-✓ No hidden costs  
-✓ Free consultation first  
-✓ Flexible engagement models  
-
-**Schedule a free consultation for an accurate quote!**`,
+			For current general pricing, see https://qllmsoft.com/pricing. Custom project quotes depend on scope and are discussed after requirements are reviewed.`,
 
 		experience: `## 🏆 Our Track Record
 
 **QllmSoft - Delivering Excellence Since 2015**
 
-**Proven Track Record:**
-- 100+ successful projects delivered
-- 99% customer satisfaction rate
-- Top-Rated Plus on Upwork (100% job success)
-- 5-star verified on Freelancer
+**Verified profile details:**
+- 100+ projects delivered
+- 100% Upwork Job Success Score
+- See the original Upwork and Freelancer profiles for platform records
 
 **Industries We Serve:**
 - Financial Services & Banking
-- Healthcare & Medical Solutions
+- Healthcare software
 - Education & E-Learning
 - Real Estate & Property Management
 - E-Commerce Platforms
@@ -194,23 +181,20 @@ export const getSystemResponse = (questionId) => {
 **Global Clients From:**
 UK, USA, UAE, Europe, Gulf region, and Pakistan
 
-**Notable Projects:**
-- QllmDocs - AI-powered document management system
-- Finance Management Platform - SME financial automation
-- Warehouse Automation - AI-enhanced inventory system
-- Healthcare Portals - HIPAA-compliant solutions
+**Relevant documented work:**
+- QllmDocs is a QllmSoft-owned document management product
+- Inventory project: product records, stock movements, stock monitoring and low-stock alerts
+- Logistics and fleet project: see the project portfolio for its documented scope
 
-**See our full portfolio and case studies on our website!**`,
+Browse the project portfolio for case studies.`,
 
 		contact: `## 📞 Get In Touch
 
-**We typically respond within 5 minutes!**
-
 **Direct Contact:**
-- **📧 Email:** info@qllmsoft.com | qllmsoft@gmail.com
-- **📱 WhatsApp:** +92 334 8229288
-- **📍 Office:** H # 181, Camping Ground, Lalamusa, Gujrat, Pakistan
-- **🌐 Website:** https://qllmsoft.com
+- **Email:** info@qllmsoft.com
+- **WhatsApp:** +92 334 8229288
+- **Office:** H # 181, Camping Ground, Lalamusa, Gujrat, Pakistan
+- **Website:** https://qllmsoft.com
 
 **Social & Professional:**
 - LinkedIn: linkedin.com/company/qllmsoft/
@@ -219,11 +203,10 @@ UK, USA, UAE, Europe, Gulf region, and Pakistan
 - Twitter/X: x.com/qllmsoft
 
 **Business Hours:**
-- Monday - Friday: 9:00 AM - 6:00 PM (PKT)
-- Weekend support available for urgent matters
+- Saturday - Thursday: 9:00 AM - 6:00 PM (PKT, UTC+5)
 
 **Quick Links:**
-- Free Consultation: https://qllmsoft.com/contact
+- Project enquiry: https://qllmsoft.com/contact#quote
 - Book Direct: https://wa.me/923348229288
 
 **Looking forward to working with you!**`,

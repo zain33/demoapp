@@ -47,3 +47,33 @@ export const clientReviews = [
       link: "https://www.freelancer.com/u/mrprogrmmr?review_context_id=6964328&review_type=project"
     },
   ];
+
+export const FREELANCER_PROFILE = "https://www.freelancer.com/u/mrprogrmmr";
+
+// Copied word for word from Freelancer screenshots supplied on 2026-12-30.
+export const freelancerReviews = {
+  attendance: {
+    name: "Mohammad",
+    country: "Jordan",
+    project: "Attendance App Reporting Upgrade",
+    quote: "He is professional and delivers exactly what’s required. I want to continue working with him.",
+  },
+  businessLogic: {
+    name: "Khalid",
+    country: "Saudi Arabia",
+    project: "Project for Zain Ul A.",
+    quote: "Very cooperative. He can understand the complete business logic without much effort. I will re-hire again and again and again.",
+  },
+  mvc: {
+    name: "Khalid",
+    country: "Saudi Arabia",
+    project: "updating and fixing existing project. Asp.net MVC C# -- 2",
+    quote: "Great work with great programmer.",
+  },
+  cinema: {
+    name: "Ahmed",
+    country: "Egypt",
+    project: "cinema application with c#",
+    quote: "Great work professionally and committed to deadlines , definitely will work with him again ,thank you",
+  },
+};

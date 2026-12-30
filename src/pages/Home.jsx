@@ -50,7 +50,7 @@ import "./Home.css";
 import "animate.css";
 
 const PAGE_TITLE = "Custom Software Development Company | QllmSoft";
-const PAGE_DESCRIPTION = "Custom software, web apps, mobile apps and AI tools for businesses in the US, UK and Europe since 2015. Fixed quotes, weekly demos. Get a free estimate.";
+const PAGE_DESCRIPTION = "Pakistan-based QllmSoft builds custom software, web apps, mobile apps and AI tools for businesses in Pakistan, the US, UK, Europe and UAE. Discuss your workflow and request a scoped quote.";
 
 /* ─── JSON-LD unique to Home ────────────────────────────────── */
 const schemaHomePage = {
@@ -88,7 +88,7 @@ const homeFaqItems = [
   },
   {
     q: "Where is the QllmSoft team based and who do they serve?",
-    a: "QllmSoft is based in Punjab, Pakistan and works with local and international clients. Agree on meeting times, communication channels, review responsibilities, and time-zone overlap when planning the engagement.",
+    a: "QllmSoft is based in Punjab, Pakistan and works with local and international clients, including businesses in the UAE. Agree on meeting times, communication channels, review responsibilities, and time-zone overlap when planning the engagement.",
   },
   {
     q: "What should we prepare before discussing a project?",

@@ -425,3 +425,11 @@
 .qs-quote__done:focus {
   outline: none;
 }
+
+.qs-quote__mail {
+  justify-self: start;
+  color: var(--qs-navy-light);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: underline;
+}

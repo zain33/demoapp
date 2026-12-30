@@ -182,7 +182,7 @@ export const servicesData = [
       "Mobile first user experience",
       "Interactive & conversion-focused interfaces"
     ],
-    link: "/responsive-web-design-services"
+    link: "/website-development-services"
   },
   {
     id: 3,

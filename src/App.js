@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import ChatBot from "./components/ChatBot";
 import StickyContact from "./components/StickyContact";
 import QuoteForm from "./components/QuoteForm";
+import { LANDING_PAGES, LandingHeader, LandingFooter } from "./components/LandingChrome";
 import { installLinkTracking } from "./lib/analytics";
 import { QUOTE_FORM_EXCLUDED, serviceForPath } from "./data/leadConfig";
 import { guidePages } from "./data/guidePages";
@@ -70,6 +71,7 @@ const GuestPostPage = lazy(
 	() => import("./pages/GuestPostPage"),
 );
 const PakistanWorkflowSoftware = lazy(() => import("./pages/PakistanWorkflowSoftware"));
+const InventorySoftwareUae = lazy(() => import("./pages/InventorySoftwareUae"));
 const GuidePage = lazy(() => import("./pages/GuidePage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 import "./styles/global.css";
@@ -98,13 +100,32 @@ const BORDERLESS_SERVICE_PATHS = new Set([
 /* Inline quote form above the footer on every page except the excluded ones. */
 function SiteQuoteForm() {
 	const { pathname } = useLocation();
-	if (QUOTE_FORM_EXCLUDED.includes(pathname) || mergedPaths.has(pathname)) return null;
+	if (QUOTE_FORM_EXCLUDED.includes(pathname.replace(/(.)\/$/, "$1")) || mergedPaths.has(pathname)) return null;
 	return (
 		<QuoteForm
 			key={pathname}
 			service={serviceForPath(pathname)}
 			borderless={BORDERLESS_SERVICE_PATHS.has(pathname)}
 		/>
+	);
+}
+
+/* Landing pages swap the site menu, footer and floating buttons for a slim header and footer. */
+function PageHeader() {
+	const page = LANDING_PAGES[useLocation().pathname.replace(/\/$/, "")];
+	return page ? <LandingHeader page={page} /> : <Header />;
+}
+
+function PageFooter() {
+	if (LANDING_PAGES[useLocation().pathname.replace(/\/$/, "")]) return <LandingFooter />;
+	return (
+		<>
+			<Footer />
+			<div>
+				<StickyContact />
+				<ChatBot />
+			</div>
+		</>
 	);
 }
 
@@ -117,7 +138,7 @@ function App() {
 		<HelmetProvider>
 			<BrowserRouter>
 				<div className="App">
-					<Header />
+					<PageHeader />
 					<ScrollToTop />
 					<Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
 						<Routes>
@@ -261,6 +282,7 @@ function App() {
 								element={<FinanceManagementSystem />}
 							/>
 							<Route path="/write-for-us" element={<GuestPostPage />} />
+							<Route path="/inventory-management-software-uae" element={<InventorySoftwareUae />} />
 							<Route path="/payroll-software-development-pakistan" element={<PakistanWorkflowSoftware />} />
 							<Route path="/inventory-management-software-pakistan" element={<PakistanWorkflowSoftware />} />
 							<Route
@@ -298,11 +320,7 @@ function App() {
 						</Routes>
 						<SiteQuoteForm />
 					</Suspense>
-					<Footer />
-					<div>
-						<StickyContact />
-						<ChatBot />
-					</div>
+					<PageFooter />
 				</div>
 			</BrowserRouter>
 		</HelmetProvider>

@@ -65,6 +65,7 @@ export const QUOTE_FORM_EXCLUDED = [
   "/privacy-policy",
   "/terms-of-services",
   "/write-for-us",
+  "/inventory-management-software-uae", // has its own version of the form
   "/software-development-cost-calculator",
   "/software-project-requirements-checklist",
 ];

@@ -1,0 +1,50 @@
+.sd { overflow: hidden; border: 1px solid #d5deea; border-radius: 16px; background: #fff; color: #22344c; box-shadow: 0 24px 60px rgba(8, 26, 58, 0.18); }
+.sd [hidden] { display: none; }
+.sd__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding: 14px 20px; border-bottom: 1px solid #e2e8f0; background: #f5f8fc; }
+.sd__switch { display: inline-flex; padding: 4px; border-radius: 10px; background: #e1e9f3; }
+.sd__switch button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 7px; background: transparent; color: #3b4d66; font: 600 0.9rem "Open Sans", sans-serif; cursor: pointer; }
+.sd__switch button[aria-pressed="true"] { background: #fff; color: #0d3a6e; box-shadow: 0 1px 4px rgba(13, 58, 110, 0.2); }
+.sd__note { color: #55657c; font-size: 0.85rem; }
+.sd__app { display: grid; grid-template-columns: minmax(0, 1fr) 320px; }
+.sd__main { min-width: 0; padding: 22px 24px 26px; }
+.sd h3 { margin: 0 0 12px; color: #0d3a6e; font-size: 1rem; }
+.sd__alert { margin: 0 0 18px; padding: 11px 14px; border-radius: 8px; background: #fff4d6; color: #6b4700; font-size: 0.92rem; font-weight: 600; }
+.sd__alert--ok { background: #e4f5ec; color: #14593a; }
+.sd__scroll { overflow-x: auto; margin-bottom: 24px; }
+.sd table { width: 100%; border-collapse: collapse; font-size: 0.94rem; font-variant-numeric: tabular-nums; }
+.sd caption { padding-bottom: 10px; color: #55657c; font-size: 0.85rem; text-align: left; }
+.sd th, .sd td { padding: 11px 10px; border-bottom: 1px solid #e6ecf3; text-align: right; }
+.sd th:first-child, .sd td:first-child { padding-left: 0; text-align: left; }
+.sd thead th { color: #55657c; font-size: 0.82rem; font-weight: 600; }
+.sd tbody th { color: #22344c; font-weight: 600; }
+.sd tbody small { display: block; color: #5f6f86; font-size: 0.8rem; font-weight: 400; }
+.sd__tag { display: inline-block; min-width: 44px; padding: 2px 9px; border-radius: 6px; background: #e4f5ec; color: #14593a; font-size: 0.82rem; font-weight: 700; text-align: center; }
+.sd__tag--low { background: #fdecc0; color: #6b4700; }
+.sd__log { margin: 0; padding: 0; list-style: none; font-size: 0.9rem; }
+.sd__log li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px dashed #dde5ee; }
+.sd__log code { flex: none; color: #55657c; font-size: 0.82rem; }
+.sd__form { display: grid; align-content: start; gap: 14px; padding: 22px 24px 26px; border-left: 1px solid #e2e8f0; background: #f9fbfd; }
+.sd__form label { display: grid; gap: 6px; color: #3b4d66; font-size: 0.85rem; font-weight: 600; }
+.sd__form select, .sd__form input { width: 100%; min-height: 46px; padding: 8px 11px; border: 1px solid #b9c6d6; border-radius: 8px; background: #fff; color: #22344c; font: 400 1rem "Open Sans", sans-serif; }
+.sd__pair { display: grid; grid-template-columns: minmax(0, 1fr) 92px; gap: 10px; }
+.sd__form button[type="submit"] { min-height: 48px; border: 0; border-radius: 8px; background: #0d3a6e; color: #fff; font: 700 0.97rem "Open Sans", sans-serif; cursor: pointer; }
+.sd__form button[type="submit"]:hover { background: #1e5aa8; }
+.sd__message { min-height: 3.2em; margin: 0; color: #22344c; font-size: 0.88rem; line-height: 1.6; }
+.sd__reset { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; color: #1e5aa8; font: 600 0.88rem "Open Sans", sans-serif; text-decoration: underline; cursor: pointer; }
+.sd button:focus-visible, .sd select:focus-visible, .sd input:focus-visible, .sd__scroll:focus-visible { outline: 3px solid #1e5aa8; outline-offset: 2px; }
+.sd__sheet { padding: 22px 24px 26px; }
+.sd__sheet th, .sd__sheet td, .sd__sheet th:first-child, .sd__sheet td:first-child { padding: 8px 10px; border: 1px solid #cfd8e3; text-align: left; font-family: Calibri, Arial, sans-serif; }
+.sd__sheet thead th { background: #e9eef4; }
+.sd__sheet .is-bad { background: #fde4e1; color: #8f1d12; }
+.sd__sheet p { margin: 0; font-weight: 600; }
+@media (max-width: 900px) {
+  .sd__app { grid-template-columns: minmax(0, 1fr); }
+  .sd__form { border-top: 1px solid #e2e8f0; border-left: 0; order: -1; }
+}
+@media (max-width: 480px) {
+  .sd__bar, .sd__main, .sd__form, .sd__sheet { padding-left: 16px; padding-right: 16px; }
+  .sd__switch { width: 100%; }
+  .sd__switch button { flex: 1; padding: 8px 6px; font-size: 0.85rem; }
+  .sd th, .sd td { padding: 10px 6px; }
+  .sd table { font-size: 0.88rem; }
+}

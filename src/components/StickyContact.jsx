@@ -66,7 +66,7 @@ export default function StickyContact() {
           className="qs-sticky__option qs-sticky__option--wa"
         >
           <span className="qs-sticky__label">WhatsApp us</span>
-          <small>Replies within working hours ({WORKING_HOURS.shortDays}, PKT)</small>
+          <small>Pakistan working hours: {WORKING_HOURS.shortDays}, PKT</small>
         </a>
         <a href="/contact#quote" onClick={onEstimate} className="qs-sticky__option">
           <span className="qs-sticky__label">Get a free estimate</span>

@@ -245,6 +245,9 @@ const WebAppDevelopment = () => {
                 <p>
                   If you need a secure <Link to="/api-development-services">REST or GraphQL API</Link>, a multi-tenant SaaS platform, a <Link to="/legacy-system-modernization-services">legacy .NET Framework migration</Link>, or a <Link to="/website-development-services">business website</Link> alongside your application, our independently verified track record on Upwork and Freelancer speaks for itself.
                 </p>
+                <p>
+                  For a documented web application example involving shipments and fleet workflows, see our <Link to="/projects/logistics-fleet-management-system">logistics and fleet management project</Link>.
+                </p>
                 <div className="ip-intro__badges">
                   {["Risk-Based Security",'Full IP Ownership + NDA','Fixed-Price Delivery','Azure & AWS Deployment'].map(b=>(
                     <span key={b} className="ip-badge"><IconCheck s={13} />{b}</span>

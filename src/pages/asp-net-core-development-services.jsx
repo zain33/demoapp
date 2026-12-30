@@ -5,6 +5,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import FreelancerReviews from "../components/FreelancerReviews";
 import "./asp-net-core-development-services.css";
 import HEROIMG from '../assets/asp-net-core-development-architecture.webp';
 import PROOFIMG from '../assets/QllmDocsMainPage.webp';
@@ -308,7 +309,7 @@ export default function AspnetCoreDevelopmentServices() {
                     Discuss your project
                   </Link>
                   <Link
-                    to="/pricing-and-engagement-models"
+                    to="/pricing"
                     className="aspnet-btn aspnet-btn--secondary"
                     aria-label="View QllmSoft pricing and engagement models"
                   >
@@ -511,7 +512,7 @@ export default function AspnetCoreDevelopmentServices() {
                 </ul>
                 <p>
                   For how we structure engagements, see our{" "}
-                  <Link to="/pricing-and-engagement-models">
+                  <Link to="/pricing">
                     pricing and engagement guide
                   </Link>
                   .
@@ -605,6 +606,13 @@ export default function AspnetCoreDevelopmentServices() {
                 </details>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="aspnet-section" aria-labelledby="reviews-heading">
+          <div className="aspnet-container">
+            <h2 id="reviews-heading">Reviews from C# and ASP.NET clients</h2>
+            <FreelancerReviews ids={["mvc", "businessLogic", "cinema"]} />
           </div>
         </section>
 

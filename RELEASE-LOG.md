@@ -6,6 +6,13 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+- New landing page /inventory-management-software-uae with a clickable stock sample and its own form. It is noindex and not in the sitemap. To launch it, follow the comment at the top of src/pages/InventorySoftwareUae.jsx.
+- New GA4 events: `demo_interaction` and `stock_sheet_request`.
+- Homepage (protected page, change approved by the owner on 30 Dec 2026): new meta description and a UAE mention in one FAQ answer.
+- /asp-net-core-development-services: three Freelancer reviews added, and two broken links now go to /pricing.
+- Chatbot: removed HIPAA, 99% satisfaction and 5-minute reply claims.
+- /pricing-and-engagement-models and /responsive-web-design-services were only "page not found" copies, so they have no redirect.
+
 ## 29 Dec 2026, 18:06
 
 - Published by Zain with npm run deploy: 113 file(s), 7.3 MB.
