@@ -5,7 +5,7 @@
 .sd__switch button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 7px; background: transparent; color: #3b4d66; font: 600 0.9rem "Open Sans", sans-serif; cursor: pointer; }
 .sd__switch button[aria-pressed="true"] { background: #fff; color: #0d3a6e; box-shadow: 0 1px 4px rgba(13, 58, 110, 0.2); }
 .sd__note { color: #55657c; font-size: 0.85rem; }
-.sd__app { display: grid; grid-template-columns: minmax(0, 1fr) 320px; }
+.sd__app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(245px, 280px); }
 .sd__main { min-width: 0; padding: 22px 24px 26px; }
 .sd h3 { margin: 0 0 12px; color: #0d3a6e; font-size: 1rem; }
 .sd__alert { margin: 0 0 18px; padding: 11px 14px; border-radius: 8px; background: #fff4d6; color: #6b4700; font-size: 0.92rem; font-weight: 600; }
@@ -24,6 +24,10 @@
 .sd__log li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px dashed #dde5ee; }
 .sd__log code { flex: none; color: #55657c; font-size: 0.82rem; }
 .sd__form { display: grid; align-content: start; gap: 14px; padding: 22px 24px 26px; border-left: 1px solid #e2e8f0; background: #f9fbfd; }
+.sd__presets { display: flex; flex-wrap: wrap; gap: 7px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.sd__presets legend { margin: 0 0 2px; padding: 0; color: #3b4d66; font-size: .82rem; font-weight: 700; }
+.sd__presets button { min-height: 36px; padding: 6px 9px; border: 1px solid #b9c6d6; border-radius: 7px; background: #fff; color: #194571; font: 600 .76rem/1.25 "Open Sans", sans-serif; cursor: pointer; }
+.sd__presets button:hover { border-color: #1e5aa8; background: #eef4fa; }
 .sd__form label { display: grid; gap: 6px; color: #3b4d66; font-size: 0.85rem; font-weight: 600; }
 .sd__form select, .sd__form input { width: 100%; min-height: 46px; padding: 8px 11px; border: 1px solid #b9c6d6; border-radius: 8px; background: #fff; color: #22344c; font: 400 1rem "Open Sans", sans-serif; }
 .sd__pair { display: grid; grid-template-columns: minmax(0, 1fr) 92px; gap: 10px; }
@@ -47,4 +51,6 @@
   .sd__switch button { flex: 1; padding: 8px 6px; font-size: 0.85rem; }
   .sd th, .sd td { padding: 10px 6px; }
   .sd table { font-size: 0.88rem; }
+  .sd__presets button { flex: 1 1 100%; text-align: left; }
 }
+@media (prefers-reduced-motion: reduce) { .sd * { scroll-behavior: auto; } }

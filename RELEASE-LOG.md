@@ -6,6 +6,10 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+- /inventory-management-software-uae: new layout and copy (own product described as in development, custom quotes), sample presets. Still noindex and not in the sitemap.
+- To launch that page: remove the `robots` prop in src/pages/InventorySoftwareUae.jsx, remove its path from `noindex` in src/data/redirects.json, then link to it from the site.
+- Fixed a redirect loop on two retired addresses: /pricing-and-engagement-models now goes to /pricing, /responsive-web-design-services to /website-development-services.
+
 ## 30 Dec 2026, 11:10
 
 - New landing page /inventory-management-software-uae with a clickable stock sample and its own form. It is noindex and not in the sitemap. To launch it, follow the comment at the top of src/pages/InventorySoftwareUae.jsx.

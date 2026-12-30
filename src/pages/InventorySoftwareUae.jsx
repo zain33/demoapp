@@ -9,62 +9,48 @@ import { CONTACT_EMAIL, whatsappLink } from "../data/leadConfig";
 import warehouseImage from "../assets/inventory-management .webp";
 import "./InventorySoftwareUae.css";
 
-/**
- * UAE inventory landing page. Order follows the UAE funnel document: problem
- * and stock-sheet offer, clickable sample, scope and price, proof, plain
- * answers, then the form with WhatsApp beside it.
- *
- * NOINDEX for now. To launch: remove `robots` below, remove the path from
- * "noindex" in src/data/redirects.json, and link to the page from the site.
- * No free-preview deadline or AED price is promised (owner decision, 30 Dec 2026).
- */
 const PAGE_URL = "https://qllmsoft.com/inventory-management-software-uae";
-const WHATSAPP_TEXT =
-  "Hi QllmSoft, I run a business in the UAE and want to replace our stock spreadsheet. Can I send you a sample?";
-const MOF_URL =
-  "https://mof.gov.ae/en/news/ministry-of-finance-announces-the-issuance-of-two-ministerial-decisions-on-the-scope-of-obligations-and-the-timelines-for-implementing-the-electronic-invoicing-system-2/";
+const WHATSAPP_TEXT = "Hi QllmSoft, I would like to discuss inventory requirements for a UAE business.";
 
-const FEATURES = [
-  ["One product list", "Each item has one code, one name and a pack size, so “LED Panel 60x60” and “led panel 60*60cm” stop being two products."],
-  ["Stock by location", "See what is in the Dubai warehouse, the Sharjah store or a free zone unit, and the total across all of them."],
-  ["Every movement recorded", "Goods received, sales, transfers and corrections each leave a line in the history, so a wrong balance can be traced."],
-  ["Low-stock alerts", "Set a reorder level for each item and see what needs buying before a customer asks for it."],
+const WORKFLOW_QUESTIONS = [
+  ["Item records and units", "Which names, identifiers, variants and pack sizes need to stay consistent across purchasing, storage and sales?"],
+  ["Stock locations", "Which warehouses, stores or other locations need separate balances, and when should a transfer be recorded?"],
+  ["Stock movements", "How do you record receipts, sales, corrections and approvals today, and who needs to review them?"],
+  ["Reorder decisions", "Who sets reorder thresholds, and what information do they use to decide what to buy?"],
 ];
 
 const SCOPED = [
-  ["Your existing data", "Cleaning up the item list, matching duplicates and loading opening balances from your spreadsheet."],
-  ["Barcode scanning", "Which labels you use, and whether staff will scan with phones or handheld scanners."],
-  ["Accounting and online store links", "Which system owns prices, invoices and stock, and what your current software allows us to connect to."],
-  ["Approvals and access", "Who can adjust stock, who can only view it, and which changes need a manager."],
+  ["Your existing data", "The item list, duplicate records, units and opening balances that need review."],
+  ["Barcode scanning", "Which labels you use, and whether phone or handheld scanning belongs in the scope."],
+  ["Accounting and online store links", "Which system owns prices, invoices and stock, and what integration options are available."],
+  ["Approvals and access", "Who can adjust or view stock, and which changes require a manager's review."],
 ];
 
 const COMPARE = [
-  ["Getting started", "You already have it", "Quick if your process matches the product", "Starts with a review of your stock sheet"],
-  ["Several locations", "Separate tabs or files", "Often depends on the plan", "Balances and transfers by location"],
-  ["Who changed the number?", "Hard to tell", "Usually recorded", "Recorded on every movement"],
-  ["Unusual units or steps", "Anything goes, including mistakes", "You adapt to the product", "Agreed in the scope and built in"],
-  ["Best for", "A short list and one person", "Standard buying and selling", "Teams whose process does not fit a standard product"],
+  ["Getting started", "Already in use", "Quick if your process fits", "Discuss requirements and product readiness first"],
+  ["Several locations", "Separate tabs or files", "Depends on the product and plan", "Confirm in the agreed scope"],
+  ["Change history", "Can be hard to follow", "Check the selected product", "Confirm product or custom-work support"],
+  ["Unusual units or steps", "Flexible, but easy to get wrong", "You adapt to the product", "Define and estimate during review"],
+  ["Best for", "A short list and one person", "Standard buying and selling", "Workflows that need a scoped review"],
 ];
 
 const STEPS = [
-  ["Send a sample of your stock sheet", "Use the form, WhatsApp or email. Twenty rows are enough. Remove customer names and prices first."],
-  ["We reply with questions", "Who uses the sheet, what goes wrong, and who decides? You hear from a person within 1 business day."],
-  ["See the software on a call", "We walk through the product using your kind of items and locations, and say so if a packaged tool would suit you better."],
-  ["Get a fixed quote in writing", "It lists the scope, price, payment stages and support, so you can compare it properly."],
-  ["Count, load and go live", "We load the agreed opening balances, you check them against a physical count, and the old sheet is closed."],
+  ["Describe the workflow", "Tell us about your items, locations, users and the stock tasks that are difficult to manage."],
+  ["Review product fit and scope", "We discuss requirements and clarify what the product in development can support or whether custom work needs scoping."],
+  ["Receive a tailored quote", "After discussing scope, we provide a written quote for the agreed work and payment stages."],
 ];
 
 const FAQS = [
-  ["How much does inventory management software cost in the UAE?", "We quote each project after seeing your stock sheet. The price depends on the number of locations and users, the state of your data, and whether you need barcode scanning or links to other software. You get a fixed price in writing before any work starts."],
-  ["Is it suitable for a small business?", "Yes, if stock mistakes are costing you time or sales. If one person manages a short list in one place, a tidy spreadsheet or a packaged app may be enough, and we will tell you that."],
-  ["Can you move our stock from Excel?", "Yes. We agree the item codes, units and locations, clean up duplicates, and load opening balances that you have checked against a physical count."],
-  ["Can it track more than one warehouse?", "Yes. Stock is held by location, and a transfer reduces one and increases the other. You can try this in the sample above."],
-  ["Is QllmSoft based in the UAE?", "No. Our team is in Punjab, Pakistan, and works with UAE businesses remotely. We have no UAE office. We work Saturday to Thursday, 8 AM to 5 PM UAE time, so most of your working day is covered."],
-  ["Does it handle UAE e-invoicing?", "Not by itself. Businesses in scope need to use a service provider accredited by the UAE authorities, and QllmSoft is not one. Tell us which provider you use and we will check whether the two systems can be connected."],
-  ["Who owns the data and the software?", "Your stock data is yours. Whether you license our product or own custom code depends on what you order, and it is written into the agreement before you pay."],
+  ["How much does inventory management software cost in the UAE?", "There is no UAE list price on this page. We discuss your requirements first, then provide a tailored quote for the agreed scope."],
+  ["Is it suitable for a small business?", "That depends on the workflow and the product's confirmed capabilities. A spreadsheet or packaged app may suit a short list managed by one person; we can discuss your needs before recommending an approach."],
+  ["Can you move our stock data from Excel?", "Data cleanup, migration and import options need to be reviewed as part of the scope. The interactive example does not demonstrate an import feature."],
+  ["Can it track more than one warehouse?", "The sample lets you explore a transfer between two example locations. It is illustrative and does not confirm a released product feature. Requirements for the product in development or custom work need to be checked."],
+  ["Is QllmSoft based in the UAE?", "No. QllmSoft is based in Pakistan and works with UAE businesses remotely. It has no UAE office or local team."],
+  ["Does it handle UAE e-invoicing?", "No e-invoicing integration is confirmed. Discuss any required connection only after the existing integration work and provider requirements have been reviewed."],
+  ["Who owns the data and software?", "Data access, software licensing or code ownership, hosting and handover terms should be agreed in writing for the specific scope before work starts."],
 ];
 
-const Cta = ({ location, children = "Send my stock sheet" }) => (
+const Cta = ({ location, children = "Request a custom quote" }) => (
   <Link to="/contact#quote" className="iu-btn iu-btn--gold" data-quote-link data-cta-location={location}>
     {children}
   </Link>
@@ -81,7 +67,7 @@ export default function InventorySoftwareUae() {
     <>
       <SEO
         title="Inventory Management Software in Dubai & UAE | QllmSoft"
-        description="Inventory management software for Dubai and UAE traders and distributors. Try a live sample, then send your stock sheet for a fixed quote."
+        description="Explore an illustrative inventory workflow for Dubai and UAE traders. QllmSoft's own inventory product is in development; discuss requirements and request a custom quote."
         url={PAGE_URL}
         image={`https://qllmsoft.com${warehouseImage}`}
         robots="noindex, follow"
@@ -94,32 +80,35 @@ export default function InventorySoftwareUae() {
 
       <main className="iu" id="main-content">
         <section className="iu-hero" aria-labelledby="iu-title">
-          <div className="iu-wrap">
-            <h1 id="iu-title">Inventory management software in Dubai and the UAE</h1>
-            <p className="iu-lead">
-              For traders, distributors and retailers whose stock sheet no longer matches the shelf. See what you have,
-              where it is and who moved it. Send us a sample of your sheet and we will show you how it would work.
-            </p>
-            <div className="iu-actions">
-              <Cta location="uae_hero" />
-              <a className="iu-btn iu-btn--line" href="#sample">Try the sample</a>
+          <div className="iu-wrap iu-hero__grid">
+            <div className="iu-hero__copy">
+              <p className="iu-eyebrow">Inventory workflows for UAE traders</p>
+              <h1 id="iu-title">Inventory management software in Dubai and the UAE</h1>
+              <p className="iu-lead">
+                When stock sheets, sales records and physical counts disagree, teams need a clearer way to review the workflow.
+                QllmSoft is developing its own inventory product. Discuss your requirements and request a quote after scope is reviewed.
+              </p>
+              <div className="iu-actions">
+                <Cta location="uae_hero" />
+                <a className="iu-btn iu-btn--line" href="#sample">Try the interactive sample</a>
+              </div>
+              <p className="iu-hero__facts">Pakistan-based team, working remotely with UAE businesses. No UAE office or local team.</p>
+              <p className="iu-hero__proof">
+                <Link to="/projects/inventory-management-system">See the past inventory project</Link>
+                <span aria-hidden="true"> · </span>
+                <a href="https://www.freelancer.com/u/mrprogrmmr" target="_blank" rel="noopener noreferrer">Freelancer reviews include Saudi Arabia and Jordan</a>
+                <span> (no UAE review verified)</span>
+              </p>
             </div>
-            <p className="iu-hero__facts">
-              The stock sheet review is free. Our team is in Pakistan and works 8 AM to 5 PM UAE time, Saturday to Thursday.
-            </p>
-          </div>
-        </section>
-
-        <section className="iu-demo" id="sample" aria-labelledby="iu-demo-title">
-          <div className="iu-wrap">
-            <div className="iu-demo__head">
-              <h2 id="iu-demo-title">Try it: post a sale and watch the stock change</h2>
-              <p>Sell five boxes of cable, or move switches to Sharjah. The balance, history and alert update together.</p>
-            </div>
-            <StockDemo />
-            <div className="iu-demo__next">
-              <p>Want to see this with your own items?</p>
-              <Cta location="uae_after_demo" />
+            <div className="iu-hero__sample" id="sample" aria-labelledby="iu-demo-title">
+              <p className="iu-sample-label">Interactive example · sample data</p>
+              <h2 id="iu-demo-title">Explore a stock workflow</h2>
+              <p className="iu-sample-disclaimer">Illustrative only. This is not the QllmSoft product or a client screenshot; the owned product is in development.</p>
+              <StockDemo />
+              <div className="iu-sample-next">
+                <span>Want to discuss a workflow like this?</span>
+                <Cta location="uae_after_demo" />
+              </div>
             </div>
           </div>
         </section>
@@ -127,14 +116,12 @@ export default function InventorySoftwareUae() {
         <section className="iu-section" aria-labelledby="iu-features">
           <div className="iu-wrap iu-split">
             <div>
-              <h2 id="iu-features">What the inventory software does</h2>
-              <p className="iu-intro">Four things a warehouse and an office need to agree on, kept in one place.</p>
+              <h2 id="iu-features">Stock questions to settle before choosing software</h2>
+              <p className="iu-intro">A useful scope starts with the records, locations and decisions your team needs to handle.</p>
               <img src={warehouseImage} width="550" height="350" loading="lazy" alt="Warehouse aisle with pallets and cartons on racks" />
             </div>
             <dl className="iu-list">
-              {FEATURES.map(([t, d]) => (
-                <div key={t}><dt>{t}</dt><dd>{d}</dd></div>
-              ))}
+              {WORKFLOW_QUESTIONS.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}
             </dl>
           </div>
         </section>
@@ -143,64 +130,34 @@ export default function InventorySoftwareUae() {
           <div className="iu-wrap iu-split">
             <div>
               <h2 id="iu-price">What we agree before quoting</h2>
-              <p className="iu-intro">
-                These four decide most of the price, so we settle them first. You then get one fixed quote in writing, with
-                the scope and payment stages listed.
-              </p>
-              <Cta location="uae_price">Get a fixed quote</Cta>
+              <p className="iu-intro">The product is in development, so readiness and requirements need discussion before a quote. Custom work is priced after scope review; this page does not publish an AED price.</p>
+              <Cta location="uae_price" />
             </div>
             <dl className="iu-list">
-              {SCOPED.map(([t, d]) => (
-                <div key={t}><dt>{t}</dt><dd>{d}</dd></div>
-              ))}
+              {SCOPED.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}
             </dl>
           </div>
         </section>
 
         <section className="iu-section" aria-labelledby="iu-uae">
           <div className="iu-wrap">
-            <h2 id="iu-uae">What UAE businesses should plan for</h2>
+            <h2 id="iu-uae">Inventory details worth agreeing early</h2>
             <div className="iu-three">
-              <div>
-                <h3>Mainland and free zone stock</h3>
-                <p>
-                  Keep mainland, free zone and consignment stock as separate locations. Moving goods between them can have
-                  customs or VAT consequences, so your records should show each transfer. Confirm the treatment with your tax adviser.
-                </p>
-              </div>
-              <div>
-                <h3>E-invoicing from 2027</h3>
-                <p>
-                  The <a href={MOF_URL} target="_blank" rel="noopener noreferrer">Ministry of Finance timeline</a> starts on
-                  1 January 2027 for businesses with revenue of AED 50 million or more, and 1 July 2027 for those below it.
-                  Clean item codes and units make that change easier.
-                </p>
-              </div>
-              <div>
-                <h3>Cartons, pieces and metres</h3>
-                <p>
-                  Many traders buy in cartons and sell in pieces. Agree one base unit for each item and a fixed conversion,
-                  so a carton of ten never becomes a single piece in the count.
-                </p>
-              </div>
+              <div><h3>Separate stock locations</h3><p>List each warehouse, store or other location your team needs to distinguish. Decide how transfers are requested, recorded and checked.</p></div>
+              <div><h3>Pack sizes and base units</h3><p>Record whether an item is counted by piece, box, carton or another unit. Agree conversions with the people who receive, store and sell the item.</p></div>
+              <div><h3>Existing tools and handoffs</h3><p>Identify where purchase, sales and accounting records live today. Confirm any data migration or integration for the selected product and scope.</p></div>
             </div>
           </div>
         </section>
 
         <section className="iu-section iu-section--tint" aria-labelledby="iu-compare">
           <div className="iu-wrap">
-            <h2 id="iu-compare">Spreadsheet, packaged app or QllmSoft?</h2>
-            <p className="iu-intro">If a packaged app fits how you work, buy it. It will usually be quicker.</p>
+            <h2 id="iu-compare">Spreadsheet, packaged app or a custom workflow?</h2>
+            <p className="iu-intro">Compare the options against your process. A packaged app may be the quickest fit; custom work needs a scoped review.</p>
             <div className="iu-table" tabIndex={0} role="region" aria-label="Inventory options compared">
               <table>
-                <thead>
-                  <tr><td /><th scope="col">Spreadsheet</th><th scope="col">Packaged app</th><th scope="col">QllmSoft</th></tr>
-                </thead>
-                <tbody>
-                  {COMPARE.map(([label, ...cells]) => (
-                    <tr key={label}><th scope="row">{label}</th>{cells.map((c) => <td key={c}>{c}</td>)}</tr>
-                  ))}
-                </tbody>
+                <thead><tr><td /><th scope="col">Spreadsheet</th><th scope="col">Packaged app</th><th scope="col">QllmSoft</th></tr></thead>
+                <tbody>{COMPARE.map(([label, ...cells]) => <tr key={label}><th scope="row">{label}</th>{cells.map((cell, index) => <td key={`${label}-${index}`}>{cell}</td>)}</tr>)}</tbody>
               </table>
             </div>
           </div>
@@ -208,12 +165,12 @@ export default function InventorySoftwareUae() {
 
         <section className="iu-section" aria-labelledby="iu-proof">
           <div className="iu-wrap">
-            <h2 id="iu-proof">Work and reviews you can check</h2>
+            <h2 id="iu-proof">Past project work and reviews you can check</h2>
             <p className="iu-intro">
-              We have built <Link to="/projects/inventory-management-system">an inventory system</Link> with product
-              records, stock movements and low-stock alerts, and{" "}
-              <Link to="/projects/logistics-fleet-management-system">a logistics system</Link> covering shipments and
-              warehouse stock. These reviews are from clients in the region, for other software projects.
+              QllmSoft's <Link to="/projects/inventory-management-system">past inventory project</Link> documents product records,
+              stock movements and low-stock alerts. Those are capabilities of that project, not a feature list for the QllmSoft-owned
+              product in development. The <Link to="/projects/logistics-fleet-management-system">logistics and fleet project</Link> is
+              separate work. The reviews below are from other projects in Saudi Arabia, Jordan and Egypt; no UAE review is verified.
             </p>
             <FreelancerReviews ids={["businessLogic", "attendance", "cinema"]} />
           </div>
@@ -222,17 +179,11 @@ export default function InventorySoftwareUae() {
         <section className="iu-section iu-section--tint" aria-labelledby="iu-steps">
           <div className="iu-wrap iu-split">
             <div>
-              <h2 id="iu-steps">From your stock sheet to live software</h2>
-              <p className="iu-intro">
-                Still deciding whether to leave Excel? Our{" "}
-                <Link to="/blog/excel-to-inventory-software-migration-pakistan">Excel to inventory software guide</Link>{" "}
-                covers the clean-up in detail.
-              </p>
+              <h2 id="iu-steps">Three steps to a scoped quote</h2>
+              <p className="iu-intro">Our <Link to="/blog/excel-to-inventory-software-migration-pakistan">Excel to inventory software guide</Link> covers spreadsheet cleanup questions.</p>
             </div>
             <ol className="iu-steps">
-              {STEPS.map(([t, d], i) => (
-                <li key={t}><span className="iu-steps__n" aria-hidden="true">{i + 1}</span><h3>{t}</h3><p>{d}</p></li>
-              ))}
+              {STEPS.map(([title, body], index) => <li key={title}><span className="iu-steps__n" aria-hidden="true">{index + 1}</span><h3>{title}</h3><p>{body}</p></li>)}
             </ol>
           </div>
         </section>
@@ -241,16 +192,14 @@ export default function InventorySoftwareUae() {
           <div className="iu-wrap iu-split">
             <div>
               <h2 id="iu-faq">Plain answers before you get in touch</h2>
-              <p className="iu-intro">Something else on your mind?</p>
-              <WhatsApp location="uae_faq" className="iu-btn iu-btn--navy" />
+              <p className="iu-intro">Tell us what your team needs to track, then request a quote after scope discussion.</p>
+              <div className="iu-faq__actions">
+                <Cta location="uae_faq" />
+                <WhatsApp location="uae_faq" className="iu-btn iu-btn--navy" />
+              </div>
             </div>
             <div className="iu-faq">
-              {FAQS.map(([q, a], i) => (
-                <details key={q} open={i === 0}>
-                  <summary><h3>{q}</h3></summary>
-                  <p>{a}</p>
-                </details>
-              ))}
+              {FAQS.map(([question, answer], index) => <details key={question} open={index === 0}><summary><h3>{question}</h3></summary><p>{answer}</p></details>)}
             </div>
           </div>
         </section>
@@ -258,28 +207,29 @@ export default function InventorySoftwareUae() {
         <QuoteForm
           service="Inventory software (UAE)"
           borderless
-          eyebrow="Free stock sheet review"
-          heading="Tell us about your stock, then send the sheet"
-          intro="Fill in the form and you will get buttons to send a sample sheet by WhatsApp or email. A real person replies within 1 business day."
-          messageLabel="What goes wrong with your stock today?"
-          messagePlaceholder="e.g. 800 items in two warehouses. The Excel sheet never matches the count, and we find out we are short when a customer orders."
-          submitLabel="Send and add my stock sheet"
+          eyebrow="Discuss your requirements"
+          heading="Request a custom inventory quote"
+          intro="Describe your stock workflow, users and locations. We will review the requirements and discuss product readiness or custom scope before quoting. This form does not upload files."
+          messageLabel="What do you need to track or improve?"
+          messagePlaceholder="For example: stock across two locations, item units, transfers or a difficult spreadsheet workflow."
+          submitLabel="Request a custom quote"
           defaultCountry="United Arab Emirates"
           leadEvent="stock_sheet_request"
-          hours="Saturday to Thursday, 8 AM to 5 PM UAE time. Replies within 1 business day."
+          hours="QllmSoft is based in Pakistan and works with UAE businesses remotely. Meeting times are agreed during scope discussion."
           risks={[
-            { title: "A fixed quote before work starts", body: "Scope, price and payment stages in writing, so you know what you are agreeing to." },
-            { title: "NDA first, if you want one", body: "We can sign your NDA before you share anything about your business." },
-            { title: "A sample is enough", body: "Remove customer names and prices. We only need the columns and a few typical rows." },
+            { title: "A quote after scope discussion", body: "Product readiness, requirements and the proposed work are reviewed before a tailored quote is prepared." },
+            { title: "NDA first, if you want one", body: "We can sign your NDA before you share confidential project details." },
+            { title: "No file upload on this form", body: "If you later choose to share an example, remove sensitive details and attach it yourself in WhatsApp or email." },
           ]}
           extraFields={[
             { name: "locations", label: "Stock locations", options: ["1", "2 to 3", "4 or more"] },
             { name: "currentTool", label: "What you use now", options: ["Excel or Google Sheets", "Accounting software", "Another inventory app", "Paper or nothing"] },
           ]}
-          sideLink={{ label: "Rather send it on WhatsApp now?", cta: "Open WhatsApp", href: whatsappLink(WHATSAPP_TEXT), location: "uae_form_side" }}
-          doneText="Last step: send a sample of your stock sheet. Remove customer names and prices first."
-          doneWhatsApp="Hi QllmSoft, I just filled in the UAE inventory form. Here is a sample of our stock sheet:"
-          doneEmail={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Stock sheet sample (UAE inventory)")}&body=${encodeURIComponent("Hi QllmSoft,\n\nI just filled in the UAE inventory form. A sample of our stock sheet is attached.\n")}`}
+          sideLink={{ label: "WhatsApp is also available", cta: "Ask on WhatsApp", href: whatsappLink(WHATSAPP_TEXT), location: "uae_form_side" }}
+          doneText="Thanks, your enquiry was submitted. This form did not upload a file. If you want to share an example, remove sensitive details and attach it yourself in WhatsApp or email."
+          doneIntro="Your enquiry was submitted. If you choose to share a sample, attach it yourself in WhatsApp or email; this form does not upload files."
+          doneWhatsApp="Hi QllmSoft, I just submitted an inventory enquiry. I would like to share a redacted example separately."
+          doneEmail={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Inventory requirements (UAE)")}&body=${encodeURIComponent("Hi QllmSoft,\n\nI just submitted an inventory enquiry and would like to share a redacted example separately.\n")}`}
         />
       </main>
     </>

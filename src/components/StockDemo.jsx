@@ -7,6 +7,7 @@ import "./StockDemo.css";
  * All data is made up and lives in the browser; nothing is sent anywhere.
  */
 const LOCATIONS = { dubai: "Dubai warehouse", sharjah: "Sharjah store" };
+const INITIAL_FORM = { item: "CBL-CAT6", action: "sell", qty: "5", at: "dubai" };
 
 const START = [
   { id: "LED-6060", name: "LED panel 60×60", pack: 10, reorder: 60, dubai: 140, sharjah: 30 },
@@ -33,7 +34,7 @@ export default function StockDemo() {
   const [view, setView] = useState("software");
   const [items, setItems] = useState(START);
   const [log, setLog] = useState(START_LOG);
-  const [form, setForm] = useState({ item: "CBL-CAT6", action: "sell", qty: "5", at: "dubai" });
+  const [form, setForm] = useState(INITIAL_FORM);
   const [message, setMessage] = useState("");
   const tracked = useRef(false);
 
@@ -50,8 +51,16 @@ export default function StockDemo() {
     const qty = Number(form.qty);
     const item = items.find((i) => i.id === form.item);
     const other = form.at === "dubai" ? "sharjah" : "dubai";
+    if (!item) {
+      setMessage("Choose an item before posting the movement.");
+      return;
+    }
     if (!Number.isInteger(qty) || qty < 1 || qty > 9999) {
       setMessage("Enter a whole number between 1 and 9999.");
+      return;
+    }
+    if (form.action === "receive" && !Number.isSafeInteger(item[form.at] + qty)) {
+      setMessage("That quantity is too large for this sample. Nothing was posted.");
       return;
     }
     if (form.action !== "receive" && qty > item[form.at]) {
@@ -91,7 +100,13 @@ export default function StockDemo() {
   const reset = () => {
     setItems(START);
     setLog(START_LOG);
+    setForm(INITIAL_FORM);
     setMessage("Sample reset.");
+  };
+
+  const usePreset = (preset) => () => {
+    setForm(preset);
+    setMessage("");
   };
 
   const show = (name) => () => {
@@ -104,12 +119,12 @@ export default function StockDemo() {
   return (
     <div className="sd">
       <div className="sd__bar">
-        <div className="sd__switch" role="group" aria-label="Compare the spreadsheet with the software">
+        <div className="sd__switch" role="group" aria-label="Compare a spreadsheet with an illustrative inventory workflow">
           <button type="button" aria-pressed={view === "sheet"} onClick={show("sheet")}>
             Before: the sheet
           </button>
           <button type="button" aria-pressed={view === "software"} onClick={show("software")}>
-            After: the software
+            After: workflow sample
           </button>
         </div>
         <span className="sd__note">Interactive sample, made-up data</span>
@@ -145,14 +160,14 @@ export default function StockDemo() {
 
       <div className="sd__app" hidden={view !== "software"}>
         <div className="sd__main">
-          <p className={`sd__alert${low.length ? "" : " sd__alert--ok"}`}>
+          <p className={`sd__alert${low.length ? "" : " sd__alert--ok"}`} role="status" aria-live="polite">
             {low.length
               ? `Reorder now: ${low.map((i) => `${i.name} (${total(i)} left)`).join(", ")}`
               : "All items are above their reorder level."}
           </p>
-          <div className="sd__scroll" tabIndex={0} role="region" aria-label="Live stock by location">
+          <div className="sd__scroll" tabIndex={0} role="region" aria-label="Sample stock by location">
             <table>
-              <caption>Stock by location, in pieces</caption>
+              <caption>Sample stock by location</caption>
               <thead>
                 <tr>
                   <th scope="col">Item</th>
@@ -167,7 +182,7 @@ export default function StockDemo() {
                   <tr key={i.id}>
                     <th scope="row">
                       {i.name}
-                      <small>{i.id}, carton of {i.pack}</small>
+                      <small>{i.id}, pack size {i.pack}</small>
                     </th>
                     <td>{i.dubai}</td>
                     <td>{i.sharjah}</td>
@@ -195,8 +210,14 @@ export default function StockDemo() {
 
         <form className="sd__form" onSubmit={post} noValidate>
           <h3>Post a movement</h3>
+          <fieldset className="sd__presets">
+            <legend>Try a preset</legend>
+            <button type="button" onClick={usePreset({ item: "CBL-CAT6", action: "sell", qty: "5", at: "dubai" })}>Sell 5 cable units</button>
+            <button type="button" onClick={usePreset({ item: "SWT-2G", action: "transfer", qty: "20", at: "dubai" })}>Transfer 20 switches</button>
+            <button type="button" onClick={usePreset({ item: "LED-6060", action: "receive", qty: "40", at: "dubai" })}>Receive 40 panels</button>
+          </fieldset>
           <label>
-            Type
+            Movement type
             <select value={form.action} onChange={set("action")}>
               <option value="sell">Sale</option>
               <option value="receive">Goods received</option>
@@ -221,7 +242,7 @@ export default function StockDemo() {
               </select>
             </label>
             <label>
-              Pieces
+              Quantity
               <input type="number" inputMode="numeric" min="1" max="9999" value={form.qty} onChange={set("qty")} />
             </label>
           </div>

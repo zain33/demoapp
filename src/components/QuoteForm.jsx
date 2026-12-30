@@ -91,6 +91,7 @@ export default function QuoteForm({
   leadEvent,
   sideLink, // replaces the calculator and checklist links
   doneText = "Your project details are on their way to our inbox.",
+  doneIntro = "Zain or a project lead will reply within 1 business day with questions or a rough estimate. Need it sooner? Message us on WhatsApp.",
   doneWhatsApp,
   doneEmail,
 }) {
@@ -168,7 +169,7 @@ export default function QuoteForm({
           <h2 id="qs-quote-heading">{status === "done" ? "Thanks, we have your request" : heading}</h2>
           <p className="qs-quote__intro">
             {status === "done"
-              ? "Zain or a project lead will reply within 1 business day with questions or a rough estimate. Need it sooner? Message us on WhatsApp."
+              ? doneIntro
               : intro}
           </p>
 
