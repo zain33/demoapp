@@ -6,9 +6,13 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+## 30 Dec 2026, 11:58
+
 - /inventory-management-software-uae: new layout and copy (own product described as in development, custom quotes), sample presets. Still noindex and not in the sitemap.
 - To launch that page: remove the `robots` prop in src/pages/InventorySoftwareUae.jsx, remove its path from `noindex` in src/data/redirects.json, then link to it from the site.
 - Fixed a redirect loop on two retired addresses: /pricing-and-engagement-models now goes to /pricing, /responsive-web-design-services to /website-development-services.
+- Published by Zain with npm run deploy: 109 file(s), 6.9 MB.
+- Text updated on 1 existing page(s): /inventory-management-software-uae
 
 ## 30 Dec 2026, 11:10
 
