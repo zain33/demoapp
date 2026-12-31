@@ -6,7 +6,11 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+## 31 Dec 2026, 12:00
+
 - Unknown addresses and missing files now return a real 404 with the Page not found page. Before, they returned 200. To undo: revert the public/web.config change.
+- Published by Zain with npm run deploy: 22 file(s), 1.6 MB.
+- Text updated on 1 existing page(s): /
 
 ## 30 Dec 2026, 11:58
 
