@@ -6,6 +6,8 @@ Newest first. npm run deploy adds an entry for every upload. Write your own note
 
 <!-- Notes for the next upload go here. npm run deploy dates them automatically. -->
 
+- Unknown addresses and missing files now return a real 404 with the Page not found page. Before, they returned 200. To undo: revert the public/web.config change.
+
 ## 30 Dec 2026, 11:58
 
 - /inventory-management-software-uae: new layout and copy (own product described as in development, custom quotes), sample presets. Still noindex and not in the sitemap.
